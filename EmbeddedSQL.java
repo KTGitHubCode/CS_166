@@ -132,6 +132,50 @@ public class EmbeddedSQL {
       return rows.size();
    }
 
+   public static void printFormattedAsciiTable(String[] headers, List<String[]> rows) {
+      int numCol = headers.length;
+      int[] colWidths = new int[numCol];
+      for (int i = 0; i < numCol; i++) {
+         colWidths[i] = headers[i].length();
+      }
+      for (String[] row : rows) {
+         for (int i = 0; i < numCol; i++) {
+            String val = (row[i] == null) ? "NULL" : row[i];
+            row[i] = val;
+            if (val.length() > colWidths[i]) {
+               colWidths[i] = val.length();
+            }
+         }
+      }
+      if (rows.isEmpty()) {
+         System.out.println("(No records found)");
+         return;
+      }
+      StringBuilder border = new StringBuilder("+");
+      for (int w : colWidths) {
+         for (int j = 0; j < w + 2; j++) {
+            border.append("-");
+         }
+         border.append("+");
+      }
+      String borderLine = border.toString();
+      System.out.println(borderLine);
+      System.out.print("|");
+      for (int i = 0; i < numCol; i++) {
+         System.out.printf(" %-" + colWidths[i] + "s |", headers[i]);
+      }
+      System.out.println();
+      System.out.println(borderLine);
+      for (String[] row : rows) {
+         System.out.print("|");
+         for (int i = 0; i < numCol; i++) {
+            System.out.printf(" %-" + colWidths[i] + "s |", row[i]);
+         }
+         System.out.println();
+      }
+      System.out.println(borderLine);
+   }
+
    public static int printDetailedResultSet(ResultSet rs) throws SQLException {
       ResultSetMetaData rsmd = rs.getMetaData();
       int numCol = rsmd.getColumnCount();
@@ -330,8 +374,8 @@ public class EmbeddedSQL {
             System.out.println("1. Search and retrieve records across any table");
             System.out.println("2. Update existing records in any table (with before & after view)");
             System.out.println("3. Delete records from any table (with constraint & business rule checks)");
-            System.out.println("4. View franchise payroll (vw_franchise_payroll)");
-            System.out.println("5. Query 5");
+            System.out.println("4. Medical Report: Injured Players, Team Doctors & Trainers");
+            System.out.println("5. Practice Unexcused Absences Report (Aggregates & Player Breakdown)");
             System.out.println("6. Query 6");
             System.out.println("9. < EXIT");
 
@@ -2901,36 +2945,232 @@ public class EmbeddedSQL {
    }
 
    // =========================================================================
-   // QUERY 4: VIEW FRANCHISE PAYROLL
+   // QUERY 4: INJURED PLAYERS, TEAM DOCTORS & TRAINERS MEDICAL REPORT
    // =========================================================================
 
    public static void Query4(EmbeddedSQL esql){
       try{
-         String query = "SELECT * FROM vw_franchise_payroll;";
+         System.out.println("\n--- INJURED PLAYERS, TEAM DOCTORS & TRAINERS REPORT ---\n");
 
-         int rowCount = esql.executeQuery(query);
-         System.out.println("total row(s): " + rowCount);
+         String query =
+            "SELECT " +
+            "   tp.pid AS player_id, " +
+            "   INITCAP(tp.fname || ' ' || tp.lname) AS player_name, " +
+            "   COALESCE('#' || CAST(tp.jersey_number AS VARCHAR), 'N/A') AS jersey_number, " +
+            "   UPPER(tp.positions) AS positions, " +
+            "   INITCAP(tp.regular_practice_squad) AS roster_tier, " +
+            "   UPPER(tp.health_status) AS health_status, " +
+            "   COALESCE(CAST(td.did AS VARCHAR), 'N/A') AS doctor_id, " +
+            "   COALESCE(INITCAP(td.fname || ' ' || td.lname), 'Unassigned') AS assigned_doctor, " +
+            "   COALESCE(INITCAP(td.speciality), 'N/A') AS doctor_speciality, " +
+            "   COALESCE(i.diagnosis, 'No active diagnosis') AS diagnosis, " +
+            "   COALESCE(CAST(i.treatment_length AS VARCHAR) || ' days', 'N/A') AS treatment_length, " +
+            "   COALESCE(CAST(i.date AS VARCHAR), 'N/A') AS inspection_date, " +
+            "   COALESCE(CAST(tr.tid AS VARCHAR), 'N/A') AS trainer_id, " +
+            "   COALESCE(INITCAP(tr.fname || ' ' || tr.lname), 'Unassigned') AS assigned_trainer, " +
+            "   COALESCE(w.condition_of_player, 'No rehab notes') AS trainer_condition_notes, " +
+            "   CASE " +
+            "      WHEN w.recommends IS TRUE THEN 'YES (Cleared to Play)' " +
+            "      WHEN w.recommends IS FALSE THEN 'NO (Held Out)' " +
+            "      ELSE 'Pending' " +
+            "   END AS cleared_to_play, " +
+            "   COALESCE(CAST(w.date AS VARCHAR), 'N/A') AS rehab_session_date " +
+            "FROM Team_Players tp " +
+            "LEFT JOIN Inspects i ON tp.pid = i.pid " +
+            "LEFT JOIN Team_Doctors td ON i.did = td.did " +
+            "LEFT JOIN Works_on w ON tp.pid = w.pid " +
+            "LEFT JOIN Trainers tr ON w.tid = tr.tid " +
+            "WHERE LOWER(tp.health_status) <> 'healthy' " +
+            "ORDER BY tp.pid ASC, i.date DESC, w.date DESC;";
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            int rowCount = printDetailedResultSet(rs);
+            System.out.println("\ntotal row(s): " + rowCount);
+         }
       }catch(Exception e){
          System.err.println(e.getMessage());
       }
    }
 
+   // =========================================================================
+   // QUERY 5: UNEXCUSED PRACTICE ABSENCES (NOT EXISTS + AGGREGATE ANALYTICS)
+   // =========================================================================
+
+   private static void printWrappedPlayerGroup(String header, String commaSeparatedPlayers) {
+      if (commaSeparatedPlayers == null || commaSeparatedPlayers.trim().isEmpty()) {
+         System.out.println("  " + header + " (0 players): None");
+         return;
+      }
+      // Strip redundant "(10)" / "(0)" suffixes since the count is already in the section header
+      String[] rawItems = commaSeparatedPlayers.split(", ");
+      List<String> names = new ArrayList<>();
+      for (String item : rawItems) {
+         names.add(item.replaceAll("\\s*\\(\\d+\\)$", "").trim());
+      }
+      System.out.println("  " + header + " — " + names.size() + " player(s):");
+      int perLine = 4;
+      for (int i = 0; i < names.size(); i += perLine) {
+         StringBuilder line = new StringBuilder("    ");
+         int end = Math.min(i + perLine, names.size());
+         for (int j = i; j < end; j++) {
+            line.append(String.format("%-20s", names.get(j)));
+         }
+         System.out.println(line.toString().replaceAll("\\s+$", ""));
+      }
+   }
+
    public static void Query5(EmbeddedSQL esql){
       try{
-         String query = 
-            "SELECT p.pname " +
-            "FROM catalog c " +
-            "JOIN parts p ON p.pid = c.pid " +
-            "WHERE c.cost < ";
+         System.out.println("\n========================================================================================");
+         System.out.println("               UNEXCUSED PRACTICE ABSENCES ANALYTICS & PLAYER BREAKDOWN");
+         System.out.println("========================================================================================\n");
 
-         System.out.print("\tEnter cost: $");
-         String input = in.readLine();
-         query += input;
+         // Counts unexcused practice absences per player from two sources:
+         // 1) Explicit unexcused absences logged in Practices_In (did_practice = FALSE AND LOWER(excused_unexcused) = 'unexcused')
+         // 2) Unlogged practice sessions (NOT EXISTS in Practices_In for a scheduled Practice composite key)
+         //    for healthy players (LOWER(health_status) = 'healthy').
+         // Computes MAX, MIN, AVG, and SUM across all players in one unified query.
+         String query =
+            "WITH PlayerAbsences AS ( " +
+            "   SELECT " +
+            "      tp.pid, " +
+            "      INITCAP(tp.fname || ' ' || tp.lname) AS player_name, " +
+            "      COALESCE('#' || CAST(tp.jersey_number AS VARCHAR), 'N/A') AS jersey_number, " +
+            "      UPPER(tp.positions) AS positions, " +
+            "      INITCAP(tp.regular_practice_squad) AS roster_tier, " +
+            "      INITCAP(tp.health_status) AS health_status, " +
+            "      ( " +
+            "         SELECT COUNT(*) " +
+            "         FROM Practices_In pi " +
+            "         WHERE pi.pid = tp.pid " +
+            "           AND pi.did_practice = FALSE " +
+            "           AND LOWER(COALESCE(pi.excused_unexcused, 'unexcused')) = 'unexcused' " +
+            "      ) + ( " +
+            "         SELECT COUNT(*) " +
+            "         FROM Practices pr " +
+            "         WHERE LOWER(tp.health_status) = 'healthy' " +
+            "           AND NOT EXISTS ( " +
+            "              SELECT 1 " +
+            "              FROM Practices_In pi2 " +
+            "              WHERE pi2.pid = tp.pid " +
+            "                AND pi2.date_of_practice = pr.date_of_practice " +
+            "                AND LOWER(pi2.morning_afternoon) = LOWER(pr.morning_afternoon) " +
+            "           ) " +
+            "      ) AS unexcused_absences " +
+            "   FROM Team_Players tp " +
+            "), " +
+            "AggregateSummary AS ( " +
+            "   SELECT " +
+            "      MAX(unexcused_absences) AS max_absences, " +
+            "      MIN(unexcused_absences) AS min_absences, " +
+            "      ROUND(AVG(unexcused_absences), 2) AS avg_absences_per_player, " +
+            "      SUM(unexcused_absences) AS total_unexcused_absences, " +
+            "      ( " +
+            "         SELECT STRING_AGG(player_name || ' (' || unexcused_absences || ')', ', ' ORDER BY pid) " +
+            "         FROM PlayerAbsences " +
+            "         WHERE unexcused_absences = (SELECT MAX(unexcused_absences) FROM PlayerAbsences) " +
+            "      ) AS most_absences_players, " +
+            "      ( " +
+            "         SELECT STRING_AGG(player_name || ' (' || unexcused_absences || ')', ', ' ORDER BY pid) " +
+            "         FROM PlayerAbsences " +
+            "         WHERE unexcused_absences = (SELECT MIN(unexcused_absences) FROM PlayerAbsences) " +
+            "      ) AS least_absences_players " +
+            "   FROM PlayerAbsences " +
+            ") " +
+            "SELECT " +
+            "   1 AS section_order, " +
+            "   0 AS sort_absences, " +
+            "   0 AS sort_pid, " +
+            "   ags.most_absences_players, " +
+            "   ags.least_absences_players, " +
+            "   CAST(ags.max_absences AS VARCHAR) AS max_absences, " +
+            "   CAST(ags.min_absences AS VARCHAR) AS min_absences, " +
+            "   CAST(ags.avg_absences_per_player AS VARCHAR) AS avg_absences_per_player, " +
+            "   CAST(ags.total_unexcused_absences AS VARCHAR) AS total_unexcused_absences, " +
+            "   NULL AS pid, " +
+            "   NULL AS player_name, " +
+            "   NULL AS jersey_number, " +
+            "   NULL AS positions, " +
+            "   NULL AS roster_tier, " +
+            "   NULL AS health_status, " +
+            "   NULL AS unexcused_absences " +
+            "FROM AggregateSummary ags " +
+            "UNION ALL " +
+            "SELECT " +
+            "   2 AS section_order, " +
+            "   pa.unexcused_absences AS sort_absences, " +
+            "   pa.pid AS sort_pid, " +
+            "   NULL AS most_absences_players, " +
+            "   NULL AS least_absences_players, " +
+            "   NULL AS max_absences, " +
+            "   NULL AS min_absences, " +
+            "   NULL AS avg_absences_per_player, " +
+            "   NULL AS total_unexcused_absences, " +
+            "   CAST(pa.pid AS VARCHAR) AS pid, " +
+            "   pa.player_name, " +
+            "   pa.jersey_number, " +
+            "   pa.positions, " +
+            "   pa.roster_tier, " +
+            "   pa.health_status, " +
+            "   CAST(pa.unexcused_absences AS VARCHAR) AS unexcused_absences " +
+            "FROM PlayerAbsences pa " +
+            "ORDER BY section_order ASC, sort_absences DESC, sort_pid ASC;";
 
-         int rowCount = esql.executeQuery(query);
-         System.out.println ("total row(s): " + rowCount);
+         String mostPlayers = "N/A";
+         String leastPlayers = "N/A";
+         String maxAbs = "0";
+         String minAbs = "0";
+         String avgAbs = "0.00";
+         String totalAbs = "0";
+         List<String[]> playerRows = new ArrayList<>();
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            while (rs.next()) {
+               int section = rs.getInt("section_order");
+               if (section == 1) {
+                  mostPlayers = rs.getString("most_absences_players");
+                  leastPlayers = rs.getString("least_absences_players");
+                  maxAbs = rs.getString("max_absences");
+                  minAbs = rs.getString("min_absences");
+                  avgAbs = rs.getString("avg_absences_per_player");
+                  totalAbs = rs.getString("total_unexcused_absences");
+               } else {
+                  playerRows.add(new String[] {
+                     rs.getString("pid"),
+                     rs.getString("player_name"),
+                     rs.getString("jersey_number"),
+                     rs.getString("positions"),
+                     rs.getString("roster_tier"),
+                     rs.getString("health_status"),
+                     rs.getString("unexcused_absences")
+                  });
+               }
+            }
+         }
+
+         System.out.println("[1] UNEXCUSED ABSENCES AGGREGATE SUMMARY (MAX, MIN, AVG, SUM)");
+         System.out.println("================================================================================");
+         System.out.printf("  %-30s : %s%n", "Total Unexcused Absences (SUM)", totalAbs);
+         System.out.printf("  %-30s : %s%n", "Avg Absences Per Player (AVG)", avgAbs);
+         System.out.printf("  %-30s : %s%n", "Most Unexcused Absences (MAX)", maxAbs);
+         System.out.printf("  %-30s : %s%n", "Least Unexcused Absences (MIN)", minAbs);
+         System.out.println("--------------------------------------------------------------------------------");
+         printWrappedPlayerGroup("Players with MAX (" + maxAbs + ")", mostPlayers);
+         System.out.println();
+         printWrappedPlayerGroup("Players with MIN (" + minAbs + ")", leastPlayers);
+         System.out.println("================================================================================\n");
+
+         System.out.println("[2] ALL PLAYERS & UNEXCUSED ABSENCE COUNTS (SORTED HIGHEST TO LOWEST)");
+         printFormattedAsciiTable(
+            new String[] {"PID", "Player Name", "Jersey", "Positions", "Roster Tier", "Health Status", "Unexcused Absences"},
+            playerRows
+         );
+
+         System.out.println("\ntotal player(s) evaluated: " + playerRows.size());
       }catch(Exception e){
-         System.err.println (e.getMessage());
+         System.err.println(e.getMessage());
       }
    }
 
