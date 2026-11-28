@@ -379,7 +379,8 @@ public class EmbeddedSQL {
             System.out.println("6. Stadium Operations Staffing Breakdown (Job Roles & Shift Coverage)");
             System.out.println("7. Players who generate more yards than average for their position");
             System.out.println("8. NFL compliance audit");
-            System.out.println("9. < EXIT");
+            System.out.println("9. Franchise Hierarchy Report: Player Mentorship Pairs & Coaching Chain of Command");
+            System.out.println("10. < EXIT");
 
             switch (readChoice()){
                case 0: QueryExample(esql); break;
@@ -391,7 +392,8 @@ public class EmbeddedSQL {
                case 6: Query6(esql); break;
                case 7: Query7(esql); break;
                case 8: Query8(esql); break;
-               case 9: keepon = false; break;
+               case 9: Query9(esql); break;
+               case 10: keepon = false; break;
                default : System.out.println("Unrecognized choice!"); break;
             }
          }
@@ -3615,6 +3617,204 @@ public class EmbeddedSQL {
             new String[] {"Department", "Headcount", "Total Salary", "Avg Salary"},
             payrollRows
          );
+      }catch(Exception e){
+         System.err.println(e.getMessage());
+      }
+   }
+
+
+   // =========================================================================
+   // QUERY 9: FRANCHISE HIERARCHY REPORT (PLAYER MENTORSHIP & COACHING CHAIN)
+   // =========================================================================
+
+   public static void Query9(EmbeddedSQL esql){
+      try{
+         System.out.println("\n==========================================================================================================");
+         System.out.println("             FRANCHISE HIERARCHY REPORT: PLAYER MENTORSHIP & COACHING CHAIN OF COMMAND");
+         System.out.println("==========================================================================================================\n");
+
+         // Unified SQL report combining two self-join hierarchy queries:
+         //   1) Veteran-Rookie Mentorship Pairs: Self-joins Team_Players (mentee -> mentor_pid)
+         //      to display mentees, their assigned mentor, and the experience gap between them.
+         //   2) Coaching Chain of Command & Hiring Manager: Self-joins Coaches (assistant -> reports_to_cid)
+         //      to map coaches to their supervising coordinator/coach, and joins Managers (mid) to show who hired them.
+         String query =
+            "WITH MentorshipPairs AS ( " +
+            "   SELECT " +
+            "      mentee.pid AS mentee_pid, " +
+            "      INITCAP(mentee.fname || ' ' || mentee.lname) || ' (#' || COALESCE(CAST(mentee.jersey_number AS VARCHAR), 'N/A') || ', ' || UPPER(mentee.positions) || ')' AS mentee_info, " +
+            "      COALESCE(CAST(mentee.experience AS VARCHAR) || ' yrs', 'N/A') AS mentee_exp, " +
+            "      INITCAP(mentor.fname || ' ' || mentor.lname) || ' (#' || COALESCE(CAST(mentor.jersey_number AS VARCHAR), 'N/A') || ', ' || UPPER(mentor.positions) || ')' AS mentor_info, " +
+            "      COALESCE(CAST(mentor.experience AS VARCHAR) || ' yrs', 'N/A') AS mentor_exp, " +
+            "      CASE " +
+            "         WHEN mentor.experience IS NOT NULL AND mentee.experience IS NOT NULL " +
+            "            THEN CAST((mentor.experience - mentee.experience) AS VARCHAR) || ' yrs' " +
+            "         ELSE 'N/A' " +
+            "      END AS exp_gap, " +
+            "      COALESCE(mentor.experience - mentee.experience, -999) AS sort_gap " +
+            "   FROM Team_Players mentee " +
+            "   JOIN Team_Players mentor ON mentee.mentor_pid = mentor.pid " +
+            "), " +
+            "CoachingChain AS ( " +
+            "   SELECT " +
+            "      sub.cid AS coach_cid, " +
+            "      CASE " +
+            "         WHEN LOWER(sub.position) = 'head coach' THEN 1 " +
+            "         WHEN LOWER(sub.defensive_offensive) = 'offensive' THEN 2 " +
+            "         WHEN LOWER(sub.defensive_offensive) = 'defensive' THEN 3 " +
+            "         WHEN LOWER(sub.defensive_offensive) = 'special teams' THEN 4 " +
+            "         ELSE 5 " +
+            "      END AS unit_order, " +
+            "      CASE " +
+            "         WHEN LOWER(sub.position) = 'head coach' THEN 1 " +
+            "         WHEN LOWER(sub.position) LIKE '%coordinator%' THEN 2 " +
+            "         WHEN LOWER(sub.position) NOT LIKE 'assistant%' AND LOWER(sub.position) NOT LIKE '%quality control%' THEN 3 " +
+            "         ELSE 4 " +
+            "      END AS tier_order, " +
+            "      CASE " +
+            "         WHEN LOWER(sub.position) = 'head coach' THEN 'HEAD COACH' " +
+            "         WHEN LOWER(sub.defensive_offensive) = 'offensive' THEN 'OFFENSIVE STAFF' " +
+            "         WHEN LOWER(sub.defensive_offensive) = 'defensive' THEN 'DEFENSIVE STAFF' " +
+            "         WHEN LOWER(sub.defensive_offensive) = 'special teams' THEN 'SPECIAL TEAMS STAFF' " +
+            "         ELSE 'GENERAL STAFF' " +
+            "      END AS unit_banner, " +
+            "      CASE " +
+            "         WHEN LOWER(sub.position) = 'head coach' THEN '' " +
+            "         WHEN LOWER(sub.position) LIKE '%coordinator%' THEN '|-- ' " +
+            "         WHEN LOWER(sub.position) NOT LIKE 'assistant%' AND LOWER(sub.position) NOT LIKE '%quality control%' THEN '    |-- ' " +
+            "         ELSE '        |-- ' " +
+            "      END || INITCAP(sub.fname || ' ' || sub.lname) || ' (#' || sub.cid || ')' AS tree_coach, " +
+            "      INITCAP(sub.position) AS role_title, " +
+            "      COALESCE( " +
+            "         INITCAP(sup.fname || ' ' || sup.lname) || ' (' || INITCAP(sup.position) || ')', " +
+            "         '— (Top of Hierarchy)' " +
+            "      ) AS supervisor_info, " +
+            "      INITCAP(m.fname || ' ' || m.lname) || ' (' || " +
+            "         CASE " +
+            "            WHEN LOWER(m.rank) LIKE '%general manager%' THEN 'GM' " +
+            "            WHEN LOWER(m.rank) LIKE '%vp%' THEN 'VP Ops' " +
+            "            ELSE COALESCE(INITCAP(m.rank), 'Mgr') " +
+            "         END || ', #' || m.mid || ')' AS hiring_manager " +
+            "   FROM Coaches sub " +
+            "   LEFT JOIN Coaches sup ON sub.reports_to_cid = sup.cid " +
+            "   JOIN Managers m ON sub.mid = m.mid " +
+            ") " +
+            "SELECT " +
+            "   1 AS section_order, " +
+            "   sort_gap AS sort_primary, " +
+            "   mentee_pid AS sort_secondary, " +
+            "   0 AS sort_tertiary, " +
+            "   mentee_info AS col1, " +
+            "   mentee_exp AS col2, " +
+            "   mentor_info AS col3, " +
+            "   mentor_exp AS col4, " +
+            "   exp_gap AS col5 " +
+            "FROM MentorshipPairs " +
+            "UNION ALL " +
+            "SELECT " +
+            "   2 AS section_order, " +
+            "   unit_order AS sort_primary, " +
+            "   tier_order AS sort_secondary, " +
+            "   coach_cid AS sort_tertiary, " +
+            "   unit_banner AS col1, " +
+            "   tree_coach AS col2, " +
+            "   role_title AS col3, " +
+            "   supervisor_info AS col4, " +
+            "   hiring_manager AS col5 " +
+            "FROM CoachingChain " +
+            "ORDER BY section_order ASC, sort_primary ASC, sort_secondary ASC, sort_tertiary ASC;";
+
+         List<String[]> mentorshipRows = new ArrayList<>();
+         List<String[]> coachingRows = new ArrayList<>();
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            while (rs.next()) {
+               int section = rs.getInt("section_order");
+               if (section == 1) {
+                  mentorshipRows.add(new String[] {
+                     rs.getString("col1"),
+                     rs.getString("col2"),
+                     rs.getString("col3"),
+                     rs.getString("col4"),
+                     rs.getString("col5")
+                  });
+               } else {
+                  coachingRows.add(new String[] {
+                     rs.getString("col1"), // unit_banner
+                     rs.getString("col2"), // tree_coach
+                     rs.getString("col3"), // role_title
+                     rs.getString("col4"), // supervisor_info
+                     rs.getString("col5")  // hiring_manager
+                  });
+               }
+            }
+         }
+
+         System.out.println("[1] VETERAN-ROOKIE MENTORSHIP PAIRS (TEAM_PLAYERS SELF-JOIN)");
+         printFormattedAsciiTable(
+            new String[] {"Mentee (Player)", "Mentee Exp", "Assigned Mentor", "Mentor Exp", "Experience Gap"},
+            mentorshipRows
+         );
+         System.out.println("Total mentorship pair(s): " + mentorshipRows.size() + "\n");
+
+         System.out.println("[2] COACHING CHAIN OF COMMAND & HIRING MANAGER (COACHES SELF-JOIN + MANAGERS)");
+         if (coachingRows.isEmpty()) {
+            System.out.println("(No coaching records found)");
+         } else {
+            String[] coachHeaders = new String[] {"Coach (Hierarchy)", "Role / Title", "Reports To", "Hired By"};
+            int numCol = coachHeaders.length;
+            int[] colWidths = new int[numCol];
+            for (int i = 0; i < numCol; i++) {
+               colWidths[i] = coachHeaders[i].length();
+            }
+            for (String[] r : coachingRows) {
+               for (int i = 0; i < numCol; i++) {
+                  String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
+                  if (val.length() > colWidths[i]) {
+                     colWidths[i] = val.length();
+                  }
+               }
+            }
+
+            StringBuilder border = new StringBuilder("+");
+            for (int w : colWidths) {
+               for (int j = 0; j < w + 2; j++) border.append("-");
+               border.append("+");
+            }
+            String borderLine = border.toString();
+
+            System.out.println(borderLine);
+            System.out.print("|");
+            for (int i = 0; i < numCol; i++) {
+               System.out.printf(" %-" + colWidths[i] + "s |", coachHeaders[i]);
+            }
+            System.out.println();
+            System.out.println(borderLine);
+
+            String currentUnit = "";
+            for (String[] r : coachingRows) {
+               String unit = r[0];
+               if (!unit.equals(currentUnit)) {
+                  if (!currentUnit.isEmpty()) {
+                     System.out.println(borderLine);
+                  }
+                  currentUnit = unit;
+                  String bannerText = ">> " + unit;
+                  int innerWidth = borderLine.length() - 4;
+                  System.out.printf("| %-" + innerWidth + "s |%n", bannerText);
+                  System.out.println(borderLine);
+               }
+               System.out.print("|");
+               for (int i = 0; i < numCol; i++) {
+                  String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
+                  System.out.printf(" %-" + colWidths[i] + "s |", val);
+               }
+               System.out.println();
+            }
+            System.out.println(borderLine);
+         }
+         System.out.println("Total coach(es) evaluated: " + coachingRows.size());
       }catch(Exception e){
          System.err.println(e.getMessage());
       }
