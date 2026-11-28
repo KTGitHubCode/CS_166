@@ -378,6 +378,7 @@ public class EmbeddedSQL {
             System.out.println("5. Practice Unexcused Absences Report (Aggregates & Player Breakdown)");
             System.out.println("6. Stadium Operations Staffing Breakdown (Job Roles & Shift Coverage)");
             System.out.println("7. Players who generate more yards than average for their position");
+            System.out.println("8. NFL compliance audit");
             System.out.println("9. < EXIT");
 
             switch (readChoice()){
@@ -389,6 +390,7 @@ public class EmbeddedSQL {
                case 5: Query5(esql); break;
                case 6: Query6(esql); break;
                case 7: Query7(esql); break;
+               case 8: Query8(esql); break;
                case 9: keepon = false; break;
                default : System.out.println("Unrecognized choice!"); break;
             }
@@ -3454,6 +3456,165 @@ public class EmbeddedSQL {
             int rowCount = printResultSet(rs);
             System.out.println("\ntotal player(s): " + rowCount);
          }
+      }catch(Exception e){
+         System.err.println(e.getMessage());
+      }
+   }
+
+
+   // =========================================================================
+   // QUERY 8: NFL COMPLIANCE AUDIT
+   // =========================================================================
+
+   public static void Query8(EmbeddedSQL esql){
+      try{
+         System.out.println("\n==========================================================================================================");
+         System.out.println("                                       NFL COMPLIANCE AUDIT REPORT");
+         System.out.println("==========================================================================================================\n");
+
+         // Unified SQL audit query covering:
+         //   1) Active vs. Practice Squad Limit Audit (53-man active limit, 16/17-man practice squad limit)
+         //   2) Duplicate Active Jersey Number Check (no two active/regular players share a jersey_number)
+         //   3) Head Coach Cardinality Check (at most 1 Head Coach in Coaches)
+         //   4) Total Franchise Payroll by Department (UNION ALL across all 7 employee tables)
+         String query =
+            "WITH RosterCounts AS ( " +
+            "   SELECT " +
+            "      COUNT(*) FILTER (WHERE LOWER(regular_practice_squad) = 'regular') AS active_count, " +
+            "      COUNT(*) FILTER (WHERE LOWER(regular_practice_squad) = 'practice squad') AS ps_count " +
+            "   FROM Team_Players " +
+            "), " +
+            "DuplicateJerseys AS ( " +
+            "   SELECT " +
+            "      jersey_number, " +
+            "      COUNT(*) AS player_count, " +
+            "      STRING_AGG('#' || jersey_number || ' ' || INITCAP(fname || ' ' || lname) || ' (pid=' || pid || ')', ', ' ORDER BY pid) AS players " +
+            "   FROM Team_Players " +
+            "   WHERE LOWER(regular_practice_squad) = 'regular' " +
+            "     AND jersey_number IS NOT NULL " +
+            "   GROUP BY jersey_number " +
+            "   HAVING COUNT(*) > 1 " +
+            "), " +
+            "HeadCoachCount AS ( " +
+            "   SELECT " +
+            "      COUNT(*) AS hc_count, " +
+            "      COALESCE(STRING_AGG(INITCAP(fname || ' ' || lname) || ' (cid=' || cid || ')', ', ' ORDER BY cid), 'None') AS head_coaches " +
+            "   FROM Coaches " +
+            "   WHERE LOWER(position) = 'head coach' " +
+            "), " +
+            "PayrollByDept AS ( " +
+            "   SELECT 1 AS dept_order, 'Team Players' AS department, COUNT(*) AS headcount, COALESCE(SUM(salary), 0)::numeric(14,2) AS total_salary, COALESCE(ROUND(AVG(salary)::numeric, 2), 0.00) AS avg_salary FROM Team_Players " +
+            "   UNION ALL " +
+            "   SELECT 2 AS dept_order, 'Coaches' AS department, COUNT(*) AS headcount, COALESCE(SUM(salary), 0)::numeric(14,2) AS total_salary, COALESCE(ROUND(AVG(salary)::numeric, 2), 0.00) AS avg_salary FROM Coaches " +
+            "   UNION ALL " +
+            "   SELECT 3 AS dept_order, 'Managers' AS department, COUNT(*) AS headcount, COALESCE(SUM(salary), 0)::numeric(14,2) AS total_salary, COALESCE(ROUND(AVG(salary)::numeric, 2), 0.00) AS avg_salary FROM Managers " +
+            "   UNION ALL " +
+            "   SELECT 4 AS dept_order, 'Team Doctors' AS department, COUNT(*) AS headcount, COALESCE(SUM(salary), 0)::numeric(14,2) AS total_salary, COALESCE(ROUND(AVG(salary)::numeric, 2), 0.00) AS avg_salary FROM Team_Doctors " +
+            "   UNION ALL " +
+            "   SELECT 5 AS dept_order, 'Trainers' AS department, COUNT(*) AS headcount, COALESCE(SUM(salary), 0)::numeric(14,2) AS total_salary, COALESCE(ROUND(AVG(salary)::numeric, 2), 0.00) AS avg_salary FROM Trainers " +
+            "   UNION ALL " +
+            "   SELECT 6 AS dept_order, 'Statistical Team' AS department, COUNT(*) AS headcount, COALESCE(SUM(salary), 0)::numeric(14,2) AS total_salary, COALESCE(ROUND(AVG(salary)::numeric, 2), 0.00) AS avg_salary FROM Statistical_Team " +
+            "   UNION ALL " +
+            "   SELECT 7 AS dept_order, 'Regular Staff' AS department, COUNT(*) AS headcount, COALESCE(SUM(salary), 0)::numeric(14,2) AS total_salary, COALESCE(ROUND(AVG(salary)::numeric, 2), 0.00) AS avg_salary FROM Regular_Staff " +
+            ") " +
+            "SELECT " +
+            "   1 AS section_order, " +
+            "   1 AS row_order, " +
+            "   'Active Roster Limit (53-Man Max)' AS col1, " +
+            "   CAST(active_count AS VARCHAR) || ' / 53' AS col2, " +
+            "   'Max 53 active (Regular) players' AS col3, " +
+            "   CASE WHEN active_count <= 53 THEN 'PASS (Within Limit)' ELSE 'FAIL (Exceeds 53-Man Limit by ' || (active_count - 53) || ')' END AS col4 " +
+            "FROM RosterCounts " +
+            "UNION ALL " +
+            "SELECT " +
+            "   1 AS section_order, " +
+            "   2 AS row_order, " +
+            "   'Practice Squad Limit (16/17-Man Max)' AS col1, " +
+            "   CAST(ps_count AS VARCHAR) || ' / 16 (17 w/ Intl)' AS col2, " +
+            "   'Max 16 standard (or 17 w/ International pathway)' AS col3, " +
+            "   CASE " +
+            "      WHEN ps_count <= 16 THEN 'PASS (Within 16-Man Limit)' " +
+            "      WHEN ps_count = 17 THEN 'PASS (17-Man Intl Pathway Limit)' " +
+            "      ELSE 'FAIL (Exceeds 17-Man Limit by ' || (ps_count - 17) || ')' " +
+            "   END AS col4 " +
+            "FROM RosterCounts " +
+            "UNION ALL " +
+            "SELECT " +
+            "   1 AS section_order, " +
+            "   3 AS row_order, " +
+            "   'Active Jersey Number Uniqueness' AS col1, " +
+            "   CAST((SELECT COUNT(*) FROM DuplicateJerseys) AS VARCHAR) || ' duplicate number(s)' AS col2, " +
+            "   COALESCE((SELECT STRING_AGG(players, ' | ' ORDER BY jersey_number) FROM DuplicateJerseys), 'No duplicate active jersey numbers') AS col3, " +
+            "   CASE WHEN (SELECT COUNT(*) FROM DuplicateJerseys) = 0 THEN 'PASS (All Active Jerseys Unique)' ELSE 'FAIL (Duplicate Active Jerseys Found)' END AS col4 " +
+            "UNION ALL " +
+            "SELECT " +
+            "   1 AS section_order, " +
+            "   4 AS row_order, " +
+            "   'Head Coach Cardinality (At Most 1)' AS col1, " +
+            "   CAST(hc_count AS VARCHAR) || ' Head Coach(es)' AS col2, " +
+            "   head_coaches AS col3, " +
+            "   CASE WHEN hc_count <= 1 THEN 'PASS (At Most 1 Head Coach)' ELSE 'FAIL (Multiple Head Coaches Employed)' END AS col4 " +
+            "FROM HeadCoachCount " +
+            "UNION ALL " +
+            "SELECT " +
+            "   2 AS section_order, " +
+            "   dept_order AS row_order, " +
+            "   department AS col1, " +
+            "   CAST(headcount AS VARCHAR) AS col2, " +
+            "   '$' || TO_CHAR(total_salary, 'FM999,999,990.00') AS col3, " +
+            "   '$' || TO_CHAR(avg_salary, 'FM999,999,990.00') AS col4 " +
+            "FROM PayrollByDept " +
+            "UNION ALL " +
+            "SELECT " +
+            "   2 AS section_order, " +
+            "   99 AS row_order, " +
+            "   'TOTAL FRANCHISE PAYROLL' AS col1, " +
+            "   CAST(SUM(headcount) AS VARCHAR) AS col2, " +
+            "   '$' || TO_CHAR(SUM(total_salary), 'FM999,999,990.00') AS col3, " +
+            "   '$' || TO_CHAR(COALESCE(ROUND(SUM(total_salary) / NULLIF(SUM(headcount), 0), 2), 0.00), 'FM999,999,990.00') AS col4 " +
+            "FROM PayrollByDept " +
+            "ORDER BY section_order ASC, row_order ASC;";
+
+         List<String[]> complianceRows = new ArrayList<>();
+         List<String[]> payrollRows = new ArrayList<>();
+         int failedChecks = 0;
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            while (rs.next()) {
+               int section = rs.getInt("section_order");
+               if (section == 1) {
+                  String status = rs.getString("col4");
+                  if (status != null && status.startsWith("FAIL")) failedChecks++;
+                  complianceRows.add(new String[] {
+                     rs.getString("col1"),
+                     rs.getString("col2"),
+                     rs.getString("col3"),
+                     status
+                  });
+               } else {
+                  payrollRows.add(new String[] {
+                     rs.getString("col1"),
+                     rs.getString("col2"),
+                     rs.getString("col3"),
+                     rs.getString("col4")
+                  });
+               }
+            }
+         }
+
+         System.out.println("[1] ROSTER, JERSEY & COACHING COMPLIANCE CHECKS");
+         printFormattedAsciiTable(
+            new String[] {"Compliance Rule", "Observed Value", "Audit Details", "Audit Status"},
+            complianceRows
+         );
+         System.out.println("Compliance Summary: " + (complianceRows.size() - failedChecks) + " / " + complianceRows.size() + " checks passed | " + failedChecks + " violation(s)\n");
+
+         System.out.println("[2] TOTAL FRANCHISE PAYROLL BY DEPARTMENT (ALL 7 EMPLOYEE ENTITIES)");
+         printFormattedAsciiTable(
+            new String[] {"Department", "Headcount", "Total Salary", "Avg Salary"},
+            payrollRows
+         );
       }catch(Exception e){
          System.err.println(e.getMessage());
       }
