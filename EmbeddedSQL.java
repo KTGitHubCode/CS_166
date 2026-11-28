@@ -376,7 +376,8 @@ public class EmbeddedSQL {
             System.out.println("3. Delete records from any table (with constraint & business rule checks)");
             System.out.println("4. Medical Report: Injured Players, Team Doctors & Trainers");
             System.out.println("5. Practice Unexcused Absences Report (Aggregates & Player Breakdown)");
-            System.out.println("6. Query 6");
+            System.out.println("6. Stadium Operations Staffing Breakdown (Job Roles & Shift Coverage)");
+            System.out.println("7. Players who generate more yards than average for their position");
             System.out.println("9. < EXIT");
 
             switch (readChoice()){
@@ -387,6 +388,7 @@ public class EmbeddedSQL {
                case 4: Query4(esql); break;
                case 5: Query5(esql); break;
                case 6: Query6(esql); break;
+               case 7: Query7(esql); break;
                case 9: keepon = false; break;
                default : System.out.println("Unrecognized choice!"); break;
             }
@@ -3174,23 +3176,286 @@ public class EmbeddedSQL {
       }
    }
 
+   private static String expandDayName(String abbrev) {
+      if (abbrev == null) return "Other";
+      switch (abbrev.trim().toUpperCase()) {
+         case "MON": return "MONDAY";
+         case "TUE": return "TUESDAY";
+         case "WED": return "WEDNESDAY";
+         case "THU": return "THURSDAY";
+         case "FRI": return "FRIDAY";
+         case "SAT": return "SATURDAY";
+         case "SUN": return "SUNDAY (GAME DAY)";
+         default:    return abbrev.trim().toUpperCase();
+      }
+   }
+
    public static void Query6(EmbeddedSQL esql){
       try{
-         String query = 
-            "SELECT s.address " +
-            "FROM suppliers s " +
-            "JOIN catalog c ON c.sid = s.sid " +
-            "JOIN parts p ON p.pid = c.pid " +
-            "WHERE LOWER(p.pname) = LOWER(";
+         System.out.println("\n==========================================================================================================");
+         System.out.println("                    STADIUM OPERATIONS STAFFING BREAKDOWN & SHIFT COVERAGE REPORT");
+         System.out.println("==========================================================================================================\n");
 
-         System.out.print("\tEnter parts name: $");
-         String input = in.readLine().trim().toLowerCase();
-         query += "'" + input.replace("'", "''") + "')";
+         // Joins Managers, Manages_reg_staff, and Regular_Staff using subqueries to:
+         //   1) Count distinct staff, supervising managers, and average weekly days per job_title,
+         //      comparing each role's count against the subquery average headcount across all roles.
+         //   2) Expand schedule shifts from Manages_reg_staff (handling NULL/empty schedules safely),
+         //      ordered chronologically by Day of Week (Mon -> Sun) and Start Time, and compare each
+         //      shift's staff coverage against the subquery average shift coverage.
+         String query =
+            "WITH RoleCounts AS ( " +
+            "   SELECT " +
+            "      INITCAP(rs.job_title) AS job_title, " +
+            "      COUNT(DISTINCT rs.jib) AS staff_count, " +
+            "      COUNT(DISTINCT m.mid) AS manager_count, " +
+            "      COALESCE(ROUND(AVG(mrs.days), 1), 0.0) AS avg_days_per_week, " +
+            "      COALESCE(STRING_AGG(DISTINCT INITCAP(m.fname || ' ' || m.lname), ', '), 'Unassigned') AS supervising_managers " +
+            "   FROM Regular_Staff rs " +
+            "   JOIN Manages_reg_staff mrs ON rs.jib = mrs.jib " +
+            "   JOIN Managers m ON mrs.mid = m.mid " +
+            "   GROUP BY INITCAP(rs.job_title) " +
+            "), " +
+            "ShiftAssignments AS ( " +
+            "   SELECT " +
+            "      rs.jib, " +
+            "      INITCAP(rs.job_title) AS job_title, " +
+            "      INITCAP(m.fname || ' ' || m.lname) AS manager_name, " +
+            "      UPPER(TRIM(unnest( " +
+            "         CASE " +
+            "            WHEN mrs.schedule IS NULL OR array_length(mrs.schedule, 1) IS NULL " +
+            "               THEN ARRAY['unscheduled']::varchar[] " +
+            "            ELSE mrs.schedule " +
+            "         END " +
+            "      ))) AS shift_slot " +
+            "   FROM Managers m " +
+            "   JOIN Manages_reg_staff mrs ON m.mid = mrs.mid " +
+            "   JOIN Regular_Staff rs ON mrs.jib = rs.jib " +
+            "), " +
+            "ShiftCoverage AS ( " +
+            "   SELECT " +
+            "      sa.shift_slot, " +
+            "      SPLIT_PART(sa.shift_slot, ' ', 1) AS day_abbrev, " +
+            "      NULLIF(SPLIT_PART(sa.shift_slot, ' ', 2), '') AS time_window, " +
+            "      CASE SPLIT_PART(sa.shift_slot, ' ', 1) " +
+            "         WHEN 'MON' THEN 1 " +
+            "         WHEN 'TUE' THEN 2 " +
+            "         WHEN 'WED' THEN 3 " +
+            "         WHEN 'THU' THEN 4 " +
+            "         WHEN 'FRI' THEN 5 " +
+            "         WHEN 'SAT' THEN 6 " +
+            "         WHEN 'SUN' THEN 7 " +
+            "         ELSE 8 " +
+            "      END AS day_order, " +
+            "      COUNT(DISTINCT sa.jib) AS assigned_staff, " +
+            "      STRING_AGG(DISTINCT sa.job_title, ', ' ORDER BY sa.job_title) AS roles_covered, " +
+            "      STRING_AGG(DISTINCT sa.manager_name, ', ' ORDER BY sa.manager_name) AS managers_on_shift " +
+            "   FROM ShiftAssignments sa " +
+            "   WHERE sa.shift_slot <> '' " +
+            "   GROUP BY sa.shift_slot " +
+            ") " +
+            "SELECT " +
+            "   1 AS section_order, " +
+            "   rc.staff_count AS sort_primary, " +
+            "   rc.job_title AS item_label, " +
+            "   '' AS day_abbrev, " +
+            "   '' AS time_window, " +
+            "   CAST(rc.staff_count AS VARCHAR) AS headcount, " +
+            "   CAST(rc.manager_count AS VARCHAR) AS manager_count, " +
+            "   CAST(rc.avg_days_per_week AS VARCHAR) AS avg_days, " +
+            "   rc.supervising_managers AS detail_col_1, " +
+            "   '' AS detail_col_2, " +
+            "   CASE " +
+            "      WHEN rc.staff_count <= (SELECT AVG(staff_count) FROM RoleCounts) " +
+            "         THEN 'UNDERSTAFFED (<= Avg ' || (SELECT ROUND(AVG(staff_count), 1) FROM RoleCounts) || ')' " +
+            "      ELSE 'Adequately Staffed' " +
+            "   END AS staffing_status " +
+            "FROM RoleCounts rc " +
+            "UNION ALL " +
+            "SELECT " +
+            "   2 AS section_order, " +
+            "   sc.day_order AS sort_primary, " +
+            "   sc.shift_slot AS item_label, " +
+            "   sc.day_abbrev, " +
+            "   COALESCE(sc.time_window, 'UNSCHEDULED') AS time_window, " +
+            "   CAST(sc.assigned_staff AS VARCHAR) AS headcount, " +
+            "   '' AS manager_count, " +
+            "   '' AS avg_days, " +
+            "   sc.roles_covered AS detail_col_1, " +
+            "   sc.managers_on_shift AS detail_col_2, " +
+            "   CASE " +
+            "      WHEN sc.assigned_staff <= (SELECT AVG(assigned_staff) FROM ShiftCoverage) " +
+            "         THEN 'UNDERSTAFFED (<= Avg ' || (SELECT ROUND(AVG(assigned_staff), 1) FROM ShiftCoverage) || ')' " +
+            "      ELSE 'Normal Coverage' " +
+            "   END AS staffing_status " +
+            "FROM ShiftCoverage sc " +
+            "ORDER BY section_order ASC, sort_primary ASC, item_label ASC;";
 
-         int rowCount = esql.executeQuery(query);
-         System.out.println ("total row(s): " + rowCount);
+         List<String[]> roleRows = new ArrayList<>();
+         List<String[]> shiftRows = new ArrayList<>();
+         int understaffedRoles = 0;
+         int understaffedShifts = 0;
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            while (rs.next()) {
+               int section = rs.getInt("section_order");
+               String status = rs.getString("staffing_status");
+               if (section == 1) {
+                  if (status != null && status.startsWith("UNDERSTAFFED")) understaffedRoles++;
+                  roleRows.add(new String[] {
+                     rs.getString("item_label"),
+                     rs.getString("headcount"),
+                     rs.getString("manager_count"),
+                     rs.getString("avg_days"),
+                     rs.getString("detail_col_1"),
+                     status
+                  });
+               } else {
+                  if (status != null && status.startsWith("UNDERSTAFFED")) understaffedShifts++;
+                  shiftRows.add(new String[] {
+                     rs.getString("day_abbrev"),
+                     rs.getString("time_window"),
+                     rs.getString("headcount"),
+                     rs.getString("detail_col_1"),
+                     rs.getString("detail_col_2"),
+                     status
+                  });
+               }
+            }
+         }
+
+         System.out.println("[1] STADIUM OPERATIONS HEADCOUNT BY JOB TITLE (JOINED VIA MANAGES_REG_STAFF)");
+         printFormattedAsciiTable(
+            new String[] {"Job Title", "Staff", "Managers", "Avg Days/Wk", "Supervising Manager(s)", "Staffing Status"},
+            roleRows
+         );
+         System.out.println("Summary: " + roleRows.size() + " job categories | " + understaffedRoles + " understaffed role(s)\n");
+
+         System.out.println("[2] WEEKLY SHIFT COVERAGE & UNDERSTAFFED SHIFTS (CHRONOLOGICAL: MON -> SUN)");
+         if (shiftRows.isEmpty()) {
+            System.out.println("(No shift records found)");
+         } else {
+            // Compute unified column widths across all days so every day's table aligns cleanly
+            String[] shiftHeaders = new String[] {"Time Window", "Staff", "Job Roles Covered", "Supervising Manager(s)", "Shift Status"};
+            int numCol = shiftHeaders.length;
+            int[] colWidths = new int[numCol];
+            for (int i = 0; i < numCol; i++) {
+               colWidths[i] = shiftHeaders[i].length();
+            }
+            for (String[] r : shiftRows) {
+               // r[0]=day_abbrev, r[1]=time_window, r[2]=headcount, r[3]=roles, r[4]=managers, r[5]=status
+               for (int i = 0; i < numCol; i++) {
+                  String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
+                  if (val.length() > colWidths[i]) {
+                     colWidths[i] = val.length();
+                  }
+               }
+            }
+
+            StringBuilder border = new StringBuilder("+");
+            for (int w : colWidths) {
+               for (int j = 0; j < w + 2; j++) border.append("-");
+               border.append("+");
+            }
+            String borderLine = border.toString();
+
+            System.out.println(borderLine);
+            System.out.print("|");
+            for (int i = 0; i < numCol; i++) {
+               System.out.printf(" %-" + colWidths[i] + "s |", shiftHeaders[i]);
+            }
+            System.out.println();
+            System.out.println(borderLine);
+
+            String currentDay = "";
+            for (String[] r : shiftRows) {
+               String day = r[0];
+               if (!day.equals(currentDay)) {
+                  if (!currentDay.isEmpty()) {
+                     System.out.println(borderLine);
+                  }
+                  currentDay = day;
+                  String dayBanner = ">> " + expandDayName(day);
+                  int innerWidth = borderLine.length() - 4;
+                  System.out.printf("| %-" + innerWidth + "s |%n", dayBanner);
+                  System.out.println(borderLine);
+               }
+               System.out.print("|");
+               for (int i = 0; i < numCol; i++) {
+                  String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
+                  System.out.printf(" %-" + colWidths[i] + "s |", val);
+               }
+               System.out.println();
+            }
+            System.out.println(borderLine);
+         }
+         System.out.println("Summary: " + shiftRows.size() + " distinct shifts | " + understaffedShifts + " understaffed shift(s)");
       }catch(Exception e){
-         System.err.println (e.getMessage());
+         System.err.println(e.getMessage());
+      }
+   }
+
+
+   // =========================================================================
+   // QUERY 7: PLAYERS WHO GENERATE MORE YARDS THAN AVERAGE FOR THEIR POSITION
+   // =========================================================================
+
+   public static void Query7(EmbeddedSQL esql){
+      try{
+         System.out.println("\n========================================================================================");
+         System.out.println("            PLAYERS WHO GENERATE MORE YARDS THAN AVERAGE FOR THEIR POSITION");
+         System.out.println("========================================================================================\n");
+
+         String query =
+            "WITH All_Offensive_Players AS ( " +
+            "    SELECT " +
+            "        tp.pid AS player_id, " +
+            "        tp.fname, " +
+            "        tp.lname, " +
+            "        tp.positions, " +
+            "        'team player' AS player_type, " +
+            "        (osh.passing_yards + " +
+            "         osh.rushing_yards + " +
+            "         osh.receiving_yards) AS total_yards " +
+            "    FROM Team_Players tp " +
+            "    JOIN Offensive_Stats_Home osh " +
+            "        ON tp.pid = osh.pid " +
+            "    UNION ALL " +
+            "    SELECT " +
+            "        op.opid AS player_id, " +
+            "        op.fname, " +
+            "        op.lname, " +
+            "        op.positions, " +
+            "        op.team AS player_type, " +
+            "        (osa.passing_yards + " +
+            "         osa.rushing_yards + " +
+            "         osa.receiving_yards) AS total_yards " +
+            "    FROM Opposing_Players op " +
+            "    JOIN Offensive_Stats_Away osa " +
+            "        ON op.opid = osa.opid " +
+            ") " +
+            "SELECT " +
+            "    a1.player_id, " +
+            "    INITCAP(a1.fname || ' ' || a1.lname) AS player_name, " +
+            "    INITCAP(a1.positions) AS position, " +
+            "    INITCAP(a1.player_type) AS player_type, " +
+            "    a1.total_yards " +
+            "FROM All_Offensive_Players a1 " +
+            "WHERE a1.total_yards > " +
+            "( " +
+            "    SELECT AVG(a2.total_yards) " +
+            "    FROM All_Offensive_Players a2 " +
+            "    WHERE a2.positions = a1.positions " +
+            ") " +
+            "ORDER BY a1.positions, a1.total_yards DESC;";
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            int rowCount = printResultSet(rs);
+            System.out.println("\ntotal player(s): " + rowCount);
+         }
+      }catch(Exception e){
+         System.err.println(e.getMessage());
       }
    }
 
