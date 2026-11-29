@@ -370,22 +370,22 @@ public class EmbeddedSQL {
          while(keepon) {
             System.out.println("\nMAIN MENU");
             System.out.println("---------");
-            System.out.println("0. Insert a new record into any table");
-            System.out.println("1. Search and retrieve records across any table");
-            System.out.println("2. Update existing records in any table (with before & after view)");
-            System.out.println("3. Delete records from any table (with constraint & business rule checks)");
-            System.out.println("4. Medical Report: Injured Players, Team Doctors & Trainers");
-            System.out.println("5. Practice Unexcused Absences Report (Aggregates & Player Breakdown)");
-            System.out.println("6. Stadium Operations Staffing Breakdown (Job Roles & Shift Coverage)");
-            System.out.println("7. Players who generate more yards than average for their position");
-            System.out.println("8. NFL compliance audit");
-            System.out.println("9. Franchise Hierarchy Report: Player Mentorship Pairs & Coaching Chain of Command");
+            System.out.println("0.  Insert a New Record into Any Table");
+            System.out.println("1.  Search and Retrieve Records Across Any Table");
+            System.out.println("2.  Update Existing Records in Any Table (Before & After View)");
+            System.out.println("3.  Delete Records from Any Table (Constraint & Rule Checks)");
+            System.out.println("4.  Medical Report: Injured Players, Team Doctors & Trainers");
+            System.out.println("5.  Practice Unexcused Absences Report (Aggregates & Breakdown)");
+            System.out.println("6.  Stadium Operations Staffing Breakdown (Roles & Shift Coverage)");
+            System.out.println("7.  Positional Yardage Leaders Report (Above-Average Producers)");
+            System.out.println("8.  NFL Compliance Audit Report (Roster, Cap & Eligibility Rules)");
+            System.out.println("9.  Franchise Hierarchy Report (Mentorship & Coaching Chain)");
             System.out.println("10. Special Teams Kicking & Return Summary (Home Players)");
-            System.out.println("11. Opponent & Team Scouting Coverage (Statistical Analysts Focus Audit)");
-            System.out.println("12. Game-Day Eligibility & Universal Clearance Audit (Universal Quantification)");
-            System.out.println("13. Roster Value & Performance Ranking by Unit (Top Performers & Cap Bubble Audit)");
+            System.out.println("11. Opponent & Team Scouting Coverage (Analysts Focus Audit)");
+            System.out.println("12. Game-Day Eligibility & Clearance Audit (Universal Check)");
+            System.out.println("13. Roster Value & Performance Ranking by Unit (Cap Audit)");
             System.out.println("14. Complete Team Players & Cumulative Stats Report (All Units)");
-            System.out.println("999. < EXIT");
+            System.out.println("99. Exit");
 
             switch (readChoice()){
                case 0: QueryExample(esql); break;
@@ -403,7 +403,7 @@ public class EmbeddedSQL {
                case 12: Query12(esql); break;
                case 13: Query13(esql); break;
                case 14: Query14(esql); break;
-               case 999: keepon = false; break;
+               case 99: keepon = false; break;
                default : System.out.println("Unrecognized choice!"); break;
             }
          }
