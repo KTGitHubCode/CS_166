@@ -382,6 +382,7 @@ public class EmbeddedSQL {
             System.out.println("9. Franchise Hierarchy Report: Player Mentorship Pairs & Coaching Chain of Command");
             System.out.println("10. Special Teams Kicking & Return Summary (Home Players)");
             System.out.println("11. Opponent & Team Scouting Coverage (Statistical Analysts Focus Audit)");
+            System.out.println("12. Game-Day Eligibility & Universal Clearance Audit (Universal Quantification)");
             System.out.println("999. < EXIT");
 
             switch (readChoice()){
@@ -397,6 +398,7 @@ public class EmbeddedSQL {
                case 9: Query9(esql); break;
                case 10: Query10(esql); break;
                case 11: Query11(esql); break;
+               case 12: Query12(esql); break;
                case 999: keepon = false; break;
                default : System.out.println("Unrecognized choice!"); break;
             }
@@ -4258,6 +4260,229 @@ public class EmbeddedSQL {
             System.out.println(borderLine);
          }
          System.out.println("Total scouting report(s) audited: " + detailRows.size());
+      }catch(Exception e){
+         System.err.println(e.getMessage());
+      }
+   }
+
+// =========================================================================
+   // QUERY 12: GAME-DAY ELIGIBILITY & UNIVERSAL CLEARANCE AUDIT
+   // =========================================================================
+
+   public static void Query12(EmbeddedSQL esql){
+      try{
+         System.out.println("\n==========================================================================================================");
+         System.out.println("              GAME-DAY ELIGIBILITY & UNIVERSAL CLEARANCE AUDIT (80% ATTENDANCE THRESHOLD)");
+         System.out.println("==========================================================================================================\n");
+
+         String query =
+            "WITH PlayerEvaluation AS ( " +
+            "   SELECT " +
+            "      tp.pid, " +
+            "      INITCAP(tp.fname || ' ' || tp.lname) || ' (#' || COALESCE(CAST(tp.jersey_number AS VARCHAR), 'N/A') || ')' AS player_label, " +
+            "      UPPER(tp.positions) AS positions, " +
+            "      INITCAP(tp.regular_practice_squad) AS roster_tier, " +
+            "      UPPER(tp.health_status) AS health_status, " +
+            "      (SELECT COUNT(*) FROM Practices_In pi WHERE pi.pid = tp.pid) AS assigned_practices, " +
+            "      (SELECT COUNT(*) FROM Practices_In pi WHERE pi.pid = tp.pid AND pi.did_practice = TRUE) AS practices_attended, " +
+            "      (SELECT COUNT(*) FROM Practices_In pi WHERE pi.pid = tp.pid AND pi.did_practice = FALSE) AS practices_missed, " +
+            "      (SELECT COUNT(*) FROM Works_on w WHERE w.pid = tp.pid) AS total_trainer_evals, " +
+            "      (SELECT COUNT(*) FROM Works_on w WHERE w.pid = tp.pid AND w.recommends IS FALSE) AS trainer_holdouts, " +
+            "      NOT EXISTS ( " +
+            "         SELECT 1 " +
+            "         FROM Works_on w " +
+            "         WHERE w.pid = tp.pid " +
+            "           AND w.recommends IS FALSE " +
+            "      ) AS cleared_all_trainer_checks " +
+            "   FROM Team_Players tp " +
+            "), " +
+            "PlayerRates AS ( " +
+            "   SELECT " +
+            "      *, " +
+            "      CASE " +
+            "         WHEN assigned_practices > 0 " +
+            "            THEN ROUND((practices_attended::numeric / assigned_practices::numeric) * 100, 0) " +
+            "         ELSE NULL " +
+            "      END AS attended_pct, " +
+            "      CASE " +
+            "         WHEN assigned_practices > 0 " +
+            "          AND (practices_attended::numeric / assigned_practices::numeric) < 0.80 " +
+            "         THEN TRUE " +
+            "         ELSE FALSE " +
+            "      END AS below_80_pct_attendance " +
+            "   FROM PlayerEvaluation " +
+            "), " +
+            "ClassifiedPlayers AS ( " +
+            "   SELECT " +
+            "      *, " +
+            "      CASE " +
+            "         WHEN LOWER(roster_tier) = 'regular' " +
+            "          AND health_status = 'HEALTHY' " +
+            "          AND assigned_practices > 0 " +
+            "          AND NOT below_80_pct_attendance " +
+            "          AND cleared_all_trainer_checks " +
+            "         THEN 1 " +
+            "         WHEN health_status <> 'HEALTHY' " +
+            "           OR NOT cleared_all_trainer_checks " +
+            "           OR below_80_pct_attendance " +
+            "         THEN 2 " +
+            "         WHEN LOWER(roster_tier) <> 'regular' " +
+            "         THEN 3 " +
+            "         ELSE 4 " +
+            "      END AS category_code, " +
+            "      CASE " +
+            "         WHEN health_status IN ('OUT', 'IR') THEN 1 " +
+            "         WHEN health_status <> 'HEALTHY' THEN 2 " +
+            "         ELSE 3 " +
+            "      END AS severity_order, " +
+            "      CASE " +
+            "         WHEN health_status IN ('OUT', 'IR') THEN 'RULED OUT (MEDICAL / TRAINER HOLDOUT)' " +
+            "         WHEN health_status <> 'HEALTHY' THEN 'GAME-TIME DECISION (QUESTIONABLE)' " +
+            "         ELSE 'ATTENDANCE HOLD (< 80% PRACTICE PARTICIPATION)' " +
+            "      END AS severity_banner, " +
+            "      TRIM(BOTH ' + ' FROM " +
+            "         (CASE WHEN health_status <> 'HEALTHY' THEN 'Medical (' || health_status || ') + ' ELSE '' END) || " +
+            "         (CASE WHEN NOT cleared_all_trainer_checks THEN 'Trainer Holdout + ' ELSE '' END) || " +
+            "         (CASE WHEN below_80_pct_attendance THEN '< 80% Practice Participation + ' ELSE '' END) " +
+            "      ) AS concise_blockers " +
+            "   FROM PlayerRates " +
+            ") " +
+            "SELECT " +
+            "   category_code, " +
+            "   severity_order, " +
+            "   severity_banner, " +
+            "   pid, " +
+            "   player_label, " +
+            "   positions, " +
+            "   health_status, " +
+            "   CASE " +
+            "      WHEN assigned_practices = 0 THEN '0 logged' " +
+            "      ELSE practices_attended || '/' || assigned_practices || ' (' || attended_pct || '% attended)' " +
+            "   END AS practice_attendance, " +
+            "   CASE " +
+            "      WHEN total_trainer_evals = 0 THEN '0/0 (N/A)' " +
+            "      WHEN trainer_holdouts > 0 THEN (total_trainer_evals - trainer_holdouts) || '/' || total_trainer_evals || ' (HOLD)' " +
+            "      ELSE (total_trainer_evals - trainer_holdouts) || '/' || total_trainer_evals || ' (CLEARED)' " +
+            "   END AS trainer_clearance, " +
+            "   CASE " +
+            "      WHEN category_code = 1 THEN 'CLEARED FOR GAME DAY' " +
+            "      ELSE concise_blockers " +
+            "   END AS audit_status " +
+            "FROM ClassifiedPlayers " +
+            "ORDER BY category_code ASC, severity_order ASC, pid ASC;";
+
+         List<String[]> clearedRows = new ArrayList<>();
+         List<String[]> flaggedRows = new ArrayList<>();
+         int practiceSquadCount = 0;
+         int unloggedActiveCount = 0;
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            while (rs.next()) {
+               int cat = rs.getInt("category_code");
+               if (cat == 1) {
+                  clearedRows.add(new String[] {
+                     rs.getString("player_label"),
+                     rs.getString("positions"),
+                     rs.getString("health_status"),
+                     rs.getString("practice_attendance"),
+                     rs.getString("trainer_clearance"),
+                     rs.getString("audit_status")
+                  });
+               } else if (cat == 2) {
+                  flaggedRows.add(new String[] {
+                     rs.getString("severity_banner"),
+                     rs.getString("player_label"),
+                     rs.getString("positions"),
+                     rs.getString("health_status"),
+                     rs.getString("practice_attendance"),
+                     rs.getString("trainer_clearance"),
+                     rs.getString("audit_status")
+                  });
+               } else if (cat == 3) {
+                  practiceSquadCount++;
+               } else {
+                  unloggedActiveCount++;
+               }
+            }
+         }
+
+         int totalEvaluated = clearedRows.size() + flaggedRows.size() + practiceSquadCount + unloggedActiveCount;
+
+         System.out.println("[1] ROSTER ELIGIBILITY OVERVIEW (" + totalEvaluated + " TOTAL PLAYERS AUDITED)");
+         List<String[]> summaryRows = new ArrayList<>();
+         summaryRows.add(new String[] {"Game-Day Cleared (Active + Healthy + >=80% Attended + 0 Holdouts)", String.valueOf(clearedRows.size())});
+         summaryRows.add(new String[] {"Flagged / Held Out (Injury, Trainer Holdout, or <80% Attended)", String.valueOf(flaggedRows.size())});
+         summaryRows.add(new String[] {"Active Roster — Pending Practice Log (Healthy, 0 Logs)", String.valueOf(unloggedActiveCount)});
+         summaryRows.add(new String[] {"Practice Squad (Ineligible for 53-Man Game-Day Activation)", String.valueOf(practiceSquadCount)});
+         printFormattedAsciiTable(
+            new String[] {"Eligibility Classification", "Count"},
+            summaryRows
+         );
+         System.out.println();
+
+         System.out.println("[2] CLEARED GAME-DAY PLAYERS (>= 80% PRACTICE PARTICIPATION & 100% TRAINER CLEARANCE)");
+         printFormattedAsciiTable(
+            new String[] {"Player", "Pos", "Health", "Practices", "Trainer Evals", "Status"},
+            clearedRows
+         );
+         System.out.println();
+
+         System.out.println("[3] FLAGGED / HELD-OUT PLAYERS (GROUPED BY SEVERITY TIER)");
+         if (flaggedRows.isEmpty()) {
+            System.out.println("(No flagged players)");
+         } else {
+            String[] headers = new String[] {"Player", "Pos", "Health", "Practices", "Trainer Evals", "Holdout Trigger(s)"};
+            int numCol = headers.length;
+            int[] colWidths = new int[numCol];
+            for (int i = 0; i < numCol; i++) {
+               colWidths[i] = headers[i].length();
+            }
+            for (String[] r : flaggedRows) {
+               for (int i = 0; i < numCol; i++) {
+                  String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
+                  if (val.length() > colWidths[i]) {
+                     colWidths[i] = val.length();
+                  }
+               }
+            }
+
+            StringBuilder border = new StringBuilder("+");
+            for (int w : colWidths) {
+               for (int j = 0; j < w + 2; j++) border.append("-");
+               border.append("+");
+            }
+            String borderLine = border.toString();
+
+            System.out.println(borderLine);
+            System.out.print("|");
+            for (int i = 0; i < numCol; i++) {
+               System.out.printf(" %-" + colWidths[i] + "s |", headers[i]);
+            }
+            System.out.println();
+            System.out.println(borderLine);
+
+            String currentTier = "";
+            for (String[] r : flaggedRows) {
+               String tier = r[0];
+               if (!tier.equals(currentTier)) {
+                  if (!currentTier.isEmpty()) {
+                     System.out.println(borderLine);
+                  }
+                  currentTier = tier;
+                  int innerWidth = borderLine.length() - 4;
+                  System.out.printf("| %-" + innerWidth + "s |%n", ">> " + tier);
+                  System.out.println(borderLine);
+               }
+               System.out.print("|");
+               for (int i = 0; i < numCol; i++) {
+                  String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
+                  System.out.printf(" %-" + colWidths[i] + "s |", val);
+               }
+               System.out.println();
+            }
+            System.out.println(borderLine);
+         }
       }catch(Exception e){
          System.err.println(e.getMessage());
       }
