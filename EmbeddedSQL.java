@@ -132,10 +132,53 @@ public class EmbeddedSQL {
       return rows.size();
    }
 
+   public static void printFormattedAsciiTable(String[] headers, List<String[]> rows) {
+      int numCol = headers.length;
+      int[] colWidths = new int[numCol];
+      for (int i = 0; i < numCol; i++) {
+         colWidths[i] = headers[i].length();
+      }
+      for (String[] row : rows) {
+         for (int i = 0; i < numCol; i++) {
+            String val = (row[i] == null) ? "NULL" : row[i];
+            row[i] = val;
+            if (val.length() > colWidths[i]) {
+               colWidths[i] = val.length();
+            }
+         }
+      }
+      if (rows.isEmpty()) {
+         System.out.println("(No records found)");
+         return;
+      }
+      StringBuilder border = new StringBuilder("+");
+      for (int w : colWidths) {
+         for (int j = 0; j < w + 2; j++) {
+            border.append("-");
+         }
+         border.append("+");
+      }
+      String borderLine = border.toString();
+      System.out.println(borderLine);
+      System.out.print("|");
+      for (int i = 0; i < numCol; i++) {
+         System.out.printf(" %-" + colWidths[i] + "s |", headers[i]);
+      }
+      System.out.println();
+      System.out.println(borderLine);
+      for (String[] row : rows) {
+         System.out.print("|");
+         for (int i = 0; i < numCol; i++) {
+            System.out.printf(" %-" + colWidths[i] + "s |", row[i]);
+         }
+         System.out.println();
+      }
+      System.out.println(borderLine);
+   }
+
    public static int printDetailedResultSet(ResultSet rs) throws SQLException {
       ResultSetMetaData rsmd = rs.getMetaData();
       int numCol = rsmd.getColumnCount();
-      int rowCount = 0;
 
       // Compute max label width so scalar fields align cleanly
       int maxLabelWidth = 0;
@@ -149,69 +192,117 @@ public class EmbeddedSQL {
          }
       }
 
+      // Pre-format each record block so we know total count and can automatically paginate in 20-record chunks
+      List<String> formattedRecords = new ArrayList<>();
       while (rs.next()) {
-         rowCount++;
-         System.out.println("================================================================================");
-         System.out.println(" RECORD #" + rowCount);
-         System.out.println("================================================================================");
-
+         StringBuilder sb = new StringBuilder();
          for (int i = 0; i < numCol; i++) {
             String label = labels[i];
             String val = rs.getString(i + 1);
 
             if (val == null) {
-               System.out.printf("  %-" + maxLabelWidth + "s : NULL%n", label);
+               sb.append(String.format("  %-" + maxLabelWidth + "s : NULL%n", label));
                continue;
             }
 
             // 1. PostgreSQL Array columns (e.g., list_of_plays, list_of_stats, schedule, field_goal_kick_lengths)
             if (colTypes[i] == Types.ARRAY) {
-               System.out.printf("  %-" + maxLabelWidth + "s :%n", label);
+               sb.append(String.format("  %-" + maxLabelWidth + "s :%n", label));
                Array sqlArr = rs.getArray(i + 1);
                Object rawArr = (sqlArr != null) ? sqlArr.getArray() : null;
                if (rawArr instanceof Object[]) {
                   Object[] items = (Object[]) rawArr;
                   if (items.length == 0) {
-                     System.out.println("      (empty list)");
+                     sb.append("      (empty list)\n");
                   } else {
                      for (Object item : items) {
-                        System.out.println("      - " + item);
+                        sb.append("      - ").append(item).append("\n");
                      }
                   }
                } else {
                   // Fallback for older JDBC drivers that return "{a,b,c}" as a String
                   String stripped = val.replaceAll("^\\{|\\}$", "");
                   if (stripped.isEmpty()) {
-                     System.out.println("      (empty list)");
+                     sb.append("      (empty list)\n");
                   } else {
                      for (String item : stripped.split(",")) {
-                        System.out.println("      - " + item.replaceAll("^\"|\"$", "").trim());
+                        sb.append("      - ").append(item.replaceAll("^\"|\"$", "").trim()).append("\n");
                      }
                   }
                }
             }
             // 2. Long semicolon-separated text logs (e.g., play_by_play, home_team_plays, away_team_plays)
             else if (val.contains(";") && val.length() > 45) {
-               System.out.printf("  %-" + maxLabelWidth + "s :%n", label);
+               sb.append(String.format("  %-" + maxLabelWidth + "s :%n", label));
                for (String item : val.split(";")) {
                   String trimmed = item.trim();
                   if (!trimmed.isEmpty()) {
-                     System.out.println("      - " + trimmed);
+                     sb.append("      - ").append(trimmed).append("\n");
                   }
                }
             }
             // 3. Standard single-line attributes
             else {
-               System.out.printf("  %-" + maxLabelWidth + "s : %s%n", label, val);
+               sb.append(String.format("  %-" + maxLabelWidth + "s : %s%n", label, val));
             }
          }
-         System.out.println();
+         formattedRecords.add(sb.toString());
       }
 
-      if (rowCount == 0) {
+      int totalRows = formattedRecords.size();
+      if (totalRows == 0) {
          System.out.println("(No records found)");
+         return 0;
       }
-      return rowCount;
+
+      final int chunkSize = 20;
+      boolean isPaginated = totalRows > chunkSize;
+
+      for (int start = 0; start < totalRows; start += chunkSize) {
+         int end = Math.min(start + chunkSize, totalRows);
+
+         for (int idx = start; idx < end; idx++) {
+            System.out.println("================================================================================");
+            System.out.println(" RECORD #" + (idx + 1) + (isPaginated ? " of " + totalRows : ""));
+            System.out.println("================================================================================");
+            System.out.println(formattedRecords.get(idx));
+         }
+
+         if (end < totalRows) {
+            int nextEnd = Math.min(end + chunkSize, totalRows);
+            System.out.println("--- Showing Records " + (start + 1) + " to " + end + " of " + totalRows + " ---");
+            boolean shouldContinue = false;
+            while (true) {
+               System.out.print("Enter 1 to continue (Records " + (end + 1) + " to " + nextEnd + "), or 0 to stop: ");
+               try {
+                  String line = in.readLine();
+                  if (line == null) {
+                     shouldContinue = false;
+                     break;
+                  }
+                  int nav = Integer.parseInt(line.trim());
+                  if (nav == 1) {
+                     System.out.println();
+                     shouldContinue = true;
+                     break;
+                  } else if (nav == 0) {
+                     System.out.println("(Stopped displaying remaining records)");
+                     shouldContinue = false;
+                     break;
+                  } else {
+                     System.out.println("Invalid input! Please enter 1 to continue or 0 to stop.");
+                  }
+               } catch (Exception e) {
+                  System.out.println("Invalid input! Please enter 1 to continue or 0 to stop.");
+               }
+            }
+            if (!shouldContinue) {
+               break;
+            }
+         }
+      }
+
+      return totalRows;
    }
 
    private static boolean hasListOrLongColumns(ResultSetMetaData rsmd) throws SQLException {
@@ -255,6 +346,7 @@ public class EmbeddedSQL {
       }
    }
 
+
    public static void main (String[] args) {
       if (args.length != 3) {
          System.err.println (
@@ -278,14 +370,22 @@ public class EmbeddedSQL {
          while(keepon) {
             System.out.println("\nMAIN MENU");
             System.out.println("---------");
-            System.out.println("0. Insert a new record into any table");
-            System.out.println("1. Search and retrieve records across any table");
-            System.out.println("2. Update existing records in any table (with before & after view)");
-            System.out.println("3. View franchise payroll (vw_franchise_payroll)");
-            System.out.println("4. Query 4");
-            System.out.println("5. Query 5");
-            System.out.println("6. Query 6");
-            System.out.println("9. < EXIT");
+            System.out.println("0.  Insert a New Record into Any Table");
+            System.out.println("1.  Search and Retrieve Records Across Any Table");
+            System.out.println("2.  Update Existing Records in Any Table (Before & After View)");
+            System.out.println("3.  Delete Records from Any Table (Constraint & Rule Checks)");
+            System.out.println("4.  Medical Report: Injured Players, Team Doctors & Trainers");
+            System.out.println("5.  Practice Unexcused Absences Report (Aggregates & Breakdown)");
+            System.out.println("6.  Stadium Operations Staffing Breakdown (Roles & Shift Coverage)");
+            System.out.println("7.  Positional Yardage Leaders Report (Above-Average Producers)");
+            System.out.println("8.  NFL Compliance Audit Report (Roster, Cap & Eligibility Rules)");
+            System.out.println("9.  Franchise Hierarchy Report (Mentorship & Coaching Chain)");
+            System.out.println("10. Special Teams Kicking & Return Summary (Home Players)");
+            System.out.println("11. Opponent & Team Scouting Coverage (Analysts Focus Audit)");
+            System.out.println("12. Game-Day Eligibility & Clearance Audit (Universal Check)");
+            System.out.println("13. Roster Value & Performance Ranking by Unit (Cap Audit)");
+            System.out.println("14. Complete Team Players & Cumulative Stats Report (All Units)");
+            System.out.println("99. Exit");
 
             switch (readChoice()){
                case 0: QueryExample(esql); break;
@@ -295,7 +395,15 @@ public class EmbeddedSQL {
                case 4: Query4(esql); break;
                case 5: Query5(esql); break;
                case 6: Query6(esql); break;
-               case 9: keepon = false; break;
+               case 7: Query7(esql); break;
+               case 8: Query8(esql); break;
+               case 9: Query9(esql); break;
+               case 10: Query10(esql); break;
+               case 11: Query11(esql); break;
+               case 12: Query12(esql); break;
+               case 13: Query13(esql); break;
+               case 14: Query14(esql); break;
+               case 99: keepon = false; break;
                default : System.out.println("Unrecognized choice!"); break;
             }
          }
@@ -369,7 +477,7 @@ public class EmbeddedSQL {
          System.out.print(prompt);
          String val = in.readLine();
          if (val != null && !val.trim().isEmpty()) {
-            return val.trim();
+            return val.trim().toLowerCase();
          }
          System.out.println("  [Error] This field is required and cannot be empty.");
       }
@@ -381,7 +489,7 @@ public class EmbeddedSQL {
       if (val == null || val.trim().isEmpty()) {
          return null;
       }
-      return val.trim();
+      return val.trim().toLowerCase();
    }
 
    private static Integer readInt(String prompt, boolean required, Integer min, Integer max) throws IOException {
@@ -536,7 +644,7 @@ public class EmbeddedSQL {
       List<String> cleaned = new ArrayList<>();
       for (String p : parts) {
          if (!p.trim().isEmpty()) {
-            cleaned.add(p.trim());
+            cleaned.add(p.trim().toLowerCase());
          }
       }
       return cleaned.isEmpty() ? null : cleaned.toArray(new String[0]);
@@ -675,11 +783,11 @@ public class EmbeddedSQL {
       Date hireDate = readDate("Hire Date (optional, YYYY-MM-DD): ", false);
       Integer exp = readInt("Experience in years (optional, >= 0): ", false, 0, null);
       String healthStatus = readOptionalString("Health Status (optional, defaults to 'Healthy'): ");
-      if (healthStatus == null) healthStatus = "Healthy";
+      if (healthStatus == null) healthStatus = "healthy";
       String squad = readEnum("Roster Type (required: 'Regular' or 'Practice Squad'): ",
-                              true, Arrays.asList("Regular", "Practice Squad"));
+                              true, Arrays.asList("regular", "practice squad"));
       Integer jersey = readInt("Jersey Number (optional, 0-99): ", false, 0, 99);
-      String positions = readRequiredString("Positions (required, e.g., 'QB' or 'WR, KR'): ").toUpperCase();
+      String positions = readRequiredString("Positions (required, e.g., 'QB' or 'WR, KR'): ").toLowerCase();
       int mid = readInt("Manager ID (mid, required existing Manager ID): ", true, null, null);
       Integer mentorPid = readInt("Mentor Player ID (optional existing pid, != pid): ", false, null, null);
 
@@ -722,7 +830,7 @@ public class EmbeddedSQL {
       Integer age = readInt("Age (optional, >= 18): ", false, 18, null);
       Integer exp = readInt("Experience in years (optional, >= 0): ", false, 0, null);
       String team = readRequiredString("Opposing Team Name (required): ");
-      String positions = readRequiredString("Positions (required, e.g., 'CB' or 'DE, EDGE'): ").toUpperCase();
+      String positions = readRequiredString("Positions (required, e.g., 'CB' or 'DE, EDGE'): ").toLowerCase();
 
       String sql = "INSERT INTO Opposing_Players (opid, fname, lname, height, weight, age, experience, team, positions) " +
                    "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)";
@@ -753,7 +861,7 @@ public class EmbeddedSQL {
       Integer exp = readInt("Experience in years (optional, >= 0): ", false, 0, null);
       String position = readRequiredString("Coaching Title/Position (required, e.g., 'Head Coach'): ");
       String unit = readEnum("Unit (optional: 'Offensive', 'Defensive', 'Special Teams', 'Both'): ",
-                             false, Arrays.asList("Offensive", "Defensive", "Special Teams", "Both"));
+                             false, Arrays.asList("offensive", "defensive", "special teams", "both"));
       int mid = readInt("Manager ID (mid, required existing Manager ID): ", true, null, null);
       Integer reportsTo = readInt("Reports To Coach ID (optional existing cid, != cid): ", false, null, null);
 
@@ -792,7 +900,7 @@ public class EmbeddedSQL {
       Date hireDate = readDate("Hire Date (optional, YYYY-MM-DD): ", false);
       Integer exp = readInt("Experience in years (optional, >= 0): ", false, 0, null);
       String focus = readEnum("Focus (required: 'Offensive', 'Defensive', 'Both'): ",
-                              true, Arrays.asList("Offensive", "Defensive", "Both"));
+                              true, Arrays.asList("offensive", "defensive", "both"));
 
       String sql = "INSERT INTO Statistical_Team (stid, fname, lname, salary, hire_date, experience, focus) " +
                    "VALUES (?, ?, ?, ?, ?, ?, ?)";
@@ -921,7 +1029,7 @@ public class EmbeddedSQL {
       System.out.println("\n-- Insert into Practices --");
       Date practiceDate = readDate("Date of Practice (required, YYYY-MM-DD): ", true);
       String session = readEnum("Session (required: 'Morning' or 'Afternoon'): ",
-                                true, Arrays.asList("Morning", "Afternoon"));
+                                true, Arrays.asList("morning", "afternoon"));
 
       String sql = "INSERT INTO Practices (date_of_practice, morning_afternoon) VALUES (?, ?)";
       try (PreparedStatement ps = conn.prepareStatement(sql)) {
@@ -1127,10 +1235,10 @@ public class EmbeddedSQL {
       int pid = readInt("Player ID (pid, required existing pid): ", true, null, null);
       Date practiceDate = readDate("Date of Practice (required existing Practice date, YYYY-MM-DD): ", true);
       String session = readEnum("Session (required: 'Morning' or 'Afternoon'): ",
-                                true, Arrays.asList("Morning", "Afternoon"));
+                                true, Arrays.asList("morning", "afternoon"));
       boolean didPractice = readBoolean("Did Practice? (required: true/false): ", true);
       String excusedStatus = readEnum("Excused/Unexcused (optional: 'Excused', 'Unexcused', or Enter for NULL): ",
-                                      false, Arrays.asList("Excused", "Unexcused"));
+                                      false, Arrays.asList("excused", "unexcused"));
 
       String sql = "INSERT INTO Practices_In (pid, date_of_practice, morning_afternoon, did_practice, excused_unexcused) " +
                    "VALUES (?, ?, ?, ?, ?)";
@@ -1843,7 +1951,7 @@ public class EmbeddedSQL {
 
                   String val = readRequiredString("Enter text value for " + selectedCol.label + ": ");
                   if (opType == 1) {
-                     whereClauses.add(selectedCol.sqlExpr + " = ?");
+                     whereClauses.add("LOWER(" + selectedCol.sqlExpr + ") = LOWER(?)");
                      params.add(new QueryParam(ColType.STRING, val));
                   } else {
                      whereClauses.add(selectedCol.sqlExpr + " ILIKE ?");
@@ -1859,7 +1967,7 @@ public class EmbeddedSQL {
                   params.add(new QueryParam(ColType.INT, elem));
                } else if (selectedCol.type == ColType.STRING_ARRAY) {
                   String elem = readRequiredString("Enter text element to search inside array " + selectedCol.label + ": ");
-                  whereClauses.add("? = ANY(" + selectedCol.sqlExpr + ")");
+                  whereClauses.add("EXISTS (SELECT 1 FROM unnest(" + selectedCol.sqlExpr + ") AS elem WHERE LOWER(elem) = LOWER(?))");
                   params.add(new QueryParam(ColType.STRING, elem));
                }
 
@@ -1892,303 +2000,2789 @@ public class EmbeddedSQL {
    }
 
    // =========================================================================
+   // BACKWARD NAVIGATION HELPER FOR UPDATE & DELETE
+   // =========================================================================
+
+   private static class BackNavigationException extends Exception {
+      BackNavigationException() {
+         super("User navigated backward.");
+      }
+   }
+
+   private static boolean isBackCommand(String val) {
+      if (val == null) return false;
+      String t = val.trim().toLowerCase();
+      return t.equals("backward") || t.equals("back");
+   }
+
+   private static String readRequiredStringBack(String prompt) throws IOException, BackNavigationException {
+      while (true) {
+         System.out.print(prompt);
+         String val = in.readLine();
+         if (isBackCommand(val)) throw new BackNavigationException();
+         if (val != null && !val.trim().isEmpty()) {
+            return val.trim().toLowerCase();
+         }
+         System.out.println("  [Error] This field is required and cannot be empty (or type 'backward' to go back).");
+      }
+   }
+
+   private static String readOptionalStringBack(String prompt) throws IOException, BackNavigationException {
+      System.out.print(prompt);
+      String val = in.readLine();
+      if (isBackCommand(val)) throw new BackNavigationException();
+      if (val == null || val.trim().isEmpty()) {
+         return null;
+      }
+      return val.trim().toLowerCase();
+   }
+
+   private static Integer readIntBack(String prompt, boolean required, Integer min, Integer max) throws IOException, BackNavigationException {
+      while (true) {
+         System.out.print(prompt);
+         String val = in.readLine();
+         if (isBackCommand(val)) throw new BackNavigationException();
+         if (val == null || val.trim().isEmpty()) {
+            if (!required) return null;
+            System.out.println("  [Error] Integer value is required (or type 'backward' to go back).");
+            continue;
+         }
+         try {
+            int parsed = Integer.parseInt(val.trim());
+            if (min != null && parsed < min) {
+               System.out.println("  [Error] Value must be >= " + min + ".");
+               continue;
+            }
+            if (max != null && parsed > max) {
+               System.out.println("  [Error] Value must be <= " + max + ".");
+               continue;
+            }
+            return parsed;
+         } catch (NumberFormatException e) {
+            System.out.println("  [Error] Invalid integer format (or type 'backward' to go back).");
+         }
+      }
+   }
+
+   private static Double readDoubleBack(String prompt, boolean required, Double min, boolean strictMin) throws IOException, BackNavigationException {
+      while (true) {
+         System.out.print(prompt);
+         String val = in.readLine();
+         if (isBackCommand(val)) throw new BackNavigationException();
+         if (val == null || val.trim().isEmpty()) {
+            if (!required) return null;
+            System.out.println("  [Error] Numeric value is required (or type 'backward' to go back).");
+            continue;
+         }
+         try {
+            double parsed = Double.parseDouble(val.trim());
+            if (min != null) {
+               if (strictMin && parsed <= min) {
+                  System.out.println("  [Error] Value must be > " + min + ".");
+                  continue;
+               } else if (!strictMin && parsed < min) {
+                  System.out.println("  [Error] Value must be >= " + min + ".");
+                  continue;
+               }
+            }
+            return parsed;
+         } catch (NumberFormatException e) {
+            System.out.println("  [Error] Invalid decimal/numeric format (or type 'backward' to go back).");
+         }
+      }
+   }
+
+   private static Boolean readBooleanBack(String prompt, boolean required) throws IOException, BackNavigationException {
+      while (true) {
+         System.out.print(prompt);
+         String val = in.readLine();
+         if (isBackCommand(val)) throw new BackNavigationException();
+         if (val == null || val.trim().isEmpty()) {
+            if (!required) return null;
+            System.out.println("  [Error] Boolean value is required (true/false or yes/no, or type 'backward' to go back).");
+            continue;
+         }
+         String trimmed = val.trim().toLowerCase();
+         if (trimmed.equals("true") || trimmed.equals("t") || trimmed.equals("yes") || trimmed.equals("y") || trimmed.equals("1")) {
+            return true;
+         }
+         if (trimmed.equals("false") || trimmed.equals("f") || trimmed.equals("no") || trimmed.equals("n") || trimmed.equals("0")) {
+            return false;
+         }
+         System.out.println("  [Error] Invalid boolean. Enter true/false or yes/no (or type 'backward' to go back).");
+      }
+   }
+
+   private static Date readDateBack(String prompt, boolean required) throws IOException, BackNavigationException {
+      while (true) {
+         System.out.print(prompt);
+         String val = in.readLine();
+         if (isBackCommand(val)) throw new BackNavigationException();
+         if (val == null || val.trim().isEmpty()) {
+            if (!required) return null;
+            System.out.println("  [Error] Date is required (YYYY-MM-DD, or type 'backward' to go back).");
+            continue;
+         }
+         try {
+            return Date.valueOf(val.trim());
+         } catch (IllegalArgumentException e) {
+            System.out.println("  [Error] Invalid date format. Please use YYYY-MM-DD (or type 'backward' to go back).");
+         }
+      }
+   }
+
+   private static String readEnumBack(String prompt, boolean required, List<String> allowedValues) throws IOException, BackNavigationException {
+      while (true) {
+         System.out.print(prompt);
+         String val = in.readLine();
+         if (isBackCommand(val)) throw new BackNavigationException();
+         if (val == null || val.trim().isEmpty()) {
+            if (!required) return null;
+            System.out.println("  [Error] Selection is required. Allowed: " + allowedValues + " (or type 'backward' to go back).");
+            continue;
+         }
+         String trimmed = val.trim();
+         for (String allowed : allowedValues) {
+            if (allowed.equalsIgnoreCase(trimmed)) {
+               return allowed;
+            }
+         }
+         System.out.println("  [Error] Invalid option. Must be one of: " + allowedValues + " (or type 'backward' to go back).");
+      }
+   }
+
+   private static Integer[] readIntArrayBack(String prompt) throws IOException, BackNavigationException {
+      while (true) {
+         System.out.print(prompt);
+         String val = in.readLine();
+         if (isBackCommand(val)) throw new BackNavigationException();
+         if (val == null || val.trim().isEmpty()) {
+            return null;
+         }
+         String[] parts = val.split(",");
+         Integer[] result = new Integer[parts.length];
+         boolean valid = true;
+         for (int i = 0; i < parts.length; i++) {
+            try {
+               result[i] = Integer.parseInt(parts[i].trim());
+            } catch (NumberFormatException e) {
+               System.out.println("  [Error] Invalid integer in comma-separated list: '" + parts[i].trim() + "'");
+               valid = false;
+               break;
+            }
+         }
+         if (valid) return result;
+      }
+   }
+
+   private static String[] readStringArrayBack(String prompt) throws IOException, BackNavigationException {
+      System.out.print(prompt);
+      String val = in.readLine();
+      if (isBackCommand(val)) throw new BackNavigationException();
+      if (val == null || val.trim().isEmpty()) {
+         return null;
+      }
+      String[] parts = val.split(",");
+      List<String> cleaned = new ArrayList<>();
+      for (String p : parts) {
+         if (!p.trim().isEmpty()) {
+            cleaned.add(p.trim().toLowerCase());
+         }
+      }
+      return cleaned.isEmpty() ? null : cleaned.toArray(new String[0]);
+   }
+
+   private static Object readTypedScalarBack(String prompt, ColType type, boolean required) throws IOException, BackNavigationException {
+      switch (type) {
+         case INT:
+            return readIntBack(prompt, required, null, null);
+         case DOUBLE:
+            return readDoubleBack(prompt, required, null, false);
+         case DATE:
+            return readDateBack(prompt, required);
+         case BOOLEAN:
+            return readBooleanBack(prompt, required);
+         case STRING:
+         default:
+            return required ? readRequiredStringBack(prompt) : readOptionalStringBack(prompt);
+      }
+   }
+
+   // =========================================================================
    // QUERY 2: UPDATE EXISTING RECORDS IN ANY OF THE 26 TABLES (BEFORE & AFTER)
    // =========================================================================
 
-   private static Object readUpdateValue(String tableName, SearchColumn col) throws IOException {
+   private static Object readUpdateValue(String tableName, SearchColumn col) throws IOException, BackNavigationException {
       String colName = col.label;
 
       // Table- and column-specific domain validation to catch invalid updates early
       if (colName.equals("morning_afternoon")) {
-         return readEnum("New value for " + colName + " ('Morning' or 'Afternoon'): ",
-                         true, Arrays.asList("Morning", "Afternoon"));
+         return readEnumBack("New value for " + colName + " ('Morning' or 'Afternoon', or 'backward'): ",
+                             true, Arrays.asList("morning", "afternoon"));
       }
       if (colName.equals("regular_practice_squad")) {
-         return readEnum("New value for " + colName + " ('Regular' or 'Practice Squad'): ",
-                         true, Arrays.asList("Regular", "Practice Squad"));
+         return readEnumBack("New value for " + colName + " ('Regular' or 'Practice Squad', or 'backward'): ",
+                             true, Arrays.asList("regular", "practice squad"));
       }
       if (colName.equals("defensive_offensive")) {
-         return readEnum("New value for " + colName + " ('Offensive', 'Defensive', 'Special Teams', 'Both', or Enter for NULL): ",
-                         false, Arrays.asList("Offensive", "Defensive", "Special Teams", "Both"));
+         return readEnumBack("New value for " + colName + " ('Offensive', 'Defensive', 'Special Teams', 'Both', Enter for NULL, or 'backward'): ",
+                             false, Arrays.asList("offensive", "defensive", "special teams", "both"));
       }
       if (colName.equals("focus")) {
-         return readEnum("New value for " + colName + " ('Offensive', 'Defensive', 'Both'): ",
-                         true, Arrays.asList("Offensive", "Defensive", "Both"));
+         return readEnumBack("New value for " + colName + " ('Offensive', 'Defensive', 'Both', or 'backward'): ",
+                             true, Arrays.asList("offensive", "defensive", "both"));
       }
       if (colName.equals("excused_unexcused")) {
-         return readEnum("New value for " + colName + " ('Excused', 'Unexcused', or Enter for NULL): ",
-                         false, Arrays.asList("Excused", "Unexcused"));
+         return readEnumBack("New value for " + colName + " ('Excused', 'Unexcused', Enter for NULL, or 'backward'): ",
+                             false, Arrays.asList("excused", "unexcused"));
       }
       if (colName.equals("jersey_number")) {
-         return readInt("New value for jersey_number (0-99, or Enter for NULL): ", false, 0, 99);
+         return readIntBack("New value for jersey_number (0-99, Enter for NULL, or 'backward'): ", false, 0, 99);
       }
       if (colName.equals("days")) {
-         return readInt("New value for days (1-7, or Enter for NULL): ", false, 1, 7);
+         return readIntBack("New value for days (1-7, Enter for NULL, or 'backward'): ", false, 1, 7);
       }
       if (colName.equals("age")) {
          int minAge = tableName.equals("Regular_Staff") ? 16 : 18;
-         return readInt("New value for age (>= " + minAge + ", or Enter for NULL): ", false, minAge, null);
+         return readIntBack("New value for age (>= " + minAge + ", Enter for NULL, or 'backward'): ", false, minAge, null);
       }
       if (colName.equals("height") || colName.equals("weight")) {
-         return readDouble("New value for " + colName + " (> 0, or Enter for NULL): ", false, 0.0, true);
+         return readDoubleBack("New value for " + colName + " (> 0, Enter for NULL, or 'backward'): ", false, 0.0, true);
       }
       if (colName.equals("salary")) {
-         return readDouble("New value for salary (>= 0, or Enter for NULL): ", false, 0.0, false);
+         return readDoubleBack("New value for salary (>= 0, Enter for NULL, or 'backward'): ", false, 0.0, false);
       }
       if (colName.equals("experience") || colName.equals("treatment_length")) {
-         return readInt("New value for " + colName + " (>= 0, or Enter for NULL): ", false, 0, null);
+         return readIntBack("New value for " + colName + " (>= 0, Enter for NULL, or 'backward'): ", false, 0, null);
       }
       if (colName.equals("positions")) {
-         return readRequiredString("New value for positions (required, e.g., 'QB' or 'WR, KR'): ").toUpperCase();
+         return readRequiredStringBack("New value for positions (required, e.g., 'QB' or 'WR, KR', or 'backward'): ").toLowerCase();
       }
       if (colName.equals("fname") || colName.equals("lname") || colName.equals("team")
           || colName.equals("position") || colName.equals("job_title")
           || colName.equals("home_team") || colName.equals("away_team")
           || colName.equals("health_status")) {
-         return readRequiredString("New value for " + colName + " (required, cannot be empty): ");
+         return readRequiredStringBack("New value for " + colName + " (required, or 'backward'): ");
       }
       if (colName.equals("mid") && (tableName.equals("Team_Players") || tableName.equals("Coaches"))) {
-         return readInt("New value for mid (required existing Manager ID): ", true, null, null);
+         return readIntBack("New value for mid (required existing Manager ID, or 'backward'): ", true, null, null);
       }
       if (col.isPk) {
-         return readTypedScalar("New primary key value for " + colName + " (required): ", col.type, true);
+         return readTypedScalarBack("New primary key value for " + colName + " (required, or 'backward'): ", col.type, true);
       }
 
       // Generic handling for remaining columns (press Enter to set NULL where allowed)
       switch (col.type) {
          case INT:
-            return readInt("New integer value for " + colName + " (or Enter for NULL): ", false, null, null);
+            return readIntBack("New integer value for " + colName + " (Enter for NULL, or 'backward'): ", false, null, null);
          case DOUBLE:
-            return readDouble("New numeric value for " + colName + " (or Enter for NULL): ", false, null, false);
+            return readDoubleBack("New numeric value for " + colName + " (Enter for NULL, or 'backward'): ", false, null, false);
          case DATE:
-            return readDate("New date for " + colName + " (YYYY-MM-DD, or Enter for NULL): ", false);
+            return readDateBack("New date for " + colName + " (YYYY-MM-DD, Enter for NULL, or 'backward'): ", false);
          case BOOLEAN:
-            return readBoolean("New boolean for " + colName + " (true/false, or Enter for NULL): ", false);
+            return readBooleanBack("New boolean for " + colName + " (true/false, Enter for NULL, or 'backward'): ", false);
          case INT_ARRAY:
-            return readIntArray("New comma-separated integers for " + colName + " (e.g., 42, 35, 51, or Enter for NULL): ");
+            return readIntArrayBack("New comma-separated integers for " + colName + " (Enter for NULL, or 'backward'): ");
          case STRING_ARRAY:
-            return readStringArray("New comma-separated items for " + colName + " (or Enter for NULL): ");
+            return readStringArrayBack("New comma-separated items for " + colName + " (Enter for NULL, or 'backward'): ");
          case STRING:
          default:
-            return readOptionalString("New text for " + colName + " (or Enter for NULL): ");
+            return readOptionalStringBack("New text for " + colName + " (Enter for NULL, or 'backward'): ");
       }
    }
 
    public static void Query2(EmbeddedSQL esql) {
-      printAllTablesMenu("UPDATE EXISTING RECORD (WITH BEFORE & AFTER VIEW)");
+      while (true) {
+         printAllTablesMenu("UPDATE EXISTING RECORD (WITH BEFORE & AFTER VIEW)");
 
-      int choice = readChoice();
-      if (choice == 0) return;
+         int choice = readChoice();
+         if (choice == 0) return;
 
-      SearchTableConfig config = getTableConfig(choice);
-      if (config == null) {
-         System.out.println("Invalid table selection.");
-         return;
-      }
+         SearchTableConfig config = getTableConfig(choice);
+         if (config == null) {
+            System.out.println("Invalid table selection.");
+            continue;
+         }
 
-      Connection conn = esql.getConnection();
-      try {
-         System.out.println("\nSelected Table: " + config.tableName);
+         Connection conn = esql.getConnection();
+         try {
+            System.out.println("\nSelected Table: " + config.tableName);
+            System.out.println("(Type 'backward' at any prompt to go back to the previous step)");
 
-         // Optional quick lookup so user can see existing primary keys
-         boolean showCurrent = readBoolean("Would you like to view current records in " + config.rawTableName + " first? (yes/no): ", true);
-         if (showCurrent) {
-            String listSql = config.baseSelectFrom +
-                             (config.defaultOrderBy != null ? " ORDER BY " + config.defaultOrderBy : "");
-            try (PreparedStatement listPs = conn.prepareStatement(listSql);
-                 ResultSet listRs = listPs.executeQuery()) {
-               printSmartResultSet(listRs);
+            // Optional quick lookup so user can see existing primary keys
+            boolean showCurrent;
+            try {
+               showCurrent = readBooleanBack("Would you like to view current records in " + config.rawTableName + " first? (yes/no/backward): ", true);
+            } catch (BackNavigationException b) {
+               System.out.println("Returning to table selection menu...");
+               continue;
             }
-         }
 
-         // Step 1: Identify target record by Primary Key(s)
-         List<SearchColumn> pkCols = config.getPrimaryKeys();
-         System.out.println("\nStep 1: Enter the Primary Key value(s) of the record to update:");
-         List<QueryParam> pkParams = new ArrayList<>();
-         List<String> selectWhere = new ArrayList<>();
-         List<String> updateWhere = new ArrayList<>();
-
-         for (SearchColumn pkCol : pkCols) {
-            Object pkVal = readTypedScalar("  " + pkCol.label + " (" + pkCol.type + ", required): ", pkCol.type, true);
-            pkParams.add(new QueryParam(pkCol.type, pkVal));
-            selectWhere.add(pkCol.sqlExpr + " = ?");
-            updateWhere.add(pkCol.label + " = ?");
-         }
-
-         // Step 2: Fetch and display BEFORE state
-         String fetchSql = config.baseSelectFrom + " WHERE " + String.join(" AND ", selectWhere);
-         System.out.println("\n--- BEFORE UPDATE ---");
-         int foundRows;
-         try (PreparedStatement beforePs = conn.prepareStatement(fetchSql)) {
-            bindQueryParams(conn, beforePs, pkParams);
-            try (ResultSet beforeRs = beforePs.executeQuery()) {
-               foundRows = printSmartResultSet(beforeRs);
+            if (showCurrent) {
+               String listSql = config.baseSelectFrom +
+                                (config.defaultOrderBy != null ? " ORDER BY " + config.defaultOrderBy : "");
+               try (PreparedStatement listPs = conn.prepareStatement(listSql);
+                    ResultSet listRs = listPs.executeQuery()) {
+                  printSmartResultSet(listRs);
+               }
             }
-         }
 
-         if (foundRows == 0) {
-            System.out.println("[Notice] No matching record found with the given primary key(s). Update aborted.");
+            // Step 1: Identify target record by Primary Key(s)
+            List<SearchColumn> pkCols = config.getPrimaryKeys();
+            List<QueryParam> pkParams = new ArrayList<>();
+            List<String> selectWhere = new ArrayList<>();
+            List<String> updateWhere = new ArrayList<>();
+
+            boolean backToTableMenu = false;
+            while (true) {
+               pkParams.clear();
+               selectWhere.clear();
+               updateWhere.clear();
+
+               System.out.println("\nStep 1: Enter the Primary Key value(s) of the record to update (or type 'backward' to go back):");
+               try {
+                  for (SearchColumn pkCol : pkCols) {
+                     Object pkVal = readTypedScalarBack("  " + pkCol.label + " (" + pkCol.type + ", required): ", pkCol.type, true);
+                     pkParams.add(new QueryParam(pkCol.type, pkVal));
+                     if (pkCol.type == ColType.STRING) {
+                        selectWhere.add("LOWER(" + pkCol.sqlExpr + ") = LOWER(?)");
+                        updateWhere.add("LOWER(" + pkCol.label + ") = LOWER(?)");
+                     } else {
+                        selectWhere.add(pkCol.sqlExpr + " = ?");
+                        updateWhere.add(pkCol.label + " = ?");
+                     }
+                  }
+               } catch (BackNavigationException b) {
+                  System.out.println("Backing out of update... returning to table selection menu.");
+                  backToTableMenu = true;
+                  break;
+               }
+
+               // Step 2: Fetch and display BEFORE state
+               String fetchSql = config.baseSelectFrom + " WHERE " + String.join(" AND ", selectWhere);
+               System.out.println("\n--- BEFORE UPDATE ---");
+               int foundRows;
+               try (PreparedStatement beforePs = conn.prepareStatement(fetchSql)) {
+                  bindQueryParams(conn, beforePs, pkParams);
+                  try (ResultSet beforeRs = beforePs.executeQuery()) {
+                     foundRows = printSmartResultSet(beforeRs);
+                  }
+               }
+
+               if (foundRows == 0) {
+                  System.out.println("[Notice] No matching record found with the given primary key(s). Please try again or type 'backward'.");
+                  continue;
+               }
+
+               // Step 3: Choose columns to modify and validate new values
+               try {
+                  System.out.println("\nStep 2: Choose attribute(s) to modify (or type 'backward' to re-enter Primary Key):");
+                  List<String> setClauses = new ArrayList<>();
+                  List<QueryParam> setParams = new ArrayList<>();
+                  List<QueryParam> updatedPkParams = new ArrayList<>(pkParams);
+
+                  boolean moreCols = true;
+                  while (moreCols) {
+                     System.out.println("\nEditable attributes in " + config.rawTableName + ":");
+                     for (int i = 0; i < config.columns.size(); i++) {
+                        SearchColumn sc = config.columns.get(i);
+                        String tag = sc.isPk ? " [PRIMARY KEY]" : "";
+                        System.out.println("  " + (i + 1) + ". " + sc.label + " (" + sc.type + ")" + tag);
+                     }
+                     int colIdx = readIntBack("Select attribute number to update (or 'backward'): ", true, 1, config.columns.size()) - 1;
+                     SearchColumn targetCol = config.columns.get(colIdx);
+
+                     Object newVal = readUpdateValue(config.rawTableName, targetCol);
+                     setClauses.add(targetCol.label + " = ?");
+                     setParams.add(new QueryParam(targetCol.type, newVal));
+
+                     // If user updates a primary key column, track its new value so we can fetch the AFTER row
+                     if (targetCol.isPk) {
+                        for (int k = 0; k < pkCols.size(); k++) {
+                           if (pkCols.get(k).label.equals(targetCol.label)) {
+                              updatedPkParams.set(k, new QueryParam(targetCol.type, newVal));
+                           }
+                        }
+                     }
+
+                     moreCols = readBooleanBack("Modify another attribute on this record? (yes/no/backward): ", true);
+                  }
+
+                  // Step 4: Execute UPDATE inside a transaction to preserve database integrity
+                  String updateSql = "UPDATE " + config.rawTableName +
+                                     " SET " + String.join(", ", setClauses) +
+                                     " WHERE " + String.join(" AND ", updateWhere);
+
+                  boolean prevAutoCommit = conn.getAutoCommit();
+                  conn.setAutoCommit(false);
+                  try (PreparedStatement updatePs = conn.prepareStatement(updateSql)) {
+                     List<QueryParam> allParams = new ArrayList<>(setParams);
+                     allParams.addAll(pkParams);
+                     bindQueryParams(conn, updatePs, allParams);
+
+                     int affected = updatePs.executeUpdate();
+                     conn.commit();
+                     System.out.println("\nSuccess: " + affected + " record(s) updated in " + config.rawTableName + ".");
+                  } catch (SQLException sqlEx) {
+                     conn.rollback();
+                     System.err.println("\n[Database Integrity Error] Update rejected and rolled back (SQLState: " + sqlEx.getSQLState() + "):");
+                     System.err.println("  " + sqlEx.getMessage());
+                     System.out.println("\n--- RECORD UNCHANGED (ROLLBACK VERIFIED) ---");
+                     try (PreparedStatement checkPs = conn.prepareStatement(fetchSql)) {
+                        bindQueryParams(conn, checkPs, pkParams);
+                        try (ResultSet checkRs = checkPs.executeQuery()) {
+                           printSmartResultSet(checkRs);
+                        }
+                     }
+                     return;
+                  } finally {
+                     conn.setAutoCommit(prevAutoCommit);
+                  }
+
+                  // Step 5: Fetch and display AFTER state
+                  System.out.println("\n--- AFTER UPDATE ---");
+                  try (PreparedStatement afterPs = conn.prepareStatement(fetchSql)) {
+                     bindQueryParams(conn, afterPs, updatedPkParams);
+                     try (ResultSet afterRs = afterPs.executeQuery()) {
+                        printSmartResultSet(afterRs);
+                     }
+                  }
+                  return;
+
+               } catch (BackNavigationException b) {
+                  System.out.println("Backing out of attribute edits... returning to Step 1 (Primary Key entry).");
+               }
+            }
+
+            if (backToTableMenu) {
+               continue;
+            }
+
+         } catch (SQLException e) {
+            System.err.println("\n[Database Error] Operation failed (SQLState: " + e.getSQLState() + "):");
+            System.err.println("  " + e.getMessage());
+            return;
+         } catch (IOException e) {
+            System.err.println("\n[Input Error] Failed reading input: " + e.getMessage());
             return;
          }
+      }
+   }
 
-         // Step 3: Choose columns to modify and validate new values
-         System.out.println("\nStep 2: Choose attribute(s) to modify:");
-         List<String> setClauses = new ArrayList<>();
-         List<QueryParam> setParams = new ArrayList<>();
-         List<QueryParam> updatedPkParams = new ArrayList<>(pkParams);
+   // =========================================================================
+   // QUERY 3: DELETE RECORDS FROM ANY OF THE 26 TABLES (WITH CASCADE & RULES)
+   // =========================================================================
 
-         boolean moreCols = true;
-         while (moreCols) {
-            System.out.println("\nEditable attributes in " + config.rawTableName + ":");
-            for (int i = 0; i < config.columns.size(); i++) {
-               SearchColumn sc = config.columns.get(i);
-               String tag = sc.isPk ? " [PRIMARY KEY]" : "";
-               System.out.println("  " + (i + 1) + ". " + sc.label + " (" + sc.type + ")" + tag);
+   private static int countRefs(Connection conn, String countSql, int idVal) throws SQLException {
+      try (PreparedStatement ps = conn.prepareStatement(countSql)) {
+         ps.setInt(1, idVal);
+         try (ResultSet rs = ps.executeQuery()) {
+            return rs.next() ? rs.getInt(1) : 0;
+         }
+      }
+   }
+
+   private static int executeDeleteByIntId(Connection conn, String sql, int idVal) throws SQLException {
+      try (PreparedStatement ps = conn.prepareStatement(sql)) {
+         ps.setInt(1, idVal);
+         return ps.executeUpdate();
+      }
+   }
+
+   // Managers are blocked from deletion when workers/staff still depend on them
+   private static List<String> checkManagerDeleteBlockers(Connection conn, int mid) throws SQLException {
+      List<String> blockers = new ArrayList<>();
+      int players = countRefs(conn, "SELECT COUNT(*) FROM Team_Players WHERE mid = ?", mid);
+      int coaches = countRefs(conn, "SELECT COUNT(*) FROM Coaches WHERE mid = ?", mid);
+      int staff = countRefs(conn, "SELECT COUNT(*) FROM Manages_reg_staff WHERE mid = ?", mid);
+
+      if (players > 0) {
+         blockers.add("Manager (mid=" + mid + ") still oversees " + players + " player(s) in Team_Players. Workers must be assigned to a new manager before this manager can be deleted.");
+      }
+      if (coaches > 0) {
+         blockers.add("Manager (mid=" + mid + ") still oversees " + coaches + " coach(es) in Coaches. Workers must be assigned to a new manager before this manager can be deleted.");
+      }
+      if (staff > 0) {
+         blockers.add("Manager (mid=" + mid + ") still manages " + staff + " regular staff assignment(s) in Manages_reg_staff. Workers must be assigned to a new manager before this manager can be deleted.");
+      }
+      return blockers;
+   }
+
+   // Helper to find the active Head Coach (excluding cidToExclude)
+   private static Integer findHeadCoachCid(Connection conn, int cidToExclude) throws SQLException {
+      String sql = "SELECT cid FROM Coaches WHERE LOWER(position) = 'head coach' AND cid <> ? ORDER BY cid LIMIT 1";
+      try (PreparedStatement ps = conn.prepareStatement(sql)) {
+         ps.setInt(1, cidToExclude);
+         try (ResultSet rs = ps.executeQuery()) {
+            if (rs.next()) return rs.getInt(1);
+         }
+      }
+      return null;
+   }
+
+   // Helper to find a matching Coordinator based on unit/specialty (defensive_offensive), falling back to any coordinator or Head Coach
+   private static Integer findCoordinatorCidForUnit(Connection conn, String unit, int cidToExclude) throws SQLException {
+      // 1. Exact unit match on a coordinator
+      if (unit != null && !unit.trim().isEmpty()) {
+         String exactSql = "SELECT cid FROM Coaches " +
+                           "WHERE LOWER(position) LIKE '%coordinator%' " +
+                           "AND LOWER(defensive_offensive) = LOWER(?) " +
+                           "AND cid <> ? ORDER BY cid LIMIT 1";
+         try (PreparedStatement ps = conn.prepareStatement(exactSql)) {
+            ps.setString(1, unit.trim());
+            ps.setInt(2, cidToExclude);
+            try (ResultSet rs = ps.executeQuery()) {
+               if (rs.next()) return rs.getInt(1);
             }
-            int colIdx = readInt("Select attribute number to update: ", true, 1, config.columns.size()) - 1;
-            SearchColumn targetCol = config.columns.get(colIdx);
+         }
+         // 2. Coordinator with 'both' unit if exact match wasn't found
+         String bothSql = "SELECT cid FROM Coaches " +
+                          "WHERE LOWER(position) LIKE '%coordinator%' " +
+                          "AND LOWER(defensive_offensive) = 'both' " +
+                          "AND cid <> ? ORDER BY cid LIMIT 1";
+         try (PreparedStatement ps = conn.prepareStatement(bothSql)) {
+            ps.setInt(1, cidToExclude);
+            try (ResultSet rs = ps.executeQuery()) {
+               if (rs.next()) return rs.getInt(1);
+            }
+         }
+      }
+      // 3. Any available coordinator
+      String anyCoordSql = "SELECT cid FROM Coaches " +
+                           "WHERE LOWER(position) LIKE '%coordinator%' " +
+                           "AND cid <> ? ORDER BY cid LIMIT 1";
+      try (PreparedStatement ps = conn.prepareStatement(anyCoordSql)) {
+         ps.setInt(1, cidToExclude);
+         try (ResultSet rs = ps.executeQuery()) {
+            if (rs.next()) return rs.getInt(1);
+         }
+      }
+      // 4. Fallback to Head Coach if no coordinator exists
+      return findHeadCoachCid(conn, cidToExclude);
+   }
 
-            Object newVal = readUpdateValue(config.rawTableName, targetCol);
-            setClauses.add(targetCol.label + " = ?");
-            setParams.add(new QueryParam(targetCol.type, newVal));
+   // Preview all related records across all tables that will be cascaded/updated when deleting a record
+   private static List<String> getCascadeImpactSummary(Connection conn, String tableName, List<QueryParam> pkParams) throws SQLException {
+      List<String> impacts = new ArrayList<>();
 
-            // If user updates a primary key column, track its new value so we can fetch the AFTER row
-            if (targetCol.isPk) {
-               for (int k = 0; k < pkCols.size(); k++) {
-                  if (pkCols.get(k).label.equals(targetCol.label)) {
-                     updatedPkParams.set(k, new QueryParam(targetCol.type, newVal));
+      if (tableName.equals("Team_Players")) {
+         int pid = (Integer) pkParams.get(0).value;
+         int mentees = countRefs(conn, "SELECT COUNT(*) FROM Team_Players WHERE mentor_pid = ?", pid);
+         int offStats = countRefs(conn, "SELECT COUNT(*) FROM Offensive_Stats_Home WHERE pid = ?", pid);
+         int defStats = countRefs(conn, "SELECT COUNT(*) FROM Defensive_Stats_Home WHERE pid = ?", pid);
+         int stStats = countRefs(conn, "SELECT COUNT(*) FROM Special_Teams_Stats_Home WHERE pid = ?", pid);
+         int whoCoaches = countRefs(conn, "SELECT COUNT(*) FROM Who_Coaches WHERE pid = ?", pid);
+         int plays = countRefs(conn, "SELECT COUNT(*) FROM Team_Plays WHERE pid = ?", pid);
+         int analyses = countRefs(conn, "SELECT COUNT(*) FROM Analyze_Team WHERE pid = ?", pid);
+         int practices = countRefs(conn, "SELECT COUNT(*) FROM Practices_In WHERE pid = ?", pid);
+         int inspects = countRefs(conn, "SELECT COUNT(*) FROM Inspects WHERE pid = ?", pid);
+         int worksOn = countRefs(conn, "SELECT COUNT(*) FROM Works_on WHERE pid = ?", pid);
+
+         if (mentees > 0) impacts.add("Clear mentor_pid (set to NULL) on " + mentees + " mentee player(s) in Team_Players");
+         if (offStats > 0) impacts.add("Delete " + offStats + " record(s) from Offensive_Stats_Home");
+         if (defStats > 0) impacts.add("Delete " + defStats + " record(s) from Defensive_Stats_Home");
+         if (stStats > 0) impacts.add("Delete " + stStats + " record(s) from Special_Teams_Stats_Home");
+         if (whoCoaches > 0) impacts.add("Delete " + whoCoaches + " coaching log(s) from Who_Coaches");
+         if (plays > 0) impacts.add("Delete " + plays + " game play log(s) from Team_Plays");
+         if (analyses > 0) impacts.add("Delete " + analyses + " statistical report(s) from Analyze_Team");
+         if (practices > 0) impacts.add("Delete " + practices + " practice attendance record(s) from Practices_In");
+         if (inspects > 0) impacts.add("Delete " + inspects + " medical inspection record(s) from Inspects");
+         if (worksOn > 0) impacts.add("Delete " + worksOn + " trainer treatment session(s) from Works_on");
+
+      } else if (tableName.equals("Opposing_Players")) {
+         int opid = (Integer) pkParams.get(0).value;
+         int offStats = countRefs(conn, "SELECT COUNT(*) FROM Offensive_Stats_Away WHERE opid = ?", opid);
+         int defStats = countRefs(conn, "SELECT COUNT(*) FROM Defensive_Stats_Away WHERE opid = ?", opid);
+         int stStats = countRefs(conn, "SELECT COUNT(*) FROM Special_Teams_Stats_Away WHERE opid = ?", opid);
+         int plays = countRefs(conn, "SELECT COUNT(*) FROM Opposing_Plays WHERE opid = ?", opid);
+         int analyses = countRefs(conn, "SELECT COUNT(*) FROM Analyze_Opposing WHERE opid = ?", opid);
+
+         if (offStats > 0) impacts.add("Delete " + offStats + " record(s) from Offensive_Stats_Away");
+         if (defStats > 0) impacts.add("Delete " + defStats + " record(s) from Defensive_Stats_Away");
+         if (stStats > 0) impacts.add("Delete " + stStats + " record(s) from Special_Teams_Stats_Away");
+         if (plays > 0) impacts.add("Delete " + plays + " game play log(s) from Opposing_Plays");
+         if (analyses > 0) impacts.add("Delete " + analyses + " scouting report(s) from Analyze_Opposing");
+
+      } else if (tableName.equals("Coaches")) {
+         int cid = (Integer) pkParams.get(0).value;
+         String deletedPos = "";
+         try (PreparedStatement ps = conn.prepareStatement("SELECT LOWER(position) FROM Coaches WHERE cid = ?")) {
+            ps.setInt(1, cid);
+            try (ResultSet rs = ps.executeQuery()) {
+               if (rs.next() && rs.getString(1) != null) deletedPos = rs.getString(1);
+            }
+         }
+
+         int subordinates = countRefs(conn, "SELECT COUNT(*) FROM Coaches WHERE reports_to_cid = ?", cid);
+         if (subordinates > 0) {
+            if (deletedPos.equals("head coach")) {
+               impacts.add("Set reports_to_cid = NULL on " + subordinates + " subordinate coach(es) (Head Coach deleted)");
+            } else if (deletedPos.contains("coordinator")) {
+               Integer headCid = findHeadCoachCid(conn, cid);
+               if (headCid != null) {
+                  impacts.add("Reassign " + subordinates + " subordinate coach(es) to report to the Head Coach (cid=" + headCid + ")");
+               } else {
+                  impacts.add("Set reports_to_cid = NULL on " + subordinates + " subordinate coach(es) (no Head Coach found)");
+               }
+            } else {
+               // Assistant / position coach deleted: reassign any subordinates to a coordinator matching their specialty
+               impacts.add("Reassign " + subordinates + " subordinate coach(es) to a Coordinator matching their unit/specialty (or Head Coach)");
+            }
+         }
+
+         int whoCoaches = countRefs(conn, "SELECT COUNT(*) FROM Who_Coaches WHERE cid = ?", cid);
+         int inGames = countRefs(conn, "SELECT COUNT(*) FROM Coach_In_Game WHERE cid = ?", cid);
+         if (whoCoaches > 0) impacts.add("Delete " + whoCoaches + " player coaching log(s) from Who_Coaches");
+         if (inGames > 0) impacts.add("Delete " + inGames + " game participation record(s) from Coach_In_Game");
+
+      } else if (tableName.equals("Statistical_Team")) {
+         int stid = (Integer) pkParams.get(0).value;
+         int teamReports = countRefs(conn, "SELECT COUNT(*) FROM Analyze_Team WHERE stid = ?", stid);
+         int oppReports = countRefs(conn, "SELECT COUNT(*) FROM Analyze_Opposing WHERE stid = ?", stid);
+
+         if (teamReports > 0) impacts.add("Delete " + teamReports + " report(s) from Analyze_Team");
+         if (oppReports > 0) impacts.add("Delete " + oppReports + " report(s) from Analyze_Opposing");
+
+      } else if (tableName.equals("Team_Doctors")) {
+         int did = (Integer) pkParams.get(0).value;
+         int inspects = countRefs(conn, "SELECT COUNT(*) FROM Inspects WHERE did = ?", did);
+         if (inspects > 0) impacts.add("Delete " + inspects + " medical examination record(s) from Inspects");
+
+      } else if (tableName.equals("Trainers")) {
+         int tid = (Integer) pkParams.get(0).value;
+         int worksOn = countRefs(conn, "SELECT COUNT(*) FROM Works_on WHERE tid = ?", tid);
+         if (worksOn > 0) impacts.add("Delete " + worksOn + " trainer session record(s) from Works_on");
+
+      } else if (tableName.equals("Regular_Staff")) {
+         int jib = (Integer) pkParams.get(0).value;
+         int assignments = countRefs(conn, "SELECT COUNT(*) FROM Manages_reg_staff WHERE jib = ?", jib);
+         if (assignments > 0) impacts.add("Delete " + assignments + " managerial schedule assignment(s) from Manages_reg_staff");
+
+      } else if (tableName.equals("Games")) {
+         int gid = (Integer) pkParams.get(0).value;
+         int coachGames = countRefs(conn, "SELECT COUNT(*) FROM Coach_In_Game WHERE gid = ?", gid);
+         int teamPlays = countRefs(conn, "SELECT COUNT(*) FROM Team_Plays WHERE gid = ?", gid);
+         int oppPlays = countRefs(conn, "SELECT COUNT(*) FROM Opposing_Plays WHERE gid = ?", gid);
+
+         if (coachGames > 0) impacts.add("Delete " + coachGames + " coach participation record(s) from Coach_In_Game");
+         if (teamPlays > 0) impacts.add("Delete " + teamPlays + " home player play log(s) from Team_Plays");
+         if (oppPlays > 0) impacts.add("Delete " + oppPlays + " opposing player play log(s) from Opposing_Plays");
+
+      } else if (tableName.equals("Practices")) {
+         Date practiceDate = (Date) pkParams.get(0).value;
+         String session = (String) pkParams.get(1).value;
+         try (PreparedStatement ps = conn.prepareStatement(
+               "SELECT COUNT(*) FROM Practices_In WHERE date_of_practice = ? AND LOWER(morning_afternoon) = LOWER(?)")) {
+            ps.setDate(1, practiceDate);
+            ps.setString(2, session);
+            try (ResultSet rs = ps.executeQuery()) {
+               if (rs.next() && rs.getInt(1) > 0) {
+                  impacts.add("Delete " + rs.getInt(1) + " player attendance record(s) from Practices_In");
+               }
+            }
+         }
+      }
+
+      return impacts;
+   }
+
+   // Perform cascading cleanup across all related tables before deleting the target row
+   private static void performCascadingCleanup(Connection conn, String tableName, List<QueryParam> pkParams) throws SQLException {
+      if (tableName.equals("Team_Players")) {
+         int pid = (Integer) pkParams.get(0).value;
+         executeDeleteByIntId(conn, "UPDATE Team_Players SET mentor_pid = NULL WHERE mentor_pid = ?", pid);
+         executeDeleteByIntId(conn, "DELETE FROM Offensive_Stats_Home WHERE pid = ?", pid);
+         executeDeleteByIntId(conn, "DELETE FROM Defensive_Stats_Home WHERE pid = ?", pid);
+         executeDeleteByIntId(conn, "DELETE FROM Special_Teams_Stats_Home WHERE pid = ?", pid);
+         executeDeleteByIntId(conn, "DELETE FROM Who_Coaches WHERE pid = ?", pid);
+         executeDeleteByIntId(conn, "DELETE FROM Team_Plays WHERE pid = ?", pid);
+         executeDeleteByIntId(conn, "DELETE FROM Analyze_Team WHERE pid = ?", pid);
+         executeDeleteByIntId(conn, "DELETE FROM Practices_In WHERE pid = ?", pid);
+         executeDeleteByIntId(conn, "DELETE FROM Inspects WHERE pid = ?", pid);
+         executeDeleteByIntId(conn, "DELETE FROM Works_on WHERE pid = ?", pid);
+
+      } else if (tableName.equals("Opposing_Players")) {
+         int opid = (Integer) pkParams.get(0).value;
+         executeDeleteByIntId(conn, "DELETE FROM Offensive_Stats_Away WHERE opid = ?", opid);
+         executeDeleteByIntId(conn, "DELETE FROM Defensive_Stats_Away WHERE opid = ?", opid);
+         executeDeleteByIntId(conn, "DELETE FROM Special_Teams_Stats_Away WHERE opid = ?", opid);
+         executeDeleteByIntId(conn, "DELETE FROM Opposing_Plays WHERE opid = ?", opid);
+         executeDeleteByIntId(conn, "DELETE FROM Analyze_Opposing WHERE opid = ?", opid);
+
+      } else if (tableName.equals("Coaches")) {
+         int cid = (Integer) pkParams.get(0).value;
+         String deletedPos = "";
+         try (PreparedStatement ps = conn.prepareStatement("SELECT LOWER(position) FROM Coaches WHERE cid = ?")) {
+            ps.setInt(1, cid);
+            try (ResultSet rs = ps.executeQuery()) {
+               if (rs.next() && rs.getString(1) != null) deletedPos = rs.getString(1);
+            }
+         }
+
+         if (deletedPos.equals("head coach")) {
+            // Rule 1: Deleting Head Coach -> set subordinates' reports_to_cid to NULL
+            executeDeleteByIntId(conn, "UPDATE Coaches SET reports_to_cid = NULL WHERE reports_to_cid = ?", cid);
+         } else if (deletedPos.contains("coordinator")) {
+            // Rule 3: Deleting Coordinator -> reassign everyone reporting to them to the Head Coach
+            Integer headCid = findHeadCoachCid(conn, cid);
+            try (PreparedStatement upd = conn.prepareStatement("UPDATE Coaches SET reports_to_cid = ? WHERE reports_to_cid = ?")) {
+               setNullableInt(upd, 1, headCid);
+               upd.setInt(2, cid);
+               upd.executeUpdate();
+            }
+         } else {
+            // Rule 2: Deleting Assistant / Position Coach -> reassign subordinates to a Coordinator matching their specialty
+            List<Integer> subCids = new ArrayList<>();
+            List<String> subUnits = new ArrayList<>();
+            try (PreparedStatement subPs = conn.prepareStatement("SELECT cid, defensive_offensive FROM Coaches WHERE reports_to_cid = ?")) {
+               subPs.setInt(1, cid);
+               try (ResultSet subRs = subPs.executeQuery()) {
+                  while (subRs.next()) {
+                     subCids.add(subRs.getInt(1));
+                     subUnits.add(subRs.getString(2));
                   }
                }
             }
-
-            moreCols = readBoolean("Modify another attribute on this record? (yes/no): ", true);
-         }
-
-         // Step 4: Execute UPDATE inside a transaction to preserve database integrity
-         String updateSql = "UPDATE " + config.rawTableName +
-                            " SET " + String.join(", ", setClauses) +
-                            " WHERE " + String.join(" AND ", updateWhere);
-
-         boolean prevAutoCommit = conn.getAutoCommit();
-         conn.setAutoCommit(false);
-         try (PreparedStatement updatePs = conn.prepareStatement(updateSql)) {
-            List<QueryParam> allParams = new ArrayList<>(setParams);
-            allParams.addAll(pkParams);
-            bindQueryParams(conn, updatePs, allParams);
-
-            int affected = updatePs.executeUpdate();
-            conn.commit();
-            System.out.println("\nSuccess: " + affected + " record(s) updated in " + config.rawTableName + ".");
-         } catch (SQLException sqlEx) {
-            conn.rollback();
-            System.err.println("\n[Database Integrity Error] Update rejected and rolled back (SQLState: " + sqlEx.getSQLState() + "):");
-            System.err.println("  " + sqlEx.getMessage());
-            System.out.println("\n--- RECORD UNCHANGED (ROLLBACK VERIFIED) ---");
-            try (PreparedStatement checkPs = conn.prepareStatement(fetchSql)) {
-               bindQueryParams(conn, checkPs, pkParams);
-               try (ResultSet checkRs = checkPs.executeQuery()) {
-                  printSmartResultSet(checkRs);
+            for (int i = 0; i < subCids.size(); i++) {
+               int subCid = subCids.get(i);
+               String subUnit = subUnits.get(i);
+               Integer targetCoordCid = findCoordinatorCidForUnit(conn, subUnit, cid);
+               if (targetCoordCid != null && targetCoordCid == subCid) {
+                  targetCoordCid = findHeadCoachCid(conn, cid);
+               }
+               try (PreparedStatement upd = conn.prepareStatement("UPDATE Coaches SET reports_to_cid = ? WHERE cid = ?")) {
+                  setNullableInt(upd, 1, targetCoordCid);
+                  upd.setInt(2, subCid);
+                  upd.executeUpdate();
                }
             }
-            return;
-         } finally {
-            conn.setAutoCommit(prevAutoCommit);
          }
 
-         // Step 5: Fetch and display AFTER state
-         System.out.println("\n--- AFTER UPDATE ---");
-         try (PreparedStatement afterPs = conn.prepareStatement(fetchSql)) {
-            bindQueryParams(conn, afterPs, updatedPkParams);
-            try (ResultSet afterRs = afterPs.executeQuery()) {
-               printSmartResultSet(afterRs);
+         executeDeleteByIntId(conn, "DELETE FROM Who_Coaches WHERE cid = ?", cid);
+         executeDeleteByIntId(conn, "DELETE FROM Coach_In_Game WHERE cid = ?", cid);
+
+      } else if (tableName.equals("Statistical_Team")) {
+         int stid = (Integer) pkParams.get(0).value;
+         executeDeleteByIntId(conn, "DELETE FROM Analyze_Team WHERE stid = ?", stid);
+         executeDeleteByIntId(conn, "DELETE FROM Analyze_Opposing WHERE stid = ?", stid);
+
+      } else if (tableName.equals("Team_Doctors")) {
+         int did = (Integer) pkParams.get(0).value;
+         executeDeleteByIntId(conn, "DELETE FROM Inspects WHERE did = ?", did);
+
+      } else if (tableName.equals("Trainers")) {
+         int tid = (Integer) pkParams.get(0).value;
+         executeDeleteByIntId(conn, "DELETE FROM Works_on WHERE tid = ?", tid);
+
+      } else if (tableName.equals("Regular_Staff")) {
+         int jib = (Integer) pkParams.get(0).value;
+         executeDeleteByIntId(conn, "DELETE FROM Manages_reg_staff WHERE jib = ?", jib);
+
+      } else if (tableName.equals("Games")) {
+         int gid = (Integer) pkParams.get(0).value;
+         executeDeleteByIntId(conn, "DELETE FROM Coach_In_Game WHERE gid = ?", gid);
+         executeDeleteByIntId(conn, "DELETE FROM Team_Plays WHERE gid = ?", gid);
+         executeDeleteByIntId(conn, "DELETE FROM Opposing_Plays WHERE gid = ?", gid);
+
+      } else if (tableName.equals("Practices")) {
+         Date practiceDate = (Date) pkParams.get(0).value;
+         String session = (String) pkParams.get(1).value;
+         try (PreparedStatement ps = conn.prepareStatement(
+               "DELETE FROM Practices_In WHERE date_of_practice = ? AND LOWER(morning_afternoon) = LOWER(?)")) {
+            ps.setDate(1, practiceDate);
+            ps.setString(2, session);
+            ps.executeUpdate();
+         }
+      }
+   }
+
+   public static void Query3(EmbeddedSQL esql) {
+      while (true) {
+         printAllTablesMenu("DELETE RECORD FROM TABLE");
+
+         int choice = readChoice();
+         if (choice == 0) return;
+
+         SearchTableConfig config = getTableConfig(choice);
+         if (config == null) {
+            System.out.println("Invalid table selection.");
+            continue;
+         }
+
+         Connection conn = esql.getConnection();
+         try {
+            System.out.println("\nSelected Table: " + config.tableName);
+            System.out.println("(Type 'backward' at any prompt to go back to the previous step)");
+
+            // Optional quick lookup so user can see existing records and primary keys
+            boolean showCurrent;
+            try {
+               showCurrent = readBooleanBack("Would you like to view current records in " + config.rawTableName + " first? (yes/no/backward): ", true);
+            } catch (BackNavigationException b) {
+               System.out.println("Returning to table selection menu...");
+               continue;
             }
+
+            if (showCurrent) {
+               String listSql = config.baseSelectFrom +
+                                (config.defaultOrderBy != null ? " ORDER BY " + config.defaultOrderBy : "");
+               try (PreparedStatement listPs = conn.prepareStatement(listSql);
+                    ResultSet listRs = listPs.executeQuery()) {
+                  printSmartResultSet(listRs);
+               }
+            }
+
+            // Step 1: Identify target record by Primary Key(s)
+            List<SearchColumn> pkCols = config.getPrimaryKeys();
+            List<QueryParam> pkParams = new ArrayList<>();
+            List<String> selectWhere = new ArrayList<>();
+            List<String> deleteWhere = new ArrayList<>();
+
+            boolean backToTableMenu = false;
+            while (true) {
+               pkParams.clear();
+               selectWhere.clear();
+               deleteWhere.clear();
+
+               System.out.println("\nStep 1: Enter the Primary Key value(s) of the record to delete (or type 'backward' to go back):");
+               try {
+                  for (SearchColumn pkCol : pkCols) {
+                     Object pkVal = readTypedScalarBack("  " + pkCol.label + " (" + pkCol.type + ", required): ", pkCol.type, true);
+                     pkParams.add(new QueryParam(pkCol.type, pkVal));
+                     if (pkCol.type == ColType.STRING) {
+                        selectWhere.add("LOWER(" + pkCol.sqlExpr + ") = LOWER(?)");
+                        deleteWhere.add("LOWER(" + pkCol.label + ") = LOWER(?)");
+                     } else {
+                        selectWhere.add(pkCol.sqlExpr + " = ?");
+                        deleteWhere.add(pkCol.label + " = ?");
+                     }
+                  }
+               } catch (BackNavigationException b) {
+                  System.out.println("Backing out of delete... returning to table selection menu.");
+                  backToTableMenu = true;
+                  break;
+               }
+
+               // Step 2: Fetch and display target record before deletion
+               String fetchSql = config.baseSelectFrom + " WHERE " + String.join(" AND ", selectWhere);
+               System.out.println("\n--- TARGET RECORD TO DELETE ---");
+               int foundRows;
+               try (PreparedStatement beforePs = conn.prepareStatement(fetchSql)) {
+                  bindQueryParams(conn, beforePs, pkParams);
+                  try (ResultSet beforeRs = beforePs.executeQuery()) {
+                     foundRows = printSmartResultSet(beforeRs);
+                  }
+               }
+
+               if (foundRows == 0) {
+                  System.out.println("[Notice] No matching record found with the given primary key(s). Please try again or type 'backward'.");
+                  continue;
+               }
+
+               // Step 3: Enforce hierarchy reassignment rules (Managers cannot be deleted while overseeing workers)
+               if (config.rawTableName.equals("Managers")) {
+                  int mid = (Integer) pkParams.get(0).value;
+                  List<String> blockers = checkManagerDeleteBlockers(conn, mid);
+                  if (!blockers.isEmpty()) {
+                     System.out.println("\n[Deletion Blocked] Workers must be assigned to a new manager before the old manager can be deleted:");
+                     for (int i = 0; i < blockers.size(); i++) {
+                        System.out.println("  " + (i + 1) + ". " + blockers.get(i));
+                     }
+                     System.out.println("No changes were made to the database.");
+                     return;
+                  }
+               }
+
+               // Step 4: Preview cascading deletions across all related tables and ask for confirmation
+               List<String> cascadeImpacts = getCascadeImpactSummary(conn, config.rawTableName, pkParams);
+               if (!cascadeImpacts.isEmpty()) {
+                  System.out.println("\n[Cascading Delete Notice] Deleting this record will automatically cascade to all related records:");
+                  for (String impact : cascadeImpacts) {
+                     System.out.println("  - " + impact);
+                  }
+               }
+
+               boolean confirm;
+               try {
+                  confirm = readBooleanBack("\nAre you sure you want to permanently delete this record" +
+                                            (cascadeImpacts.isEmpty() ? "" : " and all related records") +
+                                            "? (yes/no, or 'backward' to re-enter Primary Key): ", true);
+               } catch (BackNavigationException b) {
+                  System.out.println("Backing out of confirmation... returning to Step 1 (Primary Key entry).");
+                  continue;
+               }
+
+               if (!confirm) {
+                  System.out.println("Deletion cancelled by user. No changes were made.");
+                  return;
+               }
+
+               // Step 5: Execute cascading cleanup + target DELETE atomically inside a single transaction
+               String deleteSql = "DELETE FROM " + config.rawTableName + " WHERE " + String.join(" AND ", deleteWhere);
+               boolean prevAutoCommit = conn.getAutoCommit();
+               conn.setAutoCommit(false);
+               try {
+                  performCascadingCleanup(conn, config.rawTableName, pkParams);
+                  try (PreparedStatement deletePs = conn.prepareStatement(deleteSql)) {
+                     bindQueryParams(conn, deletePs, pkParams);
+                     int affected = deletePs.executeUpdate();
+                     conn.commit();
+                     System.out.println("\nSuccess: " + affected + " record(s) permanently deleted from " + config.rawTableName +
+                                        (cascadeImpacts.isEmpty() ? "." : " (along with all related records across linked tables)."));
+                  }
+               } catch (SQLException sqlEx) {
+                  conn.rollback();
+                  System.err.println("\n[Deletion Restricted] Database rejected the deletion and rolled back (SQLState: " + sqlEx.getSQLState() + "):");
+                  if ("23503".equals(sqlEx.getSQLState())) {
+                     System.err.println("  Foreign Key Constraint Violation: Workers/records still reference this record.");
+                  } else if ("P0001".equals(sqlEx.getSQLState())) {
+                     System.err.println("  Business Rule Trigger Violation: Deleting this record violates a franchise integrity rule.");
+                  }
+                  System.err.println("  Details: " + sqlEx.getMessage());
+               } finally {
+                  conn.setAutoCommit(prevAutoCommit);
+               }
+               return;
+            }
+
+            if (backToTableMenu) {
+               continue;
+            }
+
+         } catch (SQLException e) {
+            System.err.println("\n[Database Error] Delete operation failed (SQLState: " + e.getSQLState() + "):");
+            System.err.println("  " + e.getMessage());
+            return;
+         } catch (IOException e) {
+            System.err.println("\n[Input Error] Failed reading input: " + e.getMessage());
+            return;
          }
-
-      } catch (SQLException e) {
-         System.err.println("\n[Database Error] Operation failed (SQLState: " + e.getSQLState() + "):");
-         System.err.println("  " + e.getMessage());
-      } catch (IOException e) {
-         System.err.println("\n[Input Error] Failed reading input: " + e.getMessage());
       }
    }
 
    // =========================================================================
-   // REMAINING QUERIES
+   // QUERY 4: INJURED PLAYERS, TEAM DOCTORS & TRAINERS MEDICAL REPORT
    // =========================================================================
-
-   public static void Query3(EmbeddedSQL esql){
-      try{
-         String query = "SELECT * FROM vw_franchise_payroll;";
-
-         int rowCount = esql.executeQuery(query);
-         System.out.println("total row(s): " + rowCount);
-      }catch(Exception e){
-         System.err.println(e.getMessage());
-      }
-   }
 
    public static void Query4(EmbeddedSQL esql){
       try{
-         String query =
-            "SELECT s.sname, MAX(c.cost) " +
-            "FROM suppliers s " +
-            "JOIN catalog c ON c.sid = s.sid " +
-            "WHERE s.sid IN ( " +
-            "    SELECT c.sid " +
-            "    FROM catalog c " +
-            "    JOIN parts p ON p.pid = c.pid " +
-            "    WHERE p.color = 'Green' " +
-            "    INTERSECT " +
-            "    SELECT c.sid " +
-            "    FROM catalog c " +
-            "    JOIN parts p ON p.pid = c.pid " +
-            "    WHERE p.color = 'Red' " +
-            ") " +
-            "GROUP BY s.sname";
+         System.out.println("\n--- INJURED PLAYERS, TEAM DOCTORS & TRAINERS REPORT ---\n");
 
-         int rowCount = esql.executeQuery(query);
-         System.out.println("total row(s): " + rowCount);
+         String query =
+            "SELECT " +
+            "   tp.pid AS player_id, " +
+            "   INITCAP(tp.fname || ' ' || tp.lname) AS player_name, " +
+            "   COALESCE('#' || CAST(tp.jersey_number AS VARCHAR), 'N/A') AS jersey_number, " +
+            "   UPPER(tp.positions) AS positions, " +
+            "   INITCAP(tp.regular_practice_squad) AS roster_tier, " +
+            "   UPPER(tp.health_status) AS health_status, " +
+            "   COALESCE(CAST(td.did AS VARCHAR), 'N/A') AS doctor_id, " +
+            "   COALESCE(INITCAP(td.fname || ' ' || td.lname), 'Unassigned') AS assigned_doctor, " +
+            "   COALESCE(INITCAP(td.speciality), 'N/A') AS doctor_speciality, " +
+            "   COALESCE(i.diagnosis, 'No active diagnosis') AS diagnosis, " +
+            "   COALESCE(CAST(i.treatment_length AS VARCHAR) || ' days', 'N/A') AS treatment_length, " +
+            "   COALESCE(CAST(i.date AS VARCHAR), 'N/A') AS inspection_date, " +
+            "   COALESCE(CAST(tr.tid AS VARCHAR), 'N/A') AS trainer_id, " +
+            "   COALESCE(INITCAP(tr.fname || ' ' || tr.lname), 'Unassigned') AS assigned_trainer, " +
+            "   COALESCE(w.condition_of_player, 'No rehab notes') AS trainer_condition_notes, " +
+            "   CASE " +
+            "      WHEN w.recommends IS TRUE THEN 'YES (Cleared to Play)' " +
+            "      WHEN w.recommends IS FALSE THEN 'NO (Held Out)' " +
+            "      ELSE 'Pending' " +
+            "   END AS cleared_to_play, " +
+            "   COALESCE(CAST(w.date AS VARCHAR), 'N/A') AS rehab_session_date " +
+            "FROM Team_Players tp " +
+            "LEFT JOIN Inspects i ON tp.pid = i.pid " +
+            "LEFT JOIN Team_Doctors td ON i.did = td.did " +
+            "LEFT JOIN Works_on w ON tp.pid = w.pid " +
+            "LEFT JOIN Trainers tr ON w.tid = tr.tid " +
+            "WHERE LOWER(tp.health_status) <> 'healthy' " +
+            "ORDER BY tp.pid ASC, i.date DESC, w.date DESC;";
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            int rowCount = printDetailedResultSet(rs);
+            System.out.println("\ntotal row(s): " + rowCount);
+         }
       }catch(Exception e){
          System.err.println(e.getMessage());
+      }
+   }
+
+   // =========================================================================
+   // QUERY 5: UNEXCUSED PRACTICE ABSENCES (NOT EXISTS + AGGREGATE ANALYTICS)
+   // =========================================================================
+
+   private static void printWrappedPlayerGroup(String header, String commaSeparatedPlayers) {
+      if (commaSeparatedPlayers == null || commaSeparatedPlayers.trim().isEmpty()) {
+         System.out.println("  " + header + " (0 players): None");
+         return;
+      }
+      // Strip redundant "(10)" / "(0)" suffixes since the count is already in the section header
+      String[] rawItems = commaSeparatedPlayers.split(", ");
+      List<String> names = new ArrayList<>();
+      for (String item : rawItems) {
+         names.add(item.replaceAll("\\s*\\(\\d+\\)$", "").trim());
+      }
+      System.out.println("  " + header + " — " + names.size() + " player(s):");
+      int perLine = 4;
+      for (int i = 0; i < names.size(); i += perLine) {
+         StringBuilder line = new StringBuilder("    ");
+         int end = Math.min(i + perLine, names.size());
+         for (int j = i; j < end; j++) {
+            line.append(String.format("%-20s", names.get(j)));
+         }
+         System.out.println(line.toString().replaceAll("\\s+$", ""));
       }
    }
 
    public static void Query5(EmbeddedSQL esql){
       try{
-         String query = 
-            "SELECT p.pname " +
-            "FROM catalog c " +
-            "JOIN parts p ON p.pid = c.pid " +
-            "WHERE c.cost < ";
+         System.out.println("\n========================================================================================");
+         System.out.println("               UNEXCUSED PRACTICE ABSENCES ANALYTICS & PLAYER BREAKDOWN");
+         System.out.println("========================================================================================\n");
 
-         System.out.print("\tEnter cost: $");
-         String input = in.readLine();
-         query += input;
+         // Counts unexcused practice absences per player from two sources:
+         // 1) Explicit unexcused absences logged in Practices_In (did_practice = FALSE AND LOWER(excused_unexcused) = 'unexcused')
+         // 2) Unlogged practice sessions (NOT EXISTS in Practices_In for a scheduled Practice composite key)
+         //    for healthy players (LOWER(health_status) = 'healthy').
+         // Computes MAX, MIN, AVG, and SUM across all players in one unified query.
+         String query =
+            "WITH PlayerAbsences AS ( " +
+            "   SELECT " +
+            "      tp.pid, " +
+            "      INITCAP(tp.fname || ' ' || tp.lname) AS player_name, " +
+            "      COALESCE('#' || CAST(tp.jersey_number AS VARCHAR), 'N/A') AS jersey_number, " +
+            "      UPPER(tp.positions) AS positions, " +
+            "      INITCAP(tp.regular_practice_squad) AS roster_tier, " +
+            "      INITCAP(tp.health_status) AS health_status, " +
+            "      ( " +
+            "         SELECT COUNT(*) " +
+            "         FROM Practices_In pi " +
+            "         WHERE pi.pid = tp.pid " +
+            "           AND pi.did_practice = FALSE " +
+            "           AND LOWER(COALESCE(pi.excused_unexcused, 'unexcused')) = 'unexcused' " +
+            "      ) + ( " +
+            "         SELECT COUNT(*) " +
+            "         FROM Practices pr " +
+            "         WHERE LOWER(tp.health_status) = 'healthy' " +
+            "           AND NOT EXISTS ( " +
+            "              SELECT 1 " +
+            "              FROM Practices_In pi2 " +
+            "              WHERE pi2.pid = tp.pid " +
+            "                AND pi2.date_of_practice = pr.date_of_practice " +
+            "                AND LOWER(pi2.morning_afternoon) = LOWER(pr.morning_afternoon) " +
+            "           ) " +
+            "      ) AS unexcused_absences " +
+            "   FROM Team_Players tp " +
+            "), " +
+            "AggregateSummary AS ( " +
+            "   SELECT " +
+            "      MAX(unexcused_absences) AS max_absences, " +
+            "      MIN(unexcused_absences) AS min_absences, " +
+            "      ROUND(AVG(unexcused_absences), 2) AS avg_absences_per_player, " +
+            "      SUM(unexcused_absences) AS total_unexcused_absences, " +
+            "      ( " +
+            "         SELECT STRING_AGG(player_name || ' (' || unexcused_absences || ')', ', ' ORDER BY pid) " +
+            "         FROM PlayerAbsences " +
+            "         WHERE unexcused_absences = (SELECT MAX(unexcused_absences) FROM PlayerAbsences) " +
+            "      ) AS most_absences_players, " +
+            "      ( " +
+            "         SELECT STRING_AGG(player_name || ' (' || unexcused_absences || ')', ', ' ORDER BY pid) " +
+            "         FROM PlayerAbsences " +
+            "         WHERE unexcused_absences = (SELECT MIN(unexcused_absences) FROM PlayerAbsences) " +
+            "      ) AS least_absences_players " +
+            "   FROM PlayerAbsences " +
+            ") " +
+            "SELECT " +
+            "   1 AS section_order, " +
+            "   0 AS sort_absences, " +
+            "   0 AS sort_pid, " +
+            "   ags.most_absences_players, " +
+            "   ags.least_absences_players, " +
+            "   CAST(ags.max_absences AS VARCHAR) AS max_absences, " +
+            "   CAST(ags.min_absences AS VARCHAR) AS min_absences, " +
+            "   CAST(ags.avg_absences_per_player AS VARCHAR) AS avg_absences_per_player, " +
+            "   CAST(ags.total_unexcused_absences AS VARCHAR) AS total_unexcused_absences, " +
+            "   NULL AS pid, " +
+            "   NULL AS player_name, " +
+            "   NULL AS jersey_number, " +
+            "   NULL AS positions, " +
+            "   NULL AS roster_tier, " +
+            "   NULL AS health_status, " +
+            "   NULL AS unexcused_absences " +
+            "FROM AggregateSummary ags " +
+            "UNION ALL " +
+            "SELECT " +
+            "   2 AS section_order, " +
+            "   pa.unexcused_absences AS sort_absences, " +
+            "   pa.pid AS sort_pid, " +
+            "   NULL AS most_absences_players, " +
+            "   NULL AS least_absences_players, " +
+            "   NULL AS max_absences, " +
+            "   NULL AS min_absences, " +
+            "   NULL AS avg_absences_per_player, " +
+            "   NULL AS total_unexcused_absences, " +
+            "   CAST(pa.pid AS VARCHAR) AS pid, " +
+            "   pa.player_name, " +
+            "   pa.jersey_number, " +
+            "   pa.positions, " +
+            "   pa.roster_tier, " +
+            "   pa.health_status, " +
+            "   CAST(pa.unexcused_absences AS VARCHAR) AS unexcused_absences " +
+            "FROM PlayerAbsences pa " +
+            "ORDER BY section_order ASC, sort_absences DESC, sort_pid ASC;";
 
-         int rowCount = esql.executeQuery(query);
-         System.out.println ("total row(s): " + rowCount);
+         String mostPlayers = "N/A";
+         String leastPlayers = "N/A";
+         String maxAbs = "0";
+         String minAbs = "0";
+         String avgAbs = "0.00";
+         String totalAbs = "0";
+         List<String[]> playerRows = new ArrayList<>();
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            while (rs.next()) {
+               int section = rs.getInt("section_order");
+               if (section == 1) {
+                  mostPlayers = rs.getString("most_absences_players");
+                  leastPlayers = rs.getString("least_absences_players");
+                  maxAbs = rs.getString("max_absences");
+                  minAbs = rs.getString("min_absences");
+                  avgAbs = rs.getString("avg_absences_per_player");
+                  totalAbs = rs.getString("total_unexcused_absences");
+               } else {
+                  playerRows.add(new String[] {
+                     rs.getString("pid"),
+                     rs.getString("player_name"),
+                     rs.getString("jersey_number"),
+                     rs.getString("positions"),
+                     rs.getString("roster_tier"),
+                     rs.getString("health_status"),
+                     rs.getString("unexcused_absences")
+                  });
+               }
+            }
+         }
+
+         System.out.println("[1] UNEXCUSED ABSENCES AGGREGATE SUMMARY (MAX, MIN, AVG, SUM)");
+         System.out.println("================================================================================");
+         System.out.printf("  %-30s : %s%n", "Total Unexcused Absences (SUM)", totalAbs);
+         System.out.printf("  %-30s : %s%n", "Avg Absences Per Player (AVG)", avgAbs);
+         System.out.printf("  %-30s : %s%n", "Most Unexcused Absences (MAX)", maxAbs);
+         System.out.printf("  %-30s : %s%n", "Least Unexcused Absences (MIN)", minAbs);
+         System.out.println("--------------------------------------------------------------------------------");
+         printWrappedPlayerGroup("Players with MAX (" + maxAbs + ")", mostPlayers);
+         System.out.println();
+         printWrappedPlayerGroup("Players with MIN (" + minAbs + ")", leastPlayers);
+         System.out.println("================================================================================\n");
+
+         System.out.println("[2] ALL PLAYERS & UNEXCUSED ABSENCE COUNTS (SORTED HIGHEST TO LOWEST)");
+         printFormattedAsciiTable(
+            new String[] {"PID", "Player Name", "Jersey", "Positions", "Roster Tier", "Health Status", "Unexcused Absences"},
+            playerRows
+         );
+
+         System.out.println("\ntotal player(s) evaluated: " + playerRows.size());
       }catch(Exception e){
-         System.err.println (e.getMessage());
+         System.err.println(e.getMessage());
+      }
+   }
+
+   private static String expandDayName(String abbrev) {
+      if (abbrev == null) return "Other";
+      switch (abbrev.trim().toUpperCase()) {
+         case "MON": return "MONDAY";
+         case "TUE": return "TUESDAY";
+         case "WED": return "WEDNESDAY";
+         case "THU": return "THURSDAY";
+         case "FRI": return "FRIDAY";
+         case "SAT": return "SATURDAY";
+         case "SUN": return "SUNDAY (GAME DAY)";
+         default:    return abbrev.trim().toUpperCase();
       }
    }
 
    public static void Query6(EmbeddedSQL esql){
       try{
-         String query = 
-            "SELECT s.address " +
-            "FROM suppliers s " +
-            "JOIN catalog c ON c.sid = s.sid " +
-            "JOIN parts p ON p.pid = c.pid " +
-            "WHERE p.pname = ";
+         System.out.println("\n==========================================================================================================");
+         System.out.println("                    STADIUM OPERATIONS STAFFING BREAKDOWN & SHIFT COVERAGE REPORT");
+         System.out.println("==========================================================================================================\n");
 
-         System.out.print("\tEnter parts name: $");
-         String input = in.readLine();
-         query += "'" + input + "'";
+         // Joins Managers, Manages_reg_staff, and Regular_Staff using subqueries to:
+         //   1) Count distinct staff, supervising managers, and average weekly days per job_title,
+         //      comparing each role's count against the subquery average headcount across all roles.
+         //   2) Expand schedule shifts from Manages_reg_staff (handling NULL/empty schedules safely),
+         //      ordered chronologically by Day of Week (Mon -> Sun) and Start Time, and compare each
+         //      shift's staff coverage against the subquery average shift coverage.
+         String query =
+            "WITH RoleCounts AS ( " +
+            "   SELECT " +
+            "      INITCAP(rs.job_title) AS job_title, " +
+            "      COUNT(DISTINCT rs.jib) AS staff_count, " +
+            "      COUNT(DISTINCT m.mid) AS manager_count, " +
+            "      COALESCE(ROUND(AVG(mrs.days), 1), 0.0) AS avg_days_per_week, " +
+            "      COALESCE(STRING_AGG(DISTINCT INITCAP(m.fname || ' ' || m.lname), ', '), 'Unassigned') AS supervising_managers " +
+            "   FROM Regular_Staff rs " +
+            "   JOIN Manages_reg_staff mrs ON rs.jib = mrs.jib " +
+            "   JOIN Managers m ON mrs.mid = m.mid " +
+            "   GROUP BY INITCAP(rs.job_title) " +
+            "), " +
+            "ShiftAssignments AS ( " +
+            "   SELECT " +
+            "      rs.jib, " +
+            "      INITCAP(rs.job_title) AS job_title, " +
+            "      INITCAP(m.fname || ' ' || m.lname) AS manager_name, " +
+            "      UPPER(TRIM(unnest( " +
+            "         CASE " +
+            "            WHEN mrs.schedule IS NULL OR array_length(mrs.schedule, 1) IS NULL " +
+            "               THEN ARRAY['unscheduled']::varchar[] " +
+            "            ELSE mrs.schedule " +
+            "         END " +
+            "      ))) AS shift_slot " +
+            "   FROM Managers m " +
+            "   JOIN Manages_reg_staff mrs ON m.mid = mrs.mid " +
+            "   JOIN Regular_Staff rs ON mrs.jib = rs.jib " +
+            "), " +
+            "ShiftCoverage AS ( " +
+            "   SELECT " +
+            "      sa.shift_slot, " +
+            "      SPLIT_PART(sa.shift_slot, ' ', 1) AS day_abbrev, " +
+            "      NULLIF(SPLIT_PART(sa.shift_slot, ' ', 2), '') AS time_window, " +
+            "      CASE SPLIT_PART(sa.shift_slot, ' ', 1) " +
+            "         WHEN 'MON' THEN 1 " +
+            "         WHEN 'TUE' THEN 2 " +
+            "         WHEN 'WED' THEN 3 " +
+            "         WHEN 'THU' THEN 4 " +
+            "         WHEN 'FRI' THEN 5 " +
+            "         WHEN 'SAT' THEN 6 " +
+            "         WHEN 'SUN' THEN 7 " +
+            "         ELSE 8 " +
+            "      END AS day_order, " +
+            "      COUNT(DISTINCT sa.jib) AS assigned_staff, " +
+            "      STRING_AGG(DISTINCT sa.job_title, ', ' ORDER BY sa.job_title) AS roles_covered, " +
+            "      STRING_AGG(DISTINCT sa.manager_name, ', ' ORDER BY sa.manager_name) AS managers_on_shift " +
+            "   FROM ShiftAssignments sa " +
+            "   WHERE sa.shift_slot <> '' " +
+            "   GROUP BY sa.shift_slot " +
+            ") " +
+            "SELECT " +
+            "   1 AS section_order, " +
+            "   rc.staff_count AS sort_primary, " +
+            "   rc.job_title AS item_label, " +
+            "   '' AS day_abbrev, " +
+            "   '' AS time_window, " +
+            "   CAST(rc.staff_count AS VARCHAR) AS headcount, " +
+            "   CAST(rc.manager_count AS VARCHAR) AS manager_count, " +
+            "   CAST(rc.avg_days_per_week AS VARCHAR) AS avg_days, " +
+            "   rc.supervising_managers AS detail_col_1, " +
+            "   '' AS detail_col_2, " +
+            "   CASE " +
+            "      WHEN rc.staff_count <= (SELECT AVG(staff_count) FROM RoleCounts) " +
+            "         THEN 'UNDERSTAFFED (<= Avg ' || (SELECT ROUND(AVG(staff_count), 1) FROM RoleCounts) || ')' " +
+            "      ELSE 'Adequately Staffed' " +
+            "   END AS staffing_status " +
+            "FROM RoleCounts rc " +
+            "UNION ALL " +
+            "SELECT " +
+            "   2 AS section_order, " +
+            "   sc.day_order AS sort_primary, " +
+            "   sc.shift_slot AS item_label, " +
+            "   sc.day_abbrev, " +
+            "   COALESCE(sc.time_window, 'UNSCHEDULED') AS time_window, " +
+            "   CAST(sc.assigned_staff AS VARCHAR) AS headcount, " +
+            "   '' AS manager_count, " +
+            "   '' AS avg_days, " +
+            "   sc.roles_covered AS detail_col_1, " +
+            "   sc.managers_on_shift AS detail_col_2, " +
+            "   CASE " +
+            "      WHEN sc.assigned_staff <= (SELECT AVG(assigned_staff) FROM ShiftCoverage) " +
+            "         THEN 'UNDERSTAFFED (<= Avg ' || (SELECT ROUND(AVG(assigned_staff), 1) FROM ShiftCoverage) || ')' " +
+            "      ELSE 'Normal Coverage' " +
+            "   END AS staffing_status " +
+            "FROM ShiftCoverage sc " +
+            "ORDER BY section_order ASC, sort_primary ASC, item_label ASC;";
 
-         int rowCount = esql.executeQuery(query);
-         System.out.println ("total row(s): " + rowCount);
+         List<String[]> roleRows = new ArrayList<>();
+         List<String[]> shiftRows = new ArrayList<>();
+         int understaffedRoles = 0;
+         int understaffedShifts = 0;
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            while (rs.next()) {
+               int section = rs.getInt("section_order");
+               String status = rs.getString("staffing_status");
+               if (section == 1) {
+                  if (status != null && status.startsWith("UNDERSTAFFED")) understaffedRoles++;
+                  roleRows.add(new String[] {
+                     rs.getString("item_label"),
+                     rs.getString("headcount"),
+                     rs.getString("manager_count"),
+                     rs.getString("avg_days"),
+                     rs.getString("detail_col_1"),
+                     status
+                  });
+               } else {
+                  if (status != null && status.startsWith("UNDERSTAFFED")) understaffedShifts++;
+                  shiftRows.add(new String[] {
+                     rs.getString("day_abbrev"),
+                     rs.getString("time_window"),
+                     rs.getString("headcount"),
+                     rs.getString("detail_col_1"),
+                     rs.getString("detail_col_2"),
+                     status
+                  });
+               }
+            }
+         }
+
+         System.out.println("[1] STADIUM OPERATIONS HEADCOUNT BY JOB TITLE (JOINED VIA MANAGES_REG_STAFF)");
+         printFormattedAsciiTable(
+            new String[] {"Job Title", "Staff", "Managers", "Avg Days/Wk", "Supervising Manager(s)", "Staffing Status"},
+            roleRows
+         );
+         System.out.println("Summary: " + roleRows.size() + " job categories | " + understaffedRoles + " understaffed role(s)\n");
+
+         System.out.println("[2] WEEKLY SHIFT COVERAGE & UNDERSTAFFED SHIFTS (CHRONOLOGICAL: MON -> SUN)");
+         if (shiftRows.isEmpty()) {
+            System.out.println("(No shift records found)");
+         } else {
+            // Compute unified column widths across all days so every day's table aligns cleanly
+            String[] shiftHeaders = new String[] {"Time Window", "Staff", "Job Roles Covered", "Supervising Manager(s)", "Shift Status"};
+            int numCol = shiftHeaders.length;
+            int[] colWidths = new int[numCol];
+            for (int i = 0; i < numCol; i++) {
+               colWidths[i] = shiftHeaders[i].length();
+            }
+            for (String[] r : shiftRows) {
+               // r[0]=day_abbrev, r[1]=time_window, r[2]=headcount, r[3]=roles, r[4]=managers, r[5]=status
+               for (int i = 0; i < numCol; i++) {
+                  String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
+                  if (val.length() > colWidths[i]) {
+                     colWidths[i] = val.length();
+                  }
+               }
+            }
+
+            StringBuilder border = new StringBuilder("+");
+            for (int w : colWidths) {
+               for (int j = 0; j < w + 2; j++) border.append("-");
+               border.append("+");
+            }
+            String borderLine = border.toString();
+
+            System.out.println(borderLine);
+            System.out.print("|");
+            for (int i = 0; i < numCol; i++) {
+               System.out.printf(" %-" + colWidths[i] + "s |", shiftHeaders[i]);
+            }
+            System.out.println();
+            System.out.println(borderLine);
+
+            String currentDay = "";
+            for (String[] r : shiftRows) {
+               String day = r[0];
+               if (!day.equals(currentDay)) {
+                  if (!currentDay.isEmpty()) {
+                     System.out.println(borderLine);
+                  }
+                  currentDay = day;
+                  String dayBanner = ">> " + expandDayName(day);
+                  int innerWidth = borderLine.length() - 4;
+                  System.out.printf("| %-" + innerWidth + "s |%n", dayBanner);
+                  System.out.println(borderLine);
+               }
+               System.out.print("|");
+               for (int i = 0; i < numCol; i++) {
+                  String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
+                  System.out.printf(" %-" + colWidths[i] + "s |", val);
+               }
+               System.out.println();
+            }
+            System.out.println(borderLine);
+         }
+         System.out.println("Summary: " + shiftRows.size() + " distinct shifts | " + understaffedShifts + " understaffed shift(s)");
       }catch(Exception e){
-         System.err.println (e.getMessage());
+         System.err.println(e.getMessage());
+      }
+   }
+
+
+   // =========================================================================
+   // QUERY 7: PLAYERS WHO GENERATE MORE YARDS THAN AVERAGE FOR THEIR POSITION
+   // =========================================================================
+
+   public static void Query7(EmbeddedSQL esql){
+      try{
+         System.out.println("\n========================================================================================");
+         System.out.println("            PLAYERS WHO GENERATE MORE YARDS THAN AVERAGE FOR THEIR POSITION");
+         System.out.println("========================================================================================\n");
+
+         String query =
+            "WITH All_Offensive_Players AS ( " +
+            "    SELECT " +
+            "        tp.pid AS player_id, " +
+            "        tp.fname, " +
+            "        tp.lname, " +
+            "        tp.positions, " +
+            "        'team player' AS player_type, " +
+            "        (osh.passing_yards + " +
+            "         osh.rushing_yards + " +
+            "         osh.receiving_yards) AS total_yards " +
+            "    FROM Team_Players tp " +
+            "    JOIN Offensive_Stats_Home osh " +
+            "        ON tp.pid = osh.pid " +
+            "    UNION ALL " +
+            "    SELECT " +
+            "        op.opid AS player_id, " +
+            "        op.fname, " +
+            "        op.lname, " +
+            "        op.positions, " +
+            "        op.team AS player_type, " +
+            "        (osa.passing_yards + " +
+            "         osa.rushing_yards + " +
+            "         osa.receiving_yards) AS total_yards " +
+            "    FROM Opposing_Players op " +
+            "    JOIN Offensive_Stats_Away osa " +
+            "        ON op.opid = osa.opid " +
+            ") " +
+            "SELECT " +
+            "    a1.player_id, " +
+            "    INITCAP(a1.fname || ' ' || a1.lname) AS player_name, " +
+            "    INITCAP(a1.positions) AS position, " +
+            "    INITCAP(a1.player_type) AS player_type, " +
+            "    a1.total_yards " +
+            "FROM All_Offensive_Players a1 " +
+            "WHERE a1.total_yards > " +
+            "( " +
+            "    SELECT AVG(a2.total_yards) " +
+            "    FROM All_Offensive_Players a2 " +
+            "    WHERE a2.positions = a1.positions " +
+            ") " +
+            "ORDER BY a1.positions, a1.total_yards DESC;";
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            int rowCount = printResultSet(rs);
+            System.out.println("\ntotal player(s): " + rowCount);
+         }
+      }catch(Exception e){
+         System.err.println(e.getMessage());
+      }
+   }
+
+
+   // =========================================================================
+   // QUERY 8: NFL COMPLIANCE AUDIT
+   // =========================================================================
+
+   public static void Query8(EmbeddedSQL esql){
+      try{
+         System.out.println("\n==========================================================================================================");
+         System.out.println("                                       NFL COMPLIANCE AUDIT REPORT");
+         System.out.println("==========================================================================================================\n");
+
+         // Unified SQL audit query covering:
+         //   1) Active vs. Practice Squad Limit Audit (53-man active limit, 16/17-man practice squad limit)
+         //   2) Duplicate Active Jersey Number Check (no two active/regular players share a jersey_number)
+         //   3) Head Coach Cardinality Check (at most 1 Head Coach in Coaches)
+         //   4) Total Franchise Payroll by Department (UNION ALL across all 7 employee tables)
+         String query =
+            "WITH RosterCounts AS ( " +
+            "   SELECT " +
+            "      COUNT(*) FILTER (WHERE LOWER(regular_practice_squad) = 'regular') AS active_count, " +
+            "      COUNT(*) FILTER (WHERE LOWER(regular_practice_squad) = 'practice squad') AS ps_count " +
+            "   FROM Team_Players " +
+            "), " +
+            "DuplicateJerseys AS ( " +
+            "   SELECT " +
+            "      jersey_number, " +
+            "      COUNT(*) AS player_count, " +
+            "      STRING_AGG('#' || jersey_number || ' ' || INITCAP(fname || ' ' || lname) || ' (pid=' || pid || ')', ', ' ORDER BY pid) AS players " +
+            "   FROM Team_Players " +
+            "   WHERE LOWER(regular_practice_squad) = 'regular' " +
+            "     AND jersey_number IS NOT NULL " +
+            "   GROUP BY jersey_number " +
+            "   HAVING COUNT(*) > 1 " +
+            "), " +
+            "HeadCoachCount AS ( " +
+            "   SELECT " +
+            "      COUNT(*) AS hc_count, " +
+            "      COALESCE(STRING_AGG(INITCAP(fname || ' ' || lname) || ' (cid=' || cid || ')', ', ' ORDER BY cid), 'None') AS head_coaches " +
+            "   FROM Coaches " +
+            "   WHERE LOWER(position) = 'head coach' " +
+            "), " +
+            "PayrollByDept AS ( " +
+            "   SELECT 1 AS dept_order, 'Team Players' AS department, COUNT(*) AS headcount, COALESCE(SUM(salary), 0)::numeric(14,2) AS total_salary, COALESCE(ROUND(AVG(salary)::numeric, 2), 0.00) AS avg_salary FROM Team_Players " +
+            "   UNION ALL " +
+            "   SELECT 2 AS dept_order, 'Coaches' AS department, COUNT(*) AS headcount, COALESCE(SUM(salary), 0)::numeric(14,2) AS total_salary, COALESCE(ROUND(AVG(salary)::numeric, 2), 0.00) AS avg_salary FROM Coaches " +
+            "   UNION ALL " +
+            "   SELECT 3 AS dept_order, 'Managers' AS department, COUNT(*) AS headcount, COALESCE(SUM(salary), 0)::numeric(14,2) AS total_salary, COALESCE(ROUND(AVG(salary)::numeric, 2), 0.00) AS avg_salary FROM Managers " +
+            "   UNION ALL " +
+            "   SELECT 4 AS dept_order, 'Team Doctors' AS department, COUNT(*) AS headcount, COALESCE(SUM(salary), 0)::numeric(14,2) AS total_salary, COALESCE(ROUND(AVG(salary)::numeric, 2), 0.00) AS avg_salary FROM Team_Doctors " +
+            "   UNION ALL " +
+            "   SELECT 5 AS dept_order, 'Trainers' AS department, COUNT(*) AS headcount, COALESCE(SUM(salary), 0)::numeric(14,2) AS total_salary, COALESCE(ROUND(AVG(salary)::numeric, 2), 0.00) AS avg_salary FROM Trainers " +
+            "   UNION ALL " +
+            "   SELECT 6 AS dept_order, 'Statistical Team' AS department, COUNT(*) AS headcount, COALESCE(SUM(salary), 0)::numeric(14,2) AS total_salary, COALESCE(ROUND(AVG(salary)::numeric, 2), 0.00) AS avg_salary FROM Statistical_Team " +
+            "   UNION ALL " +
+            "   SELECT 7 AS dept_order, 'Regular Staff' AS department, COUNT(*) AS headcount, COALESCE(SUM(salary), 0)::numeric(14,2) AS total_salary, COALESCE(ROUND(AVG(salary)::numeric, 2), 0.00) AS avg_salary FROM Regular_Staff " +
+            ") " +
+            "SELECT " +
+            "   1 AS section_order, " +
+            "   1 AS row_order, " +
+            "   'Active Roster Limit (53-Man Max)' AS col1, " +
+            "   CAST(active_count AS VARCHAR) || ' / 53' AS col2, " +
+            "   'Max 53 active (Regular) players' AS col3, " +
+            "   CASE WHEN active_count <= 53 THEN 'PASS (Within Limit)' ELSE 'FAIL (Exceeds 53-Man Limit by ' || (active_count - 53) || ')' END AS col4 " +
+            "FROM RosterCounts " +
+            "UNION ALL " +
+            "SELECT " +
+            "   1 AS section_order, " +
+            "   2 AS row_order, " +
+            "   'Practice Squad Limit (16/17-Man Max)' AS col1, " +
+            "   CAST(ps_count AS VARCHAR) || ' / 16 (17 w/ Intl)' AS col2, " +
+            "   'Max 16 standard (or 17 w/ International pathway)' AS col3, " +
+            "   CASE " +
+            "      WHEN ps_count <= 16 THEN 'PASS (Within 16-Man Limit)' " +
+            "      WHEN ps_count = 17 THEN 'PASS (17-Man Intl Pathway Limit)' " +
+            "      ELSE 'FAIL (Exceeds 17-Man Limit by ' || (ps_count - 17) || ')' " +
+            "   END AS col4 " +
+            "FROM RosterCounts " +
+            "UNION ALL " +
+            "SELECT " +
+            "   1 AS section_order, " +
+            "   3 AS row_order, " +
+            "   'Active Jersey Number Uniqueness' AS col1, " +
+            "   CAST((SELECT COUNT(*) FROM DuplicateJerseys) AS VARCHAR) || ' duplicate number(s)' AS col2, " +
+            "   COALESCE((SELECT STRING_AGG(players, ' | ' ORDER BY jersey_number) FROM DuplicateJerseys), 'No duplicate active jersey numbers') AS col3, " +
+            "   CASE WHEN (SELECT COUNT(*) FROM DuplicateJerseys) = 0 THEN 'PASS (All Active Jerseys Unique)' ELSE 'FAIL (Duplicate Active Jerseys Found)' END AS col4 " +
+            "UNION ALL " +
+            "SELECT " +
+            "   1 AS section_order, " +
+            "   4 AS row_order, " +
+            "   'Head Coach Cardinality (At Most 1)' AS col1, " +
+            "   CAST(hc_count AS VARCHAR) || ' Head Coach(es)' AS col2, " +
+            "   head_coaches AS col3, " +
+            "   CASE WHEN hc_count <= 1 THEN 'PASS (At Most 1 Head Coach)' ELSE 'FAIL (Multiple Head Coaches Employed)' END AS col4 " +
+            "FROM HeadCoachCount " +
+            "UNION ALL " +
+            "SELECT " +
+            "   2 AS section_order, " +
+            "   dept_order AS row_order, " +
+            "   department AS col1, " +
+            "   CAST(headcount AS VARCHAR) AS col2, " +
+            "   '$' || TO_CHAR(total_salary, 'FM999,999,990.00') AS col3, " +
+            "   '$' || TO_CHAR(avg_salary, 'FM999,999,990.00') AS col4 " +
+            "FROM PayrollByDept " +
+            "UNION ALL " +
+            "SELECT " +
+            "   2 AS section_order, " +
+            "   99 AS row_order, " +
+            "   'TOTAL FRANCHISE PAYROLL' AS col1, " +
+            "   CAST(SUM(headcount) AS VARCHAR) AS col2, " +
+            "   '$' || TO_CHAR(SUM(total_salary), 'FM999,999,990.00') AS col3, " +
+            "   '$' || TO_CHAR(COALESCE(ROUND(SUM(total_salary) / NULLIF(SUM(headcount), 0), 2), 0.00), 'FM999,999,990.00') AS col4 " +
+            "FROM PayrollByDept " +
+            "ORDER BY section_order ASC, row_order ASC;";
+
+         List<String[]> complianceRows = new ArrayList<>();
+         List<String[]> payrollRows = new ArrayList<>();
+         int failedChecks = 0;
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            while (rs.next()) {
+               int section = rs.getInt("section_order");
+               if (section == 1) {
+                  String status = rs.getString("col4");
+                  if (status != null && status.startsWith("FAIL")) failedChecks++;
+                  complianceRows.add(new String[] {
+                     rs.getString("col1"),
+                     rs.getString("col2"),
+                     rs.getString("col3"),
+                     status
+                  });
+               } else {
+                  payrollRows.add(new String[] {
+                     rs.getString("col1"),
+                     rs.getString("col2"),
+                     rs.getString("col3"),
+                     rs.getString("col4")
+                  });
+               }
+            }
+         }
+
+         System.out.println("[1] ROSTER, JERSEY & COACHING COMPLIANCE CHECKS");
+         printFormattedAsciiTable(
+            new String[] {"Compliance Rule", "Observed Value", "Audit Details", "Audit Status"},
+            complianceRows
+         );
+         System.out.println("Compliance Summary: " + (complianceRows.size() - failedChecks) + " / " + complianceRows.size() + " checks passed | " + failedChecks + " violation(s)\n");
+
+         System.out.println("[2] TOTAL FRANCHISE PAYROLL BY DEPARTMENT (ALL 7 EMPLOYEE ENTITIES)");
+         printFormattedAsciiTable(
+            new String[] {"Department", "Headcount", "Total Salary", "Avg Salary"},
+            payrollRows
+         );
+      }catch(Exception e){
+         System.err.println(e.getMessage());
+      }
+   }
+
+
+   // =========================================================================
+   // QUERY 9: FRANCHISE HIERARCHY REPORT (PLAYER MENTORSHIP & COACHING CHAIN)
+   // =========================================================================
+
+   public static void Query9(EmbeddedSQL esql){
+      try{
+         System.out.println("\n==========================================================================================================");
+         System.out.println("             FRANCHISE HIERARCHY REPORT: PLAYER MENTORSHIP & COACHING CHAIN OF COMMAND");
+         System.out.println("==========================================================================================================\n");
+
+         // Unified SQL report combining two self-join hierarchy queries:
+         //   1) Veteran-Rookie Mentorship Pairs: Self-joins Team_Players (mentee -> mentor_pid)
+         //      to display mentees, their assigned mentor, and the experience gap between them.
+         //   2) Coaching Chain of Command & Hiring Manager: Self-joins Coaches (assistant -> reports_to_cid)
+         //      to map coaches to their supervising coordinator/coach, and joins Managers (mid) to show who hired them.
+         String query =
+            "WITH MentorshipPairs AS ( " +
+            "   SELECT " +
+            "      mentee.pid AS mentee_pid, " +
+            "      INITCAP(mentee.fname || ' ' || mentee.lname) || ' (#' || COALESCE(CAST(mentee.jersey_number AS VARCHAR), 'N/A') || ', ' || UPPER(mentee.positions) || ')' AS mentee_info, " +
+            "      COALESCE(CAST(mentee.experience AS VARCHAR) || ' yrs', 'N/A') AS mentee_exp, " +
+            "      INITCAP(mentor.fname || ' ' || mentor.lname) || ' (#' || COALESCE(CAST(mentor.jersey_number AS VARCHAR), 'N/A') || ', ' || UPPER(mentor.positions) || ')' AS mentor_info, " +
+            "      COALESCE(CAST(mentor.experience AS VARCHAR) || ' yrs', 'N/A') AS mentor_exp, " +
+            "      CASE " +
+            "         WHEN mentor.experience IS NOT NULL AND mentee.experience IS NOT NULL " +
+            "            THEN CAST((mentor.experience - mentee.experience) AS VARCHAR) || ' yrs' " +
+            "         ELSE 'N/A' " +
+            "      END AS exp_gap, " +
+            "      COALESCE(mentor.experience - mentee.experience, -999) AS sort_gap " +
+            "   FROM Team_Players mentee " +
+            "   JOIN Team_Players mentor ON mentee.mentor_pid = mentor.pid " +
+            "), " +
+            "CoachingChain AS ( " +
+            "   SELECT " +
+            "      sub.cid AS coach_cid, " +
+            "      CASE " +
+            "         WHEN LOWER(sub.position) = 'head coach' THEN 1 " +
+            "         WHEN LOWER(sub.defensive_offensive) = 'offensive' THEN 2 " +
+            "         WHEN LOWER(sub.defensive_offensive) = 'defensive' THEN 3 " +
+            "         WHEN LOWER(sub.defensive_offensive) = 'special teams' THEN 4 " +
+            "         ELSE 5 " +
+            "      END AS unit_order, " +
+            "      CASE " +
+            "         WHEN LOWER(sub.position) = 'head coach' THEN 1 " +
+            "         WHEN LOWER(sub.position) LIKE '%coordinator%' THEN 2 " +
+            "         WHEN LOWER(sub.position) NOT LIKE 'assistant%' AND LOWER(sub.position) NOT LIKE '%quality control%' THEN 3 " +
+            "         ELSE 4 " +
+            "      END AS tier_order, " +
+            "      CASE " +
+            "         WHEN LOWER(sub.position) = 'head coach' THEN 'HEAD COACH' " +
+            "         WHEN LOWER(sub.defensive_offensive) = 'offensive' THEN 'OFFENSIVE STAFF' " +
+            "         WHEN LOWER(sub.defensive_offensive) = 'defensive' THEN 'DEFENSIVE STAFF' " +
+            "         WHEN LOWER(sub.defensive_offensive) = 'special teams' THEN 'SPECIAL TEAMS STAFF' " +
+            "         ELSE 'GENERAL STAFF' " +
+            "      END AS unit_banner, " +
+            "      CASE " +
+            "         WHEN LOWER(sub.position) = 'head coach' THEN '' " +
+            "         WHEN LOWER(sub.position) LIKE '%coordinator%' THEN '|-- ' " +
+            "         WHEN LOWER(sub.position) NOT LIKE 'assistant%' AND LOWER(sub.position) NOT LIKE '%quality control%' THEN '    |-- ' " +
+            "         ELSE '        |-- ' " +
+            "      END || INITCAP(sub.fname || ' ' || sub.lname) || ' (#' || sub.cid || ')' AS tree_coach, " +
+            "      INITCAP(sub.position) AS role_title, " +
+            "      COALESCE( " +
+            "         INITCAP(sup.fname || ' ' || sup.lname) || ' (' || INITCAP(sup.position) || ')', " +
+            "         '— (Top of Hierarchy)' " +
+            "      ) AS supervisor_info, " +
+            "      INITCAP(m.fname || ' ' || m.lname) || ' (' || " +
+            "         CASE " +
+            "            WHEN LOWER(m.rank) LIKE '%general manager%' THEN 'GM' " +
+            "            WHEN LOWER(m.rank) LIKE '%vp%' THEN 'VP Ops' " +
+            "            ELSE COALESCE(INITCAP(m.rank), 'Mgr') " +
+            "         END || ', #' || m.mid || ')' AS hiring_manager " +
+            "   FROM Coaches sub " +
+            "   LEFT JOIN Coaches sup ON sub.reports_to_cid = sup.cid " +
+            "   JOIN Managers m ON sub.mid = m.mid " +
+            ") " +
+            "SELECT " +
+            "   1 AS section_order, " +
+            "   sort_gap AS sort_primary, " +
+            "   mentee_pid AS sort_secondary, " +
+            "   0 AS sort_tertiary, " +
+            "   mentee_info AS col1, " +
+            "   mentee_exp AS col2, " +
+            "   mentor_info AS col3, " +
+            "   mentor_exp AS col4, " +
+            "   exp_gap AS col5 " +
+            "FROM MentorshipPairs " +
+            "UNION ALL " +
+            "SELECT " +
+            "   2 AS section_order, " +
+            "   unit_order AS sort_primary, " +
+            "   tier_order AS sort_secondary, " +
+            "   coach_cid AS sort_tertiary, " +
+            "   unit_banner AS col1, " +
+            "   tree_coach AS col2, " +
+            "   role_title AS col3, " +
+            "   supervisor_info AS col4, " +
+            "   hiring_manager AS col5 " +
+            "FROM CoachingChain " +
+            "ORDER BY section_order ASC, sort_primary ASC, sort_secondary ASC, sort_tertiary ASC;";
+
+         List<String[]> mentorshipRows = new ArrayList<>();
+         List<String[]> coachingRows = new ArrayList<>();
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            while (rs.next()) {
+               int section = rs.getInt("section_order");
+               if (section == 1) {
+                  mentorshipRows.add(new String[] {
+                     rs.getString("col1"),
+                     rs.getString("col2"),
+                     rs.getString("col3"),
+                     rs.getString("col4"),
+                     rs.getString("col5")
+                  });
+               } else {
+                  coachingRows.add(new String[] {
+                     rs.getString("col1"), // unit_banner
+                     rs.getString("col2"), // tree_coach
+                     rs.getString("col3"), // role_title
+                     rs.getString("col4"), // supervisor_info
+                     rs.getString("col5")  // hiring_manager
+                  });
+               }
+            }
+         }
+
+         System.out.println("[1] VETERAN-ROOKIE MENTORSHIP PAIRS (TEAM_PLAYERS SELF-JOIN)");
+         printFormattedAsciiTable(
+            new String[] {"Mentee (Player)", "Mentee Exp", "Assigned Mentor", "Mentor Exp", "Experience Gap"},
+            mentorshipRows
+         );
+         System.out.println("Total mentorship pair(s): " + mentorshipRows.size() + "\n");
+
+         System.out.println("[2] COACHING CHAIN OF COMMAND & HIRING MANAGER (COACHES SELF-JOIN + MANAGERS)");
+         if (coachingRows.isEmpty()) {
+            System.out.println("(No coaching records found)");
+         } else {
+            String[] coachHeaders = new String[] {"Coach (Hierarchy)", "Role / Title", "Reports To", "Hired By"};
+            int numCol = coachHeaders.length;
+            int[] colWidths = new int[numCol];
+            for (int i = 0; i < numCol; i++) {
+               colWidths[i] = coachHeaders[i].length();
+            }
+            for (String[] r : coachingRows) {
+               for (int i = 0; i < numCol; i++) {
+                  String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
+                  if (val.length() > colWidths[i]) {
+                     colWidths[i] = val.length();
+                  }
+               }
+            }
+
+            StringBuilder border = new StringBuilder("+");
+            for (int w : colWidths) {
+               for (int j = 0; j < w + 2; j++) border.append("-");
+               border.append("+");
+            }
+            String borderLine = border.toString();
+
+            System.out.println(borderLine);
+            System.out.print("|");
+            for (int i = 0; i < numCol; i++) {
+               System.out.printf(" %-" + colWidths[i] + "s |", coachHeaders[i]);
+            }
+            System.out.println();
+            System.out.println(borderLine);
+
+            String currentUnit = "";
+            for (String[] r : coachingRows) {
+               String unit = r[0];
+               if (!unit.equals(currentUnit)) {
+                  if (!currentUnit.isEmpty()) {
+                     System.out.println(borderLine);
+                  }
+                  currentUnit = unit;
+                  String bannerText = ">> " + unit;
+                  int innerWidth = borderLine.length() - 4;
+                  System.out.printf("| %-" + innerWidth + "s |%n", bannerText);
+                  System.out.println(borderLine);
+               }
+               System.out.print("|");
+               for (int i = 0; i < numCol; i++) {
+                  String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
+                  System.out.printf(" %-" + colWidths[i] + "s |", val);
+               }
+               System.out.println();
+            }
+            System.out.println(borderLine);
+         }
+         System.out.println("Total coach(es) evaluated: " + coachingRows.size());
+      }catch(Exception e){
+         System.err.println(e.getMessage());
+      }
+   }
+
+
+   // =========================================================================
+   // QUERY 10: SPECIAL TEAMS KICKING & RETURN SUMMARY (HOME PLAYERS)
+   // =========================================================================
+
+   public static void Query10(EmbeddedSQL esql){
+      try{
+         System.out.println("\n==========================================================================================================");
+         System.out.println("                      SPECIAL TEAMS KICKING & RETURN SUMMARY (HOME PLAYERS)");
+         System.out.println("==========================================================================================================\n");
+
+         // Aggregates field goal accuracy and return yardage from Special_Teams_Stats_Home
+         // joined with Team_Players for all home special teams contributors, showing both
+         // team-wide aggregate totals/rates and per-player kicking, punting, and return breakdowns.
+         String query =
+            "WITH HomeST AS ( " +
+            "   SELECT " +
+            "      tp.pid, " +
+            "      INITCAP(tp.fname || ' ' || tp.lname) AS player_name, " +
+            "      COALESCE('#' || CAST(tp.jersey_number AS VARCHAR), 'N/A') AS jersey, " +
+            "      UPPER(tp.positions) AS positions, " +
+            "      st.snaps_played, " +
+            "      st.field_goals_made, " +
+            "      st.field_goal_attempts, " +
+            "      CASE " +
+            "         WHEN st.field_goal_attempts > 0 " +
+            "            THEN ROUND((st.field_goals_made::numeric / st.field_goal_attempts::numeric) * 100, 1) " +
+            "         ELSE NULL " +
+            "      END AS fg_pct, " +
+            "      COALESCE((SELECT MAX(len) FROM unnest(st.field_goal_kick_lengths) AS len), 0) AS longest_fg, " +
+            "      st.extra_points_made, " +
+            "      st.extra_point_attempts, " +
+            "      st.punt_attempts, " +
+            "      st.punt_yards, " +
+            "      st.punts_blocked, " +
+            "      st.kick_return_yards, " +
+            "      st.punt_return_yards, " +
+            "      (st.kick_return_yards + st.punt_return_yards) AS total_return_yards, " +
+            "      st.penalties " +
+            "   FROM Team_Players tp " +
+            "   JOIN Special_Teams_Stats_Home st ON tp.pid = st.pid " +
+            "), " +
+            "TeamTotals AS ( " +
+            "   SELECT " +
+            "      COUNT(*) AS total_players, " +
+            "      COALESCE(SUM(snaps_played), 0) AS total_snaps, " +
+            "      COALESCE(SUM(field_goals_made), 0) AS total_fg_made, " +
+            "      COALESCE(SUM(field_goal_attempts), 0) AS total_fg_att, " +
+            "      CASE " +
+            "         WHEN COALESCE(SUM(field_goal_attempts), 0) > 0 " +
+            "            THEN CAST(ROUND((SUM(field_goals_made)::numeric / SUM(field_goal_attempts)::numeric) * 100, 1) AS VARCHAR) || '%' " +
+            "         ELSE 'N/A' " +
+            "      END AS team_fg_pct, " +
+            "      COALESCE(MAX(longest_fg), 0) AS team_long_fg, " +
+            "      COALESCE(SUM(extra_points_made), 0) AS total_xp_made, " +
+            "      COALESCE(SUM(extra_point_attempts), 0) AS total_xp_att, " +
+            "      CASE " +
+            "         WHEN COALESCE(SUM(extra_point_attempts), 0) > 0 " +
+            "            THEN CAST(ROUND((SUM(extra_points_made)::numeric / SUM(extra_point_attempts)::numeric) * 100, 1) AS VARCHAR) || '%' " +
+            "         ELSE 'N/A' " +
+            "      END AS team_xp_pct, " +
+            "      COALESCE(SUM(punt_attempts), 0) AS total_punts, " +
+            "      COALESCE(SUM(punt_yards), 0) AS total_punt_yds, " +
+            "      CASE " +
+            "         WHEN COALESCE(SUM(punt_attempts), 0) > 0 " +
+            "            THEN CAST(ROUND(SUM(punt_yards)::numeric / SUM(punt_attempts)::numeric, 1) AS VARCHAR) || ' yds' " +
+            "         ELSE 'N/A' " +
+            "      END AS avg_punt_yds, " +
+            "      COALESCE(SUM(punts_blocked), 0) AS total_punts_blocked, " +
+            "      COALESCE(SUM(kick_return_yards), 0) AS total_kr_yds, " +
+            "      COALESCE(SUM(punt_return_yards), 0) AS total_pr_yds, " +
+            "      COALESCE(SUM(total_return_yards), 0) AS combined_ret_yds, " +
+            "      COALESCE(ROUND(AVG(total_return_yards), 1), 0.0) AS avg_ret_yds_per_player " +
+            "   FROM HomeST " +
+            ") " +
+            "SELECT " +
+            "   1 AS sec, " +
+            "   1 AS ord, " +
+            "   'Field Goal Accuracy (Team Total)' AS col1, " +
+            "   total_fg_made || ' / ' || total_fg_att || ' (' || team_fg_pct || ')' AS col2, " +
+            "   'Longest Made FG: ' || CASE WHEN team_long_fg > 0 THEN team_long_fg || ' yds' ELSE 'N/A' END AS col3, " +
+            "   '' AS col4, '' AS col5, '' AS col6, '' AS col7, '' AS col8 " +
+            "FROM TeamTotals " +
+            "UNION ALL " +
+            "SELECT " +
+            "   1, 2, " +
+            "   'Extra Point Accuracy (Team Total)', " +
+            "   total_xp_made || ' / ' || total_xp_att || ' (' || team_xp_pct || ')', " +
+            "   'Special Teams Contributors: ' || total_players || ' player(s) (' || total_snaps || ' snaps)', " +
+            "   '', '', '', '', '' " +
+            "FROM TeamTotals " +
+            "UNION ALL " +
+            "SELECT " +
+            "   1, 3, " +
+            "   'Combined Return Yardage (KR + PR)', " +
+            "   combined_ret_yds || ' yds total', " +
+            "   'Kick Returns: ' || total_kr_yds || ' yds | Punt Returns: ' || total_pr_yds || ' yds (Avg ' || avg_ret_yds_per_player || ' yds/player)', " +
+            "   '', '', '', '', '' " +
+            "FROM TeamTotals " +
+            "UNION ALL " +
+            "SELECT " +
+            "   1, 4, " +
+            "   'Punting & Block Production', " +
+            "   total_punts || ' punts / ' || total_punt_yds || ' yds', " +
+            "   'Gross Avg: ' || avg_punt_yds || ' | Punts Blocked: ' || total_punts_blocked, " +
+            "   '', '', '', '', '' " +
+            "FROM TeamTotals " +
+            "UNION ALL " +
+            "SELECT " +
+            "   2 AS sec, " +
+            "   -(field_goals_made * 100 + total_return_yards + punt_yards) AS ord, " +
+            "   player_name || ' (' || jersey || ')' AS col1, " +
+            "   positions AS col2, " +
+            "   CAST(snaps_played AS VARCHAR) AS col3, " +
+            "   CASE WHEN field_goal_attempts > 0 THEN field_goals_made || '/' || field_goal_attempts || ' (' || fg_pct || '%)' ELSE '0/0 (N/A)' END AS col4, " +
+            "   CASE WHEN longest_fg > 0 THEN longest_fg || ' yds' ELSE '-' END AS col5, " +
+            "   CASE WHEN extra_point_attempts > 0 THEN extra_points_made || '/' || extra_point_attempts ELSE '0/0' END AS col6, " +
+            "   kick_return_yards || ' KR / ' || punt_return_yards || ' PR' AS col7, " +
+            "   total_return_yards || ' yds' AS col8 " +
+            "FROM HomeST " +
+            "ORDER BY sec ASC, ord ASC;";
+
+         List<String[]> summaryRows = new ArrayList<>();
+         List<String[]> playerRows = new ArrayList<>();
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            while (rs.next()) {
+               int sec = rs.getInt("sec");
+               if (sec == 1) {
+                  summaryRows.add(new String[] {
+                     rs.getString("col1"),
+                     rs.getString("col2"),
+                     rs.getString("col3")
+                  });
+               } else {
+                  playerRows.add(new String[] {
+                     rs.getString("col1"),
+                     rs.getString("col2"),
+                     rs.getString("col3"),
+                     rs.getString("col4"),
+                     rs.getString("col5"),
+                     rs.getString("col6"),
+                     rs.getString("col7"),
+                     rs.getString("col8")
+                  });
+               }
+            }
+         }
+
+         System.out.println("[1] TEAM SPECIAL TEAMS AGGREGATE SUMMARY (KICKING ACCURACY & RETURN YARDAGE)");
+         printFormattedAsciiTable(
+            new String[] {"Special Teams Category", "Aggregate Total / Rate", "Breakdown & Highlights"},
+            summaryRows
+         );
+         System.out.println();
+
+         System.out.println("[2] HOME PLAYER SPECIAL TEAMS BREAKDOWN (SPECIAL_TEAMS_STATS_HOME + TEAM_PLAYERS)");
+         printFormattedAsciiTable(
+            new String[] {"Home Player", "Pos", "Snaps", "FG Made/Att (%)", "Long FG", "XP Made/Att", "Return Split", "Total Ret Yds"},
+            playerRows
+         );
+         System.out.println("Total home special teams player(s): " + playerRows.size());
+      }catch(Exception e){
+         System.err.println(e.getMessage());
+      }
+   }
+
+
+   // =========================================================================
+   // QUERY 11: OPPONENT & TEAM SCOUTING COVERAGE (STATISTICAL ANALYSTS FOCUS)
+   // =========================================================================
+
+   public static void Query11(EmbeddedSQL esql){
+      try{
+         System.out.println("\n==========================================================================================================");
+         System.out.println("             OPPONENT & TEAM SCOUTING COVERAGE (STATISTICAL ANALYSTS FOCUS AUDIT)");
+         System.out.println("==========================================================================================================\n");
+
+         // Joins Statistical_Team with Team_Players and Opposing_Players via Analyze_Team and
+         // Analyze_Opposing, classifying each player's position unit (Offensive, Defensive, Special Teams)
+         // and verifying whether each analyst's scouting assignments align with their focus
+         // ('offensive', 'defensive', or 'both'), plus checking coverage of upcoming opponent teams in Games.
+         String query =
+            "WITH AllAssignments AS ( " +
+            "   SELECT " +
+            "      st.stid, " +
+            "      INITCAP(st.fname || ' ' || st.lname) AS analyst_name, " +
+            "      LOWER(st.focus) AS focus_raw, " +
+            "      INITCAP(st.focus) AS analyst_focus, " +
+            "      'Home' AS player_side, " +
+            "      'Home Franchise' AS team_name, " +
+            "      tp.pid AS player_id, " +
+            "      INITCAP(tp.fname || ' ' || tp.lname) AS player_name, " +
+            "      UPPER(tp.positions) AS positions, " +
+            "      CASE " +
+            "         WHEN UPPER(tp.positions) ~ '(^|[,/ ])(QB|RB|HB|FB|WR|TE|OT|OG|OL|C|LT|RT|LG|RG)($|[,/ ])' " +
+            "          AND UPPER(tp.positions) ~ '(^|[,/ ])(DE|DT|NT|DL|LB|ILB|OLB|MLB|EDGE|CB|DB|FS|SS|S)($|[,/ ])' THEN 'Both' " +
+            "         WHEN UPPER(tp.positions) ~ '(^|[,/ ])(QB|RB|HB|FB|WR|TE|OT|OG|OL|C|LT|RT|LG|RG)($|[,/ ])' THEN 'Offensive' " +
+            "         WHEN UPPER(tp.positions) ~ '(^|[,/ ])(DE|DT|NT|DL|LB|ILB|OLB|MLB|EDGE|CB|DB|FS|SS|S)($|[,/ ])' THEN 'Defensive' " +
+            "         WHEN UPPER(tp.positions) ~ '(^|[,/ ])(K|P|LS|KR|PR|ST)($|[,/ ])' THEN 'Special Teams' " +
+            "         ELSE 'Other' " +
+            "      END AS player_unit, " +
+            "      at.date AS report_date, " +
+            "      COALESCE(at.analysis, 'No notes') AS analysis_notes " +
+            "   FROM Statistical_Team st " +
+            "   JOIN Analyze_Team at ON st.stid = at.stid " +
+            "   JOIN Team_Players tp ON at.pid = tp.pid " +
+            "   UNION ALL " +
+            "   SELECT " +
+            "      st.stid, " +
+            "      INITCAP(st.fname || ' ' || st.lname) AS analyst_name, " +
+            "      LOWER(st.focus) AS focus_raw, " +
+            "      INITCAP(st.focus) AS analyst_focus, " +
+            "      'Away' AS player_side, " +
+            "      INITCAP(op.team) AS team_name, " +
+            "      op.opid AS player_id, " +
+            "      INITCAP(op.fname || ' ' || op.lname) AS player_name, " +
+            "      UPPER(op.positions) AS positions, " +
+            "      CASE " +
+            "         WHEN UPPER(op.positions) ~ '(^|[,/ ])(QB|RB|HB|FB|WR|TE|OT|OG|OL|C|LT|RT|LG|RG)($|[,/ ])' " +
+            "          AND UPPER(op.positions) ~ '(^|[,/ ])(DE|DT|NT|DL|LB|ILB|OLB|MLB|EDGE|CB|DB|FS|SS|S)($|[,/ ])' THEN 'Both' " +
+            "         WHEN UPPER(op.positions) ~ '(^|[,/ ])(QB|RB|HB|FB|WR|TE|OT|OG|OL|C|LT|RT|LG|RG)($|[,/ ])' THEN 'Offensive' " +
+            "         WHEN UPPER(op.positions) ~ '(^|[,/ ])(DE|DT|NT|DL|LB|ILB|OLB|MLB|EDGE|CB|DB|FS|SS|S)($|[,/ ])' THEN 'Defensive' " +
+            "         WHEN UPPER(op.positions) ~ '(^|[,/ ])(K|P|LS|KR|PR|ST)($|[,/ ])' THEN 'Special Teams' " +
+            "         ELSE 'Other' " +
+            "      END AS player_unit, " +
+            "      ao.date AS report_date, " +
+            "      COALESCE(ao.analysis, 'No notes') AS analysis_notes " +
+            "   FROM Statistical_Team st " +
+            "   JOIN Analyze_Opposing ao ON st.stid = ao.stid " +
+            "   JOIN Opposing_Players op ON ao.opid = op.opid " +
+            "), " +
+            "EvaluatedAssignments AS ( " +
+            "   SELECT " +
+            "      *, " +
+            "      CASE " +
+            "         WHEN focus_raw = 'both' THEN 'MATCH (Both)' " +
+            "         WHEN focus_raw = LOWER(player_unit) OR player_unit = 'Both' THEN 'MATCH' " +
+            "         ELSE 'MISMATCH (' || analyst_focus || ' -> ' || player_unit || ')' " +
+            "      END AS focus_alignment " +
+            "   FROM AllAssignments " +
+            "), " +
+            "AnalystSummary AS ( " +
+            "   SELECT " +
+            "      st.stid, " +
+            "      INITCAP(st.fname || ' ' || st.lname) || ' (#' || st.stid || ')' AS analyst_label, " +
+            "      INITCAP(st.focus) AS analyst_focus, " +
+            "      COUNT(ea.player_id) FILTER (WHERE ea.player_side = 'Home') AS home_reports, " +
+            "      COUNT(ea.player_id) FILTER (WHERE ea.player_side = 'Away') AS away_reports, " +
+            "      COUNT(ea.player_id) FILTER (WHERE ea.focus_alignment LIKE 'MATCH%') AS aligned_reports, " +
+            "      COUNT(ea.player_id) FILTER (WHERE ea.focus_alignment LIKE 'MISMATCH%') AS misaligned_reports, " +
+            "      COALESCE(STRING_AGG(DISTINCT ea.team_name, ', ' ORDER BY ea.team_name) FILTER (WHERE ea.player_side = 'Away'), 'None') AS opponent_teams_scouted " +
+            "   FROM Statistical_Team st " +
+            "   LEFT JOIN EvaluatedAssignments ea ON st.stid = ea.stid " +
+            "   GROUP BY st.stid, st.fname, st.lname, st.focus " +
+            "), " +
+            "GameOpponentCoverage AS ( " +
+            "   SELECT " +
+            "      g.gid, " +
+            "      CAST(g.date_of_game AS VARCHAR) AS game_date, " +
+            "      INITCAP(g.away_team) AS opponent_team, " +
+            "      COUNT(DISTINCT ea.player_id) AS scouted_opp_players, " +
+            "      COUNT(DISTINCT ea.stid) FILTER (WHERE ea.focus_raw IN ('offensive', 'both')) AS off_analysts, " +
+            "      COUNT(DISTINCT ea.stid) FILTER (WHERE ea.focus_raw IN ('defensive', 'both')) AS def_analysts, " +
+            "      COALESCE(STRING_AGG(DISTINCT ea.analyst_name || ' (' || LEFT(ea.analyst_focus, 3) || ')', ', '), 'None') AS assigned_analysts " +
+            "   FROM Games g " +
+            "   LEFT JOIN EvaluatedAssignments ea " +
+            "      ON ea.player_side = 'Away' " +
+            "     AND LOWER(ea.team_name) = LOWER(g.away_team) " +
+            "   GROUP BY g.gid, g.date_of_game, g.home_team, g.away_team " +
+            ") " +
+            "SELECT " +
+            "   1 AS sec, " +
+            "   stid AS ord1, " +
+            "   NULL::date AS ord2, " +
+            "   analyst_label AS col1, " +
+            "   analyst_focus AS col2, " +
+            "   CAST(home_reports AS VARCHAR) AS col3, " +
+            "   CAST(away_reports AS VARCHAR) AS col4, " +
+            "   aligned_reports || ' / ' || (aligned_reports + misaligned_reports) AS col5, " +
+            "   opponent_teams_scouted AS col6, " +
+            "   CASE " +
+            "      WHEN (aligned_reports + misaligned_reports) = 0 THEN 'NO ASSIGNMENTS' " +
+            "      WHEN misaligned_reports = 0 THEN 'VERIFIED (100% Aligned)' " +
+            "      ELSE 'REVIEW (' || misaligned_reports || ' Mismatch)' " +
+            "   END AS col7 " +
+            "FROM AnalystSummary " +
+            "UNION ALL " +
+            "SELECT " +
+            "   2 AS sec, " +
+            "   gid AS ord1, " +
+            "   NULL::date AS ord2, " +
+            "   '#' || gid AS col1, " +
+            "   game_date AS col2, " +
+            "   opponent_team AS col3, " +
+            "   CAST(scouted_opp_players AS VARCHAR) AS col4, " +
+            "   off_analysts || ' Off / ' || def_analysts || ' Def' AS col5, " +
+            "   assigned_analysts AS col6, " +
+            "   CASE " +
+            "      WHEN off_analysts > 0 AND def_analysts > 0 THEN 'FULL (Off & Def)' " +
+            "      WHEN off_analysts > 0 THEN 'PARTIAL (Off Only)' " +
+            "      WHEN def_analysts > 0 THEN 'PARTIAL (Def Only)' " +
+            "      ELSE 'UNSCOUTED' " +
+            "   END AS col7 " +
+            "FROM GameOpponentCoverage " +
+            "UNION ALL " +
+            "SELECT " +
+            "   3 AS sec, " +
+            "   stid AS ord1, " +
+            "   report_date AS ord2, " +
+            "   analyst_name || ' (' || LEFT(analyst_focus, 3) || ')' AS col1, " +
+            "   player_side AS col2, " +
+            "   team_name AS col3, " +
+            "   player_name AS col4, " +
+            "   positions || ' (' || player_unit || ')' AS col5, " +
+            "   CAST(report_date AS VARCHAR) AS col6, " +
+            "   focus_alignment AS col7 " +
+            "FROM EvaluatedAssignments " +
+            "ORDER BY sec ASC, ord1 ASC, ord2 DESC NULLS LAST;";
+
+         List<String[]> analystRows = new ArrayList<>();
+         List<String[]> gameRows = new ArrayList<>();
+         List<String[]> detailRows = new ArrayList<>();
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            while (rs.next()) {
+               int sec = rs.getInt("sec");
+               if (sec == 1) {
+                  analystRows.add(new String[] {
+                     rs.getString("col1"),
+                     rs.getString("col2"),
+                     rs.getString("col3"),
+                     rs.getString("col4"),
+                     rs.getString("col5"),
+                     rs.getString("col6"),
+                     rs.getString("col7")
+                  });
+               } else if (sec == 2) {
+                  gameRows.add(new String[] {
+                     rs.getString("col1"),
+                     rs.getString("col2"),
+                     rs.getString("col3"),
+                     rs.getString("col4"),
+                     rs.getString("col5"),
+                     rs.getString("col6"),
+                     rs.getString("col7")
+                  });
+               } else {
+                  detailRows.add(new String[] {
+                     rs.getString("col1"),
+                     rs.getString("col2"),
+                     rs.getString("col3"),
+                     rs.getString("col4"),
+                     rs.getString("col5"),
+                     rs.getString("col6"),
+                     rs.getString("col7")
+                  });
+               }
+            }
+         }
+
+         System.out.println("[1] STATISTICAL ANALYST WORKLOAD & FOCUS VERIFICATION SUMMARY");
+         printFormattedAsciiTable(
+            new String[] {"Analyst", "Focus", "Team Reports", "Opp Reports", "Focus Match", "Opponent Teams Scouted", "Verification Status"},
+            analystRows
+         );
+         System.out.println();
+
+         System.out.println("[2] SCHEDULED GAMES & OPPONENT SCOUTING COVERAGE");
+         printFormattedAsciiTable(
+            new String[] {"Game", "Date", "Opponent", "Scouted", "Unit Split", "Assigned Analysts", "Coverage Status"},
+            gameRows
+         );
+         System.out.println();
+
+         System.out.println("[3] DETAILED SCOUTING ASSIGNMENTS (GROUPED BY ANALYST)");
+         if (detailRows.isEmpty()) {
+            System.out.println("(No scouting assignments found)");
+         } else {
+            String[] detailHeaders = new String[] {"Side", "Team", "Player", "Position (Unit)", "Date", "Focus Check"};
+            int numCol = detailHeaders.length;
+            int[] colWidths = new int[numCol];
+            for (int i = 0; i < numCol; i++) {
+               colWidths[i] = detailHeaders[i].length();
+            }
+            for (String[] r : detailRows) {
+               // r[0] = Analyst (Focus), r[1..6] = Side, Team, Player, Position (Unit), Date, Focus Check
+               for (int i = 0; i < numCol; i++) {
+                  String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
+                  if (val.length() > colWidths[i]) {
+                     colWidths[i] = val.length();
+                  }
+               }
+            }
+
+            StringBuilder border = new StringBuilder("+");
+            for (int w : colWidths) {
+               for (int j = 0; j < w + 2; j++) border.append("-");
+               border.append("+");
+            }
+            String borderLine = border.toString();
+
+            System.out.println(borderLine);
+            System.out.print("|");
+            for (int i = 0; i < numCol; i++) {
+               System.out.printf(" %-" + colWidths[i] + "s |", detailHeaders[i]);
+            }
+            System.out.println();
+            System.out.println(borderLine);
+
+            String currentAnalyst = "";
+            for (String[] r : detailRows) {
+               String analystBanner = r[0];
+               if (!analystBanner.equals(currentAnalyst)) {
+                  if (!currentAnalyst.isEmpty()) {
+                     System.out.println(borderLine);
+                  }
+                  currentAnalyst = analystBanner;
+                  int innerWidth = borderLine.length() - 4;
+                  System.out.printf("| %-" + innerWidth + "s |%n", ">> ANALYST: " + analystBanner);
+                  System.out.println(borderLine);
+               }
+               System.out.print("|");
+               for (int i = 0; i < numCol; i++) {
+                  String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
+                  System.out.printf(" %-" + colWidths[i] + "s |", val);
+               }
+               System.out.println();
+            }
+            System.out.println(borderLine);
+         }
+         System.out.println("Total scouting report(s) audited: " + detailRows.size());
+      }catch(Exception e){
+         System.err.println(e.getMessage());
+      }
+   }
+
+// =========================================================================
+   // QUERY 12: GAME-DAY ELIGIBILITY & UNIVERSAL CLEARANCE AUDIT
+   // =========================================================================
+
+   public static void Query12(EmbeddedSQL esql){
+      try{
+         System.out.println("\n==========================================================================================================");
+         System.out.println("              GAME-DAY ELIGIBILITY & UNIVERSAL CLEARANCE AUDIT (80% ATTENDANCE THRESHOLD)");
+         System.out.println("==========================================================================================================\n");
+
+         String query =
+            "WITH PlayerEvaluation AS ( " +
+            "   SELECT " +
+            "      tp.pid, " +
+            "      INITCAP(tp.fname || ' ' || tp.lname) || ' (#' || COALESCE(CAST(tp.jersey_number AS VARCHAR), 'N/A') || ')' AS player_label, " +
+            "      UPPER(tp.positions) AS positions, " +
+            "      INITCAP(tp.regular_practice_squad) AS roster_tier, " +
+            "      UPPER(tp.health_status) AS health_status, " +
+            "      (SELECT COUNT(*) FROM Practices_In pi WHERE pi.pid = tp.pid) AS assigned_practices, " +
+            "      (SELECT COUNT(*) FROM Practices_In pi WHERE pi.pid = tp.pid AND pi.did_practice = TRUE) AS practices_attended, " +
+            "      (SELECT COUNT(*) FROM Practices_In pi WHERE pi.pid = tp.pid AND pi.did_practice = FALSE) AS practices_missed, " +
+            "      (SELECT COUNT(*) FROM Works_on w WHERE w.pid = tp.pid) AS total_trainer_evals, " +
+            "      (SELECT COUNT(*) FROM Works_on w WHERE w.pid = tp.pid AND w.recommends IS FALSE) AS trainer_holdouts, " +
+            "      NOT EXISTS ( " +
+            "         SELECT 1 " +
+            "         FROM Works_on w " +
+            "         WHERE w.pid = tp.pid " +
+            "           AND w.recommends IS FALSE " +
+            "      ) AS cleared_all_trainer_checks " +
+            "   FROM Team_Players tp " +
+            "), " +
+            "PlayerRates AS ( " +
+            "   SELECT " +
+            "      *, " +
+            "      CASE " +
+            "         WHEN assigned_practices > 0 " +
+            "            THEN ROUND((practices_attended::numeric / assigned_practices::numeric) * 100, 0) " +
+            "         ELSE NULL " +
+            "      END AS attended_pct, " +
+            "      CASE " +
+            "         WHEN assigned_practices > 0 " +
+            "          AND (practices_attended::numeric / assigned_practices::numeric) < 0.80 " +
+            "         THEN TRUE " +
+            "         ELSE FALSE " +
+            "      END AS below_80_pct_attendance " +
+            "   FROM PlayerEvaluation " +
+            "), " +
+            "ClassifiedPlayers AS ( " +
+            "   SELECT " +
+            "      *, " +
+            "      CASE " +
+            "         WHEN LOWER(roster_tier) = 'regular' " +
+            "          AND health_status = 'HEALTHY' " +
+            "          AND assigned_practices > 0 " +
+            "          AND NOT below_80_pct_attendance " +
+            "          AND cleared_all_trainer_checks " +
+            "         THEN 1 " +
+            "         WHEN health_status <> 'HEALTHY' " +
+            "           OR NOT cleared_all_trainer_checks " +
+            "           OR below_80_pct_attendance " +
+            "         THEN 2 " +
+            "         WHEN LOWER(roster_tier) <> 'regular' " +
+            "         THEN 3 " +
+            "         ELSE 4 " +
+            "      END AS category_code, " +
+            "      CASE " +
+            "         WHEN health_status IN ('OUT', 'IR') THEN 1 " +
+            "         WHEN health_status <> 'HEALTHY' THEN 2 " +
+            "         ELSE 3 " +
+            "      END AS severity_order, " +
+            "      CASE " +
+            "         WHEN health_status IN ('OUT', 'IR') THEN 'RULED OUT (MEDICAL / TRAINER HOLDOUT)' " +
+            "         WHEN health_status <> 'HEALTHY' THEN 'GAME-TIME DECISION (QUESTIONABLE)' " +
+            "         ELSE 'ATTENDANCE HOLD (< 80% PRACTICE PARTICIPATION)' " +
+            "      END AS severity_banner, " +
+            "      TRIM(BOTH ' + ' FROM " +
+            "         (CASE WHEN health_status <> 'HEALTHY' THEN 'Medical (' || health_status || ') + ' ELSE '' END) || " +
+            "         (CASE WHEN NOT cleared_all_trainer_checks THEN 'Trainer Holdout + ' ELSE '' END) || " +
+            "         (CASE WHEN below_80_pct_attendance THEN '< 80% Practice Participation + ' ELSE '' END) " +
+            "      ) AS concise_blockers " +
+            "   FROM PlayerRates " +
+            ") " +
+            "SELECT " +
+            "   category_code, " +
+            "   severity_order, " +
+            "   severity_banner, " +
+            "   pid, " +
+            "   player_label, " +
+            "   positions, " +
+            "   health_status, " +
+            "   CASE " +
+            "      WHEN assigned_practices = 0 THEN '0 logged' " +
+            "      ELSE practices_attended || '/' || assigned_practices || ' (' || attended_pct || '% attended)' " +
+            "   END AS practice_attendance, " +
+            "   CASE " +
+            "      WHEN total_trainer_evals = 0 THEN '0/0 (N/A)' " +
+            "      WHEN trainer_holdouts > 0 THEN (total_trainer_evals - trainer_holdouts) || '/' || total_trainer_evals || ' (HOLD)' " +
+            "      ELSE (total_trainer_evals - trainer_holdouts) || '/' || total_trainer_evals || ' (CLEARED)' " +
+            "   END AS trainer_clearance, " +
+            "   CASE " +
+            "      WHEN category_code = 1 THEN 'CLEARED FOR GAME DAY' " +
+            "      ELSE concise_blockers " +
+            "   END AS audit_status " +
+            "FROM ClassifiedPlayers " +
+            "ORDER BY category_code ASC, severity_order ASC, pid ASC;";
+
+         List<String[]> clearedRows = new ArrayList<>();
+         List<String[]> flaggedRows = new ArrayList<>();
+         int practiceSquadCount = 0;
+         int unloggedActiveCount = 0;
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            while (rs.next()) {
+               int cat = rs.getInt("category_code");
+               if (cat == 1) {
+                  clearedRows.add(new String[] {
+                     rs.getString("player_label"),
+                     rs.getString("positions"),
+                     rs.getString("health_status"),
+                     rs.getString("practice_attendance"),
+                     rs.getString("trainer_clearance"),
+                     rs.getString("audit_status")
+                  });
+               } else if (cat == 2) {
+                  flaggedRows.add(new String[] {
+                     rs.getString("severity_banner"),
+                     rs.getString("player_label"),
+                     rs.getString("positions"),
+                     rs.getString("health_status"),
+                     rs.getString("practice_attendance"),
+                     rs.getString("trainer_clearance"),
+                     rs.getString("audit_status")
+                  });
+               } else if (cat == 3) {
+                  practiceSquadCount++;
+               } else {
+                  unloggedActiveCount++;
+               }
+            }
+         }
+
+         int totalEvaluated = clearedRows.size() + flaggedRows.size() + practiceSquadCount + unloggedActiveCount;
+
+         System.out.println("[1] ROSTER ELIGIBILITY OVERVIEW (" + totalEvaluated + " TOTAL PLAYERS AUDITED)");
+         List<String[]> summaryRows = new ArrayList<>();
+         summaryRows.add(new String[] {"Game-Day Cleared (Active + Healthy + >=80% Attended + 0 Holdouts)", String.valueOf(clearedRows.size())});
+         summaryRows.add(new String[] {"Flagged / Held Out (Injury, Trainer Holdout, or <80% Attended)", String.valueOf(flaggedRows.size())});
+         summaryRows.add(new String[] {"Active Roster — Pending Practice Log (Healthy, 0 Logs)", String.valueOf(unloggedActiveCount)});
+         summaryRows.add(new String[] {"Practice Squad (Ineligible for 53-Man Game-Day Activation)", String.valueOf(practiceSquadCount)});
+         printFormattedAsciiTable(
+            new String[] {"Eligibility Classification", "Count"},
+            summaryRows
+         );
+         System.out.println();
+
+         System.out.println("[2] CLEARED GAME-DAY PLAYERS (>= 80% PRACTICE PARTICIPATION & 100% TRAINER CLEARANCE)");
+         printFormattedAsciiTable(
+            new String[] {"Player", "Pos", "Health", "Practices", "Trainer Evals", "Status"},
+            clearedRows
+         );
+         System.out.println();
+
+         System.out.println("[3] FLAGGED / HELD-OUT PLAYERS (GROUPED BY SEVERITY TIER)");
+         if (flaggedRows.isEmpty()) {
+            System.out.println("(No flagged players)");
+         } else {
+            String[] headers = new String[] {"Player", "Pos", "Health", "Practices", "Trainer Evals", "Holdout Trigger(s)"};
+            int numCol = headers.length;
+            int[] colWidths = new int[numCol];
+            for (int i = 0; i < numCol; i++) {
+               colWidths[i] = headers[i].length();
+            }
+            for (String[] r : flaggedRows) {
+               for (int i = 0; i < numCol; i++) {
+                  String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
+                  if (val.length() > colWidths[i]) {
+                     colWidths[i] = val.length();
+                  }
+               }
+            }
+
+            StringBuilder border = new StringBuilder("+");
+            for (int w : colWidths) {
+               for (int j = 0; j < w + 2; j++) border.append("-");
+               border.append("+");
+            }
+            String borderLine = border.toString();
+
+            System.out.println(borderLine);
+            System.out.print("|");
+            for (int i = 0; i < numCol; i++) {
+               System.out.printf(" %-" + colWidths[i] + "s |", headers[i]);
+            }
+            System.out.println();
+            System.out.println(borderLine);
+
+            String currentTier = "";
+            for (String[] r : flaggedRows) {
+               String tier = r[0];
+               if (!tier.equals(currentTier)) {
+                  if (!currentTier.isEmpty()) {
+                     System.out.println(borderLine);
+                  }
+                  currentTier = tier;
+                  int innerWidth = borderLine.length() - 4;
+                  System.out.printf("| %-" + innerWidth + "s |%n", ">> " + tier);
+                  System.out.println(borderLine);
+               }
+               System.out.print("|");
+               for (int i = 0; i < numCol; i++) {
+                  String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
+                  System.out.printf(" %-" + colWidths[i] + "s |", val);
+               }
+               System.out.println();
+            }
+            System.out.println(borderLine);
+         }
+      }catch(Exception e){
+         System.err.println(e.getMessage());
+      }
+   }
+
+   // =========================================================================
+   // QUERY 13: ROSTER VALUE & PERFORMANCE RANKING BY UNIT (TOP & BOTTOM TIERS)
+   // =========================================================================
+
+   private static void printUnitLeaderboardCardList(String unitTitle, List<String[]> rows) {
+      System.out.println("--------------------------------------------------------------------------------");
+      System.out.println(" " + unitTitle + " (" + rows.size() + " PLAYERS)");
+      System.out.println("--------------------------------------------------------------------------------");
+      if (rows.isEmpty()) {
+         System.out.println("(No records found)\n");
+         return;
+      }
+      for (int i = 0; i < rows.size(); i++) {
+         String[] r = rows.get(i);
+         System.out.println("================================================================================");
+         System.out.println(" " + r[0] + "  |  " + r[1] + "  |  " + r[8]);
+         System.out.println("================================================================================");
+         System.out.printf("  %-18s : %s%n", "unit_rank", r[0]);
+         System.out.printf("  %-18s : %s%n", "player", r[1]);
+         System.out.printf("  %-18s : %s%n", "positions", r[2]);
+         System.out.printf("  %-18s : %s%n", "salary", r[3]);
+         System.out.printf("  %-18s : %s%n", "snaps_played", r[4]);
+         System.out.printf("  %-18s : %s%n", "impact_score", r[5]);
+         System.out.printf("  %-18s : %s%n", "pts_per_million", r[6]);
+         System.out.printf("  %-18s : %s%n", "key_stats", r[7]);
+         System.out.printf("  %-18s : %s%n%n", "evaluation_tier", r[8]);
+      }
+   }
+
+   public static void Query13(EmbeddedSQL esql){
+      try{
+         System.out.println("\n================================================================================");
+         System.out.println("    ROSTER VALUE & PERFORMANCE RANKING BY UNIT (DENSE_RANK & CAP EFFICIENCY)");
+         System.out.println("================================================================================\n");
+
+         String query =
+            "WITH UnitProduction AS ( " +
+            "   SELECT " +
+            "      'OFFENSE' AS unit, " +
+            "      1 AS unit_order, " +
+            "      tp.pid, " +
+            "      INITCAP(tp.fname || ' ' || tp.lname) || ' (#' || COALESCE(CAST(tp.jersey_number AS VARCHAR), 'N/A') || ')' AS player_label, " +
+            "      UPPER(tp.positions) AS positions, " +
+            "      COALESCE(tp.salary, 0)::numeric(14,2) AS salary, " +
+            "      osh.snaps_played, " +
+            "      ROUND(( " +
+            "         (osh.passing_yards * 0.04) + " +
+            "         (osh.rushing_yards * 0.10) + " +
+            "         (osh.receiving_yards * 0.10) + " +
+            "         (osh.catches * 0.50) + " +
+            "         (osh.blocking_attempts * 0.15) - " +
+            "         (osh.sacks_allowed * 2.0) - " +
+            "         (osh.pressures_allowed * 0.5) - " +
+            "         (osh.fumbles * 3.0) - " +
+            "         (osh.penalties * 1.5) " +
+            "      )::numeric, 1) AS impact_score, " +
+            "      (osh.passing_yards + osh.rushing_yards + osh.receiving_yards) || ' yds | ' || " +
+            "      osh.blocking_attempts || ' blk | ' || osh.fumbles || ' fum' AS key_stats " +
+            "   FROM Team_Players tp " +
+            "   JOIN Offensive_Stats_Home osh ON tp.pid = osh.pid " +
+            "   UNION ALL " +
+            "   SELECT " +
+            "      'DEFENSE' AS unit, " +
+            "      2 AS unit_order, " +
+            "      tp.pid, " +
+            "      INITCAP(tp.fname || ' ' || tp.lname) || ' (#' || COALESCE(CAST(tp.jersey_number AS VARCHAR), 'N/A') || ')' AS player_label, " +
+            "      UPPER(tp.positions) AS positions, " +
+            "      COALESCE(tp.salary, 0)::numeric(14,2) AS salary, " +
+            "      dsh.snaps_played, " +
+            "      ROUND(( " +
+            "         (dsh.tackles * 1.0) + " +
+            "         (dsh.sacks * 4.0) + " +
+            "         (dsh.pressures * 0.75) + " +
+            "         (dsh.pass_deflections * 2.0) + " +
+            "         (dsh.interceptions * 5.0) + " +
+            "         (dsh.fumbles_forced * 3.5) + " +
+            "         (dsh.fumbles_recovered * 3.0) - " +
+            "         (dsh.penalties * 1.5) " +
+            "      )::numeric, 1) AS impact_score, " +
+            "      dsh.tackles || ' tkl | ' || dsh.sacks || ' sck | ' || " +
+            "      dsh.interceptions || ' int | ' || dsh.pass_deflections || ' pd' AS key_stats " +
+            "   FROM Team_Players tp " +
+            "   JOIN Defensive_Stats_Home dsh ON tp.pid = dsh.pid " +
+            "   UNION ALL " +
+            "   SELECT " +
+            "      'SPECIAL TEAMS' AS unit, " +
+            "      3 AS unit_order, " +
+            "      tp.pid, " +
+            "      INITCAP(tp.fname || ' ' || tp.lname) || ' (#' || COALESCE(CAST(tp.jersey_number AS VARCHAR), 'N/A') || ')' AS player_label, " +
+            "      UPPER(tp.positions) AS positions, " +
+            "      COALESCE(tp.salary, 0)::numeric(14,2) AS salary, " +
+            "      sth.snaps_played, " +
+            "      ROUND(( " +
+            "         (sth.field_goals_made * 3.0) - " +
+            "         ((sth.field_goal_attempts - sth.field_goals_made) * 2.0) + " +
+            "         (sth.extra_points_made * 1.0) + " +
+            "         (sth.punt_yards * 0.03) + " +
+            "         (sth.punts_blocked * 5.0) + " +
+            "         ((sth.kick_return_yards + sth.punt_return_yards) * 0.08) - " +
+            "         (sth.penalties * 1.5) " +
+            "      )::numeric, 1) AS impact_score, " +
+            "      sth.field_goals_made || '/' || sth.field_goal_attempts || ' FG | ' || " +
+            "      (sth.kick_return_yards + sth.punt_return_yards) || ' ret yds | ' || " +
+            "      sth.punt_yards || ' punt yds' AS key_stats " +
+            "   FROM Team_Players tp " +
+            "   JOIN Special_Teams_Stats_Home sth ON tp.pid = sth.pid " +
+            "), " +
+            "RankedPlayers AS ( " +
+            "   SELECT " +
+            "      *, " +
+            "      CASE " +
+            "         WHEN salary > 0 THEN ROUND((impact_score / (salary / 1000000.0))::numeric, 2) " +
+            "         ELSE NULL " +
+            "      END AS pts_per_million, " +
+            "      COUNT(*) OVER (PARTITION BY unit) AS unit_size, " +
+            "      DENSE_RANK() OVER (PARTITION BY unit ORDER BY impact_score DESC, snaps_played DESC) AS perf_rank_desc, " +
+            "      DENSE_RANK() OVER (PARTITION BY unit ORDER BY impact_score ASC, salary DESC) AS perf_rank_asc, " +
+            "      DENSE_RANK() OVER ( " +
+            "         PARTITION BY unit " +
+            "         ORDER BY CASE WHEN salary > 0 THEN (impact_score / (salary / 1000000.0)) ELSE -999999 END DESC " +
+            "      ) AS cap_value_rank " +
+            "   FROM UnitProduction " +
+            ") " +
+            "SELECT " +
+            "   1 AS sec, " +
+            "   unit_order, " +
+            "   perf_rank_desc AS sort_rank, " +
+            "   pid, " +
+            "   unit, " +
+            "   '#' || perf_rank_desc || ' of ' || unit_size AS col1, " +
+            "   player_label AS col2, " +
+            "   positions AS col3, " +
+            "   '$' || TO_CHAR(salary, 'FM999,999,990') AS col4, " +
+            "   CAST(snaps_played AS VARCHAR) AS col5, " +
+            "   CAST(impact_score AS VARCHAR) AS col6, " +
+            "   COALESCE(CAST(pts_per_million AS VARCHAR), 'N/A') || ' (#' || cap_value_rank || ')' AS col7, " +
+            "   key_stats AS col8, " +
+            "   CASE " +
+            "      WHEN perf_rank_desc = 1 THEN 'UNIT MVP (HIGHEST PERFORMER)' " +
+            "      WHEN perf_rank_asc = 1 AND unit_size > 1 THEN 'LOWEST PERFORMER (ROSTER BUBBLE)' " +
+            "      WHEN perf_rank_desc <= 2 AND unit_size >= 4 THEN 'TOP PERFORMER' " +
+            "      WHEN perf_rank_asc = 2 AND unit_size >= 5 THEN 'DEPTH WATCH' " +
+            "      ELSE 'Solid Contributor' " +
+            "   END AS col9 " +
+            "FROM RankedPlayers " +
+            "UNION ALL " +
+            "SELECT " +
+            "   2 AS sec, " +
+            "   unit_order, " +
+            "   CASE WHEN perf_rank_desc = 1 THEN 1 ELSE 2 END AS sort_rank, " +
+            "   pid, " +
+            "   unit, " +
+            "   CASE WHEN perf_rank_desc = 1 THEN 'HIGHEST PERFORMER' ELSE 'LOWEST PERFORMER' END AS col1, " +
+            "   player_label || ' (' || positions || ')' AS col2, " +
+            "   CAST(impact_score AS VARCHAR) AS col3, " +
+            "   '$' || TO_CHAR(salary, 'FM999,999,990') AS col4, " +
+            "   COALESCE(CAST(pts_per_million AS VARCHAR), 'N/A') AS col5, " +
+            "   key_stats AS col6, " +
+            "   '' AS col7, '' AS col8, '' AS col9 " +
+            "FROM RankedPlayers " +
+            "WHERE perf_rank_desc = 1 OR (perf_rank_asc = 1 AND unit_size > 1) " +
+            "ORDER BY sec ASC, unit_order ASC, sort_rank ASC, pid ASC;";
+
+         List<String[]> highlightRows = new ArrayList<>();
+         List<String[]> offRows = new ArrayList<>();
+         List<String[]> defRows = new ArrayList<>();
+         List<String[]> stRows = new ArrayList<>();
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            while (rs.next()) {
+               int sec = rs.getInt("sec");
+               String unit = rs.getString("unit");
+               if (sec == 2) {
+                  highlightRows.add(new String[] {
+                     unit,
+                     rs.getString("col1"),
+                     rs.getString("col2"),
+                     rs.getString("col3"),
+                     rs.getString("col4"),
+                     rs.getString("col5"),
+                     rs.getString("col6")
+                  });
+               } else {
+                  String[] row = new String[] {
+                     rs.getString("col1"),
+                     rs.getString("col2"),
+                     rs.getString("col3"),
+                     rs.getString("col4"),
+                     rs.getString("col5"),
+                     rs.getString("col6"),
+                     rs.getString("col7"),
+                     rs.getString("col8"),
+                     rs.getString("col9")
+                  };
+                  if ("OFFENSE".equals(unit)) offRows.add(row);
+                  else if ("DEFENSE".equals(unit)) defRows.add(row);
+                  else stRows.add(row);
+               }
+            }
+         }
+
+         System.out.println("[1] UNIT EXTREMES: HIGHEST- & LOWEST-PERFORMING PLAYERS PER UNIT");
+         printFormattedAsciiTable(
+            new String[] {"Unit", "Tier", "Player", "Impact Score", "Cap Hit", "Pts / $1M", "Production Summary"},
+            highlightRows
+         );
+         System.out.println();
+
+         printUnitLeaderboardCardList("[2A] OFFENSE LEADERBOARD & CAP EFFICIENCY RANKING", offRows);
+         printUnitLeaderboardCardList("[2B] DEFENSE LEADERBOARD & CAP EFFICIENCY RANKING", defRows);
+         printUnitLeaderboardCardList("[2C] SPECIAL TEAMS LEADERBOARD & CAP EFFICIENCY RANKING", stRows);
+
+         int totalEvaluations = offRows.size() + defRows.size() + stRows.size();
+         System.out.println("Total unit stat evaluations: " + totalEvaluations +
+                            " (Offense: " + offRows.size() + ", Defense: " + defRows.size() + ", Special Teams: " + stRows.size() + ")");
+      }catch(Exception e){
+         System.err.println(e.getMessage());
+      }
+   }
+
+
+   // =========================================================================
+   // QUERY 14: COMPLETE TEAM PLAYERS & CUMULATIVE STATS REPORT (ALL UNITS)
+   // =========================================================================
+
+   public static void Query14(EmbeddedSQL esql){
+      try{
+         System.out.println("\n================================================================================");
+         System.out.println("           COMPLETE TEAM PLAYERS & CUMULATIVE STATS REPORT (ALL UNITS)");
+         System.out.println("================================================================================\n");
+
+         // LEFT JOINs Team_Players with Offensive_Stats_Home, Defensive_Stats_Home, and
+         // Special_Teams_Stats_Home so every roster player is displayed alongside all
+         // recorded stats across every unit (showing clear defaults where a player has no
+         // stats in a given unit). Uses vertical card formatting so lines never wrap.
+         String query =
+            "SELECT " +
+            "   tp.pid AS player_id, " +
+            "   INITCAP(tp.fname || ' ' || tp.lname) AS player_name, " +
+            "   COALESCE('#' || CAST(tp.jersey_number AS VARCHAR), 'N/A') AS jersey_number, " +
+            "   UPPER(tp.positions) AS positions, " +
+            "   INITCAP(tp.regular_practice_squad) AS roster_tier, " +
+            "   UPPER(tp.health_status) AS health_status, " +
+            "   COALESCE(CAST(tp.age AS VARCHAR), 'N/A') AS age, " +
+            "   COALESCE(CAST(tp.experience AS VARCHAR) || ' yrs', 'N/A') AS experience, " +
+            "   COALESCE('$' || TO_CHAR(tp.salary, 'FM999,999,990.00'), 'N/A') AS salary, " +
+            "   COALESCE(NULLIF(TRIM(BOTH ', ' FROM " +
+            "      (CASE WHEN osh.pid IS NOT NULL THEN 'Offense, ' ELSE '' END) || " +
+            "      (CASE WHEN dsh.pid IS NOT NULL THEN 'Defense, ' ELSE '' END) || " +
+            "      (CASE WHEN sth.pid IS NOT NULL THEN 'Special Teams, ' ELSE '' END) " +
+            "   ), ''), 'None') AS active_stat_units, " +
+            "   (COALESCE(osh.snaps_played, 0) + COALESCE(dsh.snaps_played, 0) + COALESCE(sth.snaps_played, 0)) AS total_snaps_all_units, " +
+            "   CASE " +
+            "      WHEN osh.pid IS NULL THEN 'No offensive stats recorded' " +
+            "      ELSE 'Snaps: ' || COALESCE(osh.snaps_played, 0) || " +
+            "           '; Pass: ' || COALESCE(osh.completions, 0) || '/' || COALESCE(osh.passing_attempts, 0) || ' (' || COALESCE(osh.passing_yards, 0) || ' yds)' || " +
+            "           '; Rush: ' || COALESCE(osh.rushing_attempts, 0) || ' att (' || COALESCE(osh.rushing_yards, 0) || ' yds)' || " +
+            "           '; Rec: ' || COALESCE(osh.catches, 0) || '/' || COALESCE(osh.targets, 0) || ' (' || COALESCE(osh.receiving_yards, 0) || ' yds)' || " +
+            "           '; Blk: ' || COALESCE(osh.blocking_attempts, 0) || ' (Sacks Allow: ' || COALESCE(osh.sacks_allowed, 0) || ', Press: ' || COALESCE(osh.pressures_allowed, 0) || ', Yds Behind: ' || COALESCE(osh.yards_gained_behind, 0) || ')' || " +
+            "           '; Fum: ' || COALESCE(osh.fumbles, 0) || ' | Pen: ' || COALESCE(osh.penalties, 0) " +
+            "   END AS offensive_stats, " +
+            "   CASE " +
+            "      WHEN dsh.pid IS NULL THEN 'No defensive stats recorded' " +
+            "      ELSE 'Snaps: ' || COALESCE(dsh.snaps_played, 0) || " +
+            "           '; Tkl: ' || COALESCE(dsh.tackles, 0) || ' | Sacks: ' || COALESCE(dsh.sacks, 0) || ' | Press: ' || COALESCE(dsh.pressures, 0) || " +
+            "           '; PD: ' || COALESCE(dsh.pass_deflections, 0) || ' | INT: ' || COALESCE(dsh.interceptions, 0) || " +
+            "           '; FF: ' || COALESCE(dsh.fumbles_forced, 0) || ' | FR: ' || COALESCE(dsh.fumbles_recovered, 0) || ' | Pen: ' || COALESCE(dsh.penalties, 0) " +
+            "   END AS defensive_stats, " +
+            "   CASE " +
+            "      WHEN sth.pid IS NULL THEN 'No special teams stats recorded' " +
+            "      ELSE 'Snaps: ' || COALESCE(sth.snaps_played, 0) || " +
+            "           '; FG: ' || COALESCE(sth.field_goals_made, 0) || '/' || COALESCE(sth.field_goal_attempts, 0) || " +
+            "           COALESCE(' (Lengths: ' || NULLIF(ARRAY_TO_STRING(sth.field_goal_kick_lengths, ', '), '') || ')', '') || " +
+            "           '; XP: ' || COALESCE(sth.extra_points_made, 0) || '/' || COALESCE(sth.extra_point_attempts, 0) || " +
+            "           '; Punts: ' || COALESCE(sth.punt_attempts, 0) || ' (' || COALESCE(sth.punt_yards, 0) || ' yds, Blk: ' || COALESCE(sth.punts_blocked, 0) || ')' || " +
+            "           '; Ret: ' || COALESCE(sth.kick_return_yards, 0) || ' KR / ' || COALESCE(sth.punt_return_yards, 0) || ' PR yds | Pen: ' || COALESCE(sth.penalties, 0) " +
+            "   END AS special_teams_stats " +
+            "FROM Team_Players tp " +
+            "LEFT JOIN Offensive_Stats_Home osh ON tp.pid = osh.pid " +
+            "LEFT JOIN Defensive_Stats_Home dsh ON tp.pid = dsh.pid " +
+            "LEFT JOIN Special_Teams_Stats_Home sth ON tp.pid = sth.pid " +
+            "ORDER BY tp.pid ASC;";
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            int rowCount = printDetailedResultSet(rs);
+            System.out.println("\ntotal team player(s): " + rowCount);
+         }
+      }catch(Exception e){
+         System.err.println(e.getMessage());
       }
    }
 
