@@ -383,6 +383,7 @@ public class EmbeddedSQL {
             System.out.println("10. Special Teams Kicking & Return Summary (Home Players)");
             System.out.println("11. Opponent & Team Scouting Coverage (Statistical Analysts Focus Audit)");
             System.out.println("12. Game-Day Eligibility & Universal Clearance Audit (Universal Quantification)");
+            System.out.println("13. Roster Value & Performance Ranking by Unit (Top Performers & Cap Bubble Audit)");
             System.out.println("999. < EXIT");
 
             switch (readChoice()){
@@ -399,6 +400,7 @@ public class EmbeddedSQL {
                case 10: Query10(esql); break;
                case 11: Query11(esql); break;
                case 12: Query12(esql); break;
+               case 13: Query13(esql); break;
                case 999: keepon = false; break;
                default : System.out.println("Unrecognized choice!"); break;
             }
@@ -4483,6 +4485,237 @@ public class EmbeddedSQL {
             }
             System.out.println(borderLine);
          }
+      }catch(Exception e){
+         System.err.println(e.getMessage());
+      }
+   }
+
+   // =========================================================================
+   // QUERY 13: ROSTER VALUE & PERFORMANCE RANKING BY UNIT (TOP & BOTTOM TIERS)
+   // =========================================================================
+
+   private static void printUnitLeaderboardCardList(String unitTitle, List<String[]> rows) {
+      System.out.println("--------------------------------------------------------------------------------");
+      System.out.println(" " + unitTitle + " (" + rows.size() + " PLAYERS)");
+      System.out.println("--------------------------------------------------------------------------------");
+      if (rows.isEmpty()) {
+         System.out.println("(No records found)\n");
+         return;
+      }
+      for (int i = 0; i < rows.size(); i++) {
+         String[] r = rows.get(i);
+         System.out.println("================================================================================");
+         System.out.println(" " + r[0] + "  |  " + r[1] + "  |  " + r[8]);
+         System.out.println("================================================================================");
+         System.out.printf("  %-18s : %s%n", "unit_rank", r[0]);
+         System.out.printf("  %-18s : %s%n", "player", r[1]);
+         System.out.printf("  %-18s : %s%n", "positions", r[2]);
+         System.out.printf("  %-18s : %s%n", "salary", r[3]);
+         System.out.printf("  %-18s : %s%n", "snaps_played", r[4]);
+         System.out.printf("  %-18s : %s%n", "impact_score", r[5]);
+         System.out.printf("  %-18s : %s%n", "pts_per_million", r[6]);
+         System.out.printf("  %-18s : %s%n", "key_stats", r[7]);
+         System.out.printf("  %-18s : %s%n%n", "evaluation_tier", r[8]);
+      }
+   }
+
+   public static void Query13(EmbeddedSQL esql){
+      try{
+         System.out.println("\n================================================================================");
+         System.out.println("    ROSTER VALUE & PERFORMANCE RANKING BY UNIT (DENSE_RANK & CAP EFFICIENCY)");
+         System.out.println("================================================================================\n");
+
+         String query =
+            "WITH UnitProduction AS ( " +
+            "   SELECT " +
+            "      'OFFENSE' AS unit, " +
+            "      1 AS unit_order, " +
+            "      tp.pid, " +
+            "      INITCAP(tp.fname || ' ' || tp.lname) || ' (#' || COALESCE(CAST(tp.jersey_number AS VARCHAR), 'N/A') || ')' AS player_label, " +
+            "      UPPER(tp.positions) AS positions, " +
+            "      COALESCE(tp.salary, 0)::numeric(14,2) AS salary, " +
+            "      osh.snaps_played, " +
+            "      ROUND(( " +
+            "         (osh.passing_yards * 0.04) + " +
+            "         (osh.rushing_yards * 0.10) + " +
+            "         (osh.receiving_yards * 0.10) + " +
+            "         (osh.catches * 0.50) + " +
+            "         (osh.blocking_attempts * 0.15) - " +
+            "         (osh.sacks_allowed * 2.0) - " +
+            "         (osh.pressures_allowed * 0.5) - " +
+            "         (osh.fumbles * 3.0) - " +
+            "         (osh.penalties * 1.5) " +
+            "      )::numeric, 1) AS impact_score, " +
+            "      (osh.passing_yards + osh.rushing_yards + osh.receiving_yards) || ' yds | ' || " +
+            "      osh.blocking_attempts || ' blk | ' || osh.fumbles || ' fum' AS key_stats " +
+            "   FROM Team_Players tp " +
+            "   JOIN Offensive_Stats_Home osh ON tp.pid = osh.pid " +
+            "   UNION ALL " +
+            "   SELECT " +
+            "      'DEFENSE' AS unit, " +
+            "      2 AS unit_order, " +
+            "      tp.pid, " +
+            "      INITCAP(tp.fname || ' ' || tp.lname) || ' (#' || COALESCE(CAST(tp.jersey_number AS VARCHAR), 'N/A') || ')' AS player_label, " +
+            "      UPPER(tp.positions) AS positions, " +
+            "      COALESCE(tp.salary, 0)::numeric(14,2) AS salary, " +
+            "      dsh.snaps_played, " +
+            "      ROUND(( " +
+            "         (dsh.tackles * 1.0) + " +
+            "         (dsh.sacks * 4.0) + " +
+            "         (dsh.pressures * 0.75) + " +
+            "         (dsh.pass_deflections * 2.0) + " +
+            "         (dsh.interceptions * 5.0) + " +
+            "         (dsh.fumbles_forced * 3.5) + " +
+            "         (dsh.fumbles_recovered * 3.0) - " +
+            "         (dsh.penalties * 1.5) " +
+            "      )::numeric, 1) AS impact_score, " +
+            "      dsh.tackles || ' tkl | ' || dsh.sacks || ' sck | ' || " +
+            "      dsh.interceptions || ' int | ' || dsh.pass_deflections || ' pd' AS key_stats " +
+            "   FROM Team_Players tp " +
+            "   JOIN Defensive_Stats_Home dsh ON tp.pid = dsh.pid " +
+            "   UNION ALL " +
+            "   SELECT " +
+            "      'SPECIAL TEAMS' AS unit, " +
+            "      3 AS unit_order, " +
+            "      tp.pid, " +
+            "      INITCAP(tp.fname || ' ' || tp.lname) || ' (#' || COALESCE(CAST(tp.jersey_number AS VARCHAR), 'N/A') || ')' AS player_label, " +
+            "      UPPER(tp.positions) AS positions, " +
+            "      COALESCE(tp.salary, 0)::numeric(14,2) AS salary, " +
+            "      sth.snaps_played, " +
+            "      ROUND(( " +
+            "         (sth.field_goals_made * 3.0) - " +
+            "         ((sth.field_goal_attempts - sth.field_goals_made) * 2.0) + " +
+            "         (sth.extra_points_made * 1.0) + " +
+            "         (sth.punt_yards * 0.03) + " +
+            "         (sth.punts_blocked * 5.0) + " +
+            "         ((sth.kick_return_yards + sth.punt_return_yards) * 0.08) - " +
+            "         (sth.penalties * 1.5) " +
+            "      )::numeric, 1) AS impact_score, " +
+            "      sth.field_goals_made || '/' || sth.field_goal_attempts || ' FG | ' || " +
+            "      (sth.kick_return_yards + sth.punt_return_yards) || ' ret yds | ' || " +
+            "      sth.punt_yards || ' punt yds' AS key_stats " +
+            "   FROM Team_Players tp " +
+            "   JOIN Special_Teams_Stats_Home sth ON tp.pid = sth.pid " +
+            "), " +
+            "RankedPlayers AS ( " +
+            "   SELECT " +
+            "      *, " +
+            "      CASE " +
+            "         WHEN salary > 0 THEN ROUND((impact_score / (salary / 1000000.0))::numeric, 2) " +
+            "         ELSE NULL " +
+            "      END AS pts_per_million, " +
+            "      COUNT(*) OVER (PARTITION BY unit) AS unit_size, " +
+            "      DENSE_RANK() OVER (PARTITION BY unit ORDER BY impact_score DESC, snaps_played DESC) AS perf_rank_desc, " +
+            "      DENSE_RANK() OVER (PARTITION BY unit ORDER BY impact_score ASC, salary DESC) AS perf_rank_asc, " +
+            "      DENSE_RANK() OVER ( " +
+            "         PARTITION BY unit " +
+            "         ORDER BY CASE WHEN salary > 0 THEN (impact_score / (salary / 1000000.0)) ELSE -999999 END DESC " +
+            "      ) AS cap_value_rank " +
+            "   FROM UnitProduction " +
+            ") " +
+            "SELECT " +
+            "   1 AS sec, " +
+            "   unit_order, " +
+            "   perf_rank_desc AS sort_rank, " +
+            "   pid, " +
+            "   unit, " +
+            "   '#' || perf_rank_desc || ' of ' || unit_size AS col1, " +
+            "   player_label AS col2, " +
+            "   positions AS col3, " +
+            "   '$' || TO_CHAR(salary, 'FM999,999,990') AS col4, " +
+            "   CAST(snaps_played AS VARCHAR) AS col5, " +
+            "   CAST(impact_score AS VARCHAR) AS col6, " +
+            "   COALESCE(CAST(pts_per_million AS VARCHAR), 'N/A') || ' (#' || cap_value_rank || ')' AS col7, " +
+            "   key_stats AS col8, " +
+            "   CASE " +
+            "      WHEN perf_rank_desc = 1 THEN 'UNIT MVP (HIGHEST PERFORMER)' " +
+            "      WHEN perf_rank_asc = 1 AND unit_size > 1 THEN 'LOWEST PERFORMER (ROSTER BUBBLE)' " +
+            "      WHEN perf_rank_desc <= 2 AND unit_size >= 4 THEN 'TOP PERFORMER' " +
+            "      WHEN perf_rank_asc = 2 AND unit_size >= 5 THEN 'DEPTH WATCH' " +
+            "      ELSE 'Solid Contributor' " +
+            "   END AS col9 " +
+            "FROM RankedPlayers " +
+            "UNION ALL " +
+            "SELECT " +
+            "   2 AS sec, " +
+            "   unit_order, " +
+            "   CASE WHEN perf_rank_desc = 1 THEN 1 ELSE 2 END AS sort_rank, " +
+            "   pid, " +
+            "   unit, " +
+            "   CASE WHEN perf_rank_desc = 1 THEN 'HIGHEST PERFORMER' ELSE 'LOWEST PERFORMER' END AS col1, " +
+            "   player_label || ' (' || positions || ')' AS col2, " +
+            "   CAST(impact_score AS VARCHAR) AS col3, " +
+            "   '$' || TO_CHAR(salary, 'FM999,999,990') AS col4, " +
+            "   COALESCE(CAST(pts_per_million AS VARCHAR), 'N/A') AS col5, " +
+            "   key_stats AS col6, " +
+            "   '' AS col7, '' AS col8, '' AS col9 " +
+            "FROM RankedPlayers " +
+            "WHERE perf_rank_desc = 1 OR (perf_rank_asc = 1 AND unit_size > 1) " +
+            "ORDER BY sec ASC, unit_order ASC, sort_rank ASC, pid ASC;";
+
+         List<String[]> highlightRows = new ArrayList<>();
+         List<String[]> offRows = new ArrayList<>();
+         List<String[]> defRows = new ArrayList<>();
+         List<String[]> stRows = new ArrayList<>();
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            while (rs.next()) {
+               int sec = rs.getInt("sec");
+               String unit = rs.getString("unit");
+               if (sec == 2) {
+                  highlightRows.add(new String[] {
+                     unit,
+                     rs.getString("col1"),
+                     rs.getString("col2"),
+                     rs.getString("col3"),
+                     rs.getString("col4"),
+                     rs.getString("col5"),
+                     rs.getString("col6")
+                  });
+               } else {
+                  String[] row = new String[] {
+                     rs.getString("col1"),
+                     rs.getString("col2"),
+                     rs.getString("col3"),
+                     rs.getString("col4"),
+                     rs.getString("col5"),
+                     rs.getString("col6"),
+                     rs.getString("col7"),
+                     rs.getString("col8"),
+                     rs.getString("col9")
+                  };
+                  if ("OFFENSE".equals(unit)) offRows.add(row);
+                  else if ("DEFENSE".equals(unit)) defRows.add(row);
+                  else stRows.add(row);
+               }
+            }
+         }
+
+         System.out.println("[1] UNIT EXTREMES: HIGHEST- & LOWEST-PERFORMING PLAYERS PER UNIT");
+         System.out.println("================================================================================");
+         String currentUnit = "";
+         for (String[] hr : highlightRows) {
+            if (!hr[0].equals(currentUnit)) {
+               if (!currentUnit.isEmpty()) {
+                  System.out.println("--------------------------------------------------------------------------------");
+               }
+               currentUnit = hr[0];
+               System.out.println(" >> " + currentUnit);
+            }
+            System.out.printf("   %-18s : %s%n", hr[1], hr[2]);
+            System.out.printf("                        Impact: %s | Cap: %s | Value: %s pts/$1M%n", hr[3], hr[4], hr[5]);
+            System.out.printf("                        Stats : %s%n", hr[6]);
+         }
+         System.out.println("================================================================================\n");
+
+         printUnitLeaderboardCardList("[2A] OFFENSE LEADERBOARD & CAP EFFICIENCY RANKING", offRows);
+         printUnitLeaderboardCardList("[2B] DEFENSE LEADERBOARD & CAP EFFICIENCY RANKING", defRows);
+         printUnitLeaderboardCardList("[2C] SPECIAL TEAMS LEADERBOARD & CAP EFFICIENCY RANKING", stRows);
+
+         int totalEvaluations = offRows.size() + defRows.size() + stRows.size();
+         System.out.println("Total unit stat evaluations: " + totalEvaluations +
+                            " (Offense: " + offRows.size() + ", Defense: " + defRows.size() + ", Special Teams: " + stRows.size() + ")");
       }catch(Exception e){
          System.err.println(e.getMessage());
       }
