@@ -384,6 +384,7 @@ public class EmbeddedSQL {
             System.out.println("11. Opponent & Team Scouting Coverage (Statistical Analysts Focus Audit)");
             System.out.println("12. Game-Day Eligibility & Universal Clearance Audit (Universal Quantification)");
             System.out.println("13. Roster Value & Performance Ranking by Unit (Top Performers & Cap Bubble Audit)");
+            System.out.println("14. Complete Team Players & Cumulative Stats Report (All Units)");
             System.out.println("999. < EXIT");
 
             switch (readChoice()){
@@ -401,6 +402,7 @@ public class EmbeddedSQL {
                case 11: Query11(esql); break;
                case 12: Query12(esql); break;
                case 13: Query13(esql); break;
+               case 14: Query14(esql); break;
                case 999: keepon = false; break;
                default : System.out.println("Unrecognized choice!"); break;
             }
@@ -4693,21 +4695,11 @@ public class EmbeddedSQL {
          }
 
          System.out.println("[1] UNIT EXTREMES: HIGHEST- & LOWEST-PERFORMING PLAYERS PER UNIT");
-         System.out.println("================================================================================");
-         String currentUnit = "";
-         for (String[] hr : highlightRows) {
-            if (!hr[0].equals(currentUnit)) {
-               if (!currentUnit.isEmpty()) {
-                  System.out.println("--------------------------------------------------------------------------------");
-               }
-               currentUnit = hr[0];
-               System.out.println(" >> " + currentUnit);
-            }
-            System.out.printf("   %-18s : %s%n", hr[1], hr[2]);
-            System.out.printf("                        Impact: %s | Cap: %s | Value: %s pts/$1M%n", hr[3], hr[4], hr[5]);
-            System.out.printf("                        Stats : %s%n", hr[6]);
-         }
-         System.out.println("================================================================================\n");
+         printFormattedAsciiTable(
+            new String[] {"Unit", "Tier", "Player", "Impact Score", "Cap Hit", "Pts / $1M", "Production Summary"},
+            highlightRows
+         );
+         System.out.println();
 
          printUnitLeaderboardCardList("[2A] OFFENSE LEADERBOARD & CAP EFFICIENCY RANKING", offRows);
          printUnitLeaderboardCardList("[2B] DEFENSE LEADERBOARD & CAP EFFICIENCY RANKING", defRows);
@@ -4716,6 +4708,79 @@ public class EmbeddedSQL {
          int totalEvaluations = offRows.size() + defRows.size() + stRows.size();
          System.out.println("Total unit stat evaluations: " + totalEvaluations +
                             " (Offense: " + offRows.size() + ", Defense: " + defRows.size() + ", Special Teams: " + stRows.size() + ")");
+      }catch(Exception e){
+         System.err.println(e.getMessage());
+      }
+   }
+
+
+   // =========================================================================
+   // QUERY 14: COMPLETE TEAM PLAYERS & CUMULATIVE STATS REPORT (ALL UNITS)
+   // =========================================================================
+
+   public static void Query14(EmbeddedSQL esql){
+      try{
+         System.out.println("\n================================================================================");
+         System.out.println("           COMPLETE TEAM PLAYERS & CUMULATIVE STATS REPORT (ALL UNITS)");
+         System.out.println("================================================================================\n");
+
+         // LEFT JOINs Team_Players with Offensive_Stats_Home, Defensive_Stats_Home, and
+         // Special_Teams_Stats_Home so every roster player is displayed alongside all
+         // recorded stats across every unit (showing clear defaults where a player has no
+         // stats in a given unit). Uses vertical card formatting so lines never wrap.
+         String query =
+            "SELECT " +
+            "   tp.pid AS player_id, " +
+            "   INITCAP(tp.fname || ' ' || tp.lname) AS player_name, " +
+            "   COALESCE('#' || CAST(tp.jersey_number AS VARCHAR), 'N/A') AS jersey_number, " +
+            "   UPPER(tp.positions) AS positions, " +
+            "   INITCAP(tp.regular_practice_squad) AS roster_tier, " +
+            "   UPPER(tp.health_status) AS health_status, " +
+            "   COALESCE(CAST(tp.age AS VARCHAR), 'N/A') AS age, " +
+            "   COALESCE(CAST(tp.experience AS VARCHAR) || ' yrs', 'N/A') AS experience, " +
+            "   COALESCE('$' || TO_CHAR(tp.salary, 'FM999,999,990.00'), 'N/A') AS salary, " +
+            "   COALESCE(NULLIF(TRIM(BOTH ', ' FROM " +
+            "      (CASE WHEN osh.pid IS NOT NULL THEN 'Offense, ' ELSE '' END) || " +
+            "      (CASE WHEN dsh.pid IS NOT NULL THEN 'Defense, ' ELSE '' END) || " +
+            "      (CASE WHEN sth.pid IS NOT NULL THEN 'Special Teams, ' ELSE '' END) " +
+            "   ), ''), 'None') AS active_stat_units, " +
+            "   (COALESCE(osh.snaps_played, 0) + COALESCE(dsh.snaps_played, 0) + COALESCE(sth.snaps_played, 0)) AS total_snaps_all_units, " +
+            "   CASE " +
+            "      WHEN osh.pid IS NULL THEN 'No offensive stats recorded' " +
+            "      ELSE 'Snaps: ' || COALESCE(osh.snaps_played, 0) || " +
+            "           '; Pass: ' || COALESCE(osh.completions, 0) || '/' || COALESCE(osh.passing_attempts, 0) || ' (' || COALESCE(osh.passing_yards, 0) || ' yds)' || " +
+            "           '; Rush: ' || COALESCE(osh.rushing_attempts, 0) || ' att (' || COALESCE(osh.rushing_yards, 0) || ' yds)' || " +
+            "           '; Rec: ' || COALESCE(osh.catches, 0) || '/' || COALESCE(osh.targets, 0) || ' (' || COALESCE(osh.receiving_yards, 0) || ' yds)' || " +
+            "           '; Blk: ' || COALESCE(osh.blocking_attempts, 0) || ' (Sacks Allow: ' || COALESCE(osh.sacks_allowed, 0) || ', Press: ' || COALESCE(osh.pressures_allowed, 0) || ', Yds Behind: ' || COALESCE(osh.yards_gained_behind, 0) || ')' || " +
+            "           '; Fum: ' || COALESCE(osh.fumbles, 0) || ' | Pen: ' || COALESCE(osh.penalties, 0) " +
+            "   END AS offensive_stats, " +
+            "   CASE " +
+            "      WHEN dsh.pid IS NULL THEN 'No defensive stats recorded' " +
+            "      ELSE 'Snaps: ' || COALESCE(dsh.snaps_played, 0) || " +
+            "           '; Tkl: ' || COALESCE(dsh.tackles, 0) || ' | Sacks: ' || COALESCE(dsh.sacks, 0) || ' | Press: ' || COALESCE(dsh.pressures, 0) || " +
+            "           '; PD: ' || COALESCE(dsh.pass_deflections, 0) || ' | INT: ' || COALESCE(dsh.interceptions, 0) || " +
+            "           '; FF: ' || COALESCE(dsh.fumbles_forced, 0) || ' | FR: ' || COALESCE(dsh.fumbles_recovered, 0) || ' | Pen: ' || COALESCE(dsh.penalties, 0) " +
+            "   END AS defensive_stats, " +
+            "   CASE " +
+            "      WHEN sth.pid IS NULL THEN 'No special teams stats recorded' " +
+            "      ELSE 'Snaps: ' || COALESCE(sth.snaps_played, 0) || " +
+            "           '; FG: ' || COALESCE(sth.field_goals_made, 0) || '/' || COALESCE(sth.field_goal_attempts, 0) || " +
+            "           COALESCE(' (Lengths: ' || NULLIF(ARRAY_TO_STRING(sth.field_goal_kick_lengths, ', '), '') || ')', '') || " +
+            "           '; XP: ' || COALESCE(sth.extra_points_made, 0) || '/' || COALESCE(sth.extra_point_attempts, 0) || " +
+            "           '; Punts: ' || COALESCE(sth.punt_attempts, 0) || ' (' || COALESCE(sth.punt_yards, 0) || ' yds, Blk: ' || COALESCE(sth.punts_blocked, 0) || ')' || " +
+            "           '; Ret: ' || COALESCE(sth.kick_return_yards, 0) || ' KR / ' || COALESCE(sth.punt_return_yards, 0) || ' PR yds | Pen: ' || COALESCE(sth.penalties, 0) " +
+            "   END AS special_teams_stats " +
+            "FROM Team_Players tp " +
+            "LEFT JOIN Offensive_Stats_Home osh ON tp.pid = osh.pid " +
+            "LEFT JOIN Defensive_Stats_Home dsh ON tp.pid = dsh.pid " +
+            "LEFT JOIN Special_Teams_Stats_Home sth ON tp.pid = sth.pid " +
+            "ORDER BY tp.pid ASC;";
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            int rowCount = printDetailedResultSet(rs);
+            System.out.println("\ntotal team player(s): " + rowCount);
+         }
       }catch(Exception e){
          System.err.println(e.getMessage());
       }
