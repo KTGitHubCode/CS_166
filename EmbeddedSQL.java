@@ -381,6 +381,7 @@ public class EmbeddedSQL {
             System.out.println("8. NFL compliance audit");
             System.out.println("9. Franchise Hierarchy Report: Player Mentorship Pairs & Coaching Chain of Command");
             System.out.println("10. Special Teams Kicking & Return Summary (Home Players)");
+            System.out.println("11. Opponent & Team Scouting Coverage (Statistical Analysts Focus Audit)");
             System.out.println("999. < EXIT");
 
             switch (readChoice()){
@@ -395,6 +396,7 @@ public class EmbeddedSQL {
                case 8: Query8(esql); break;
                case 9: Query9(esql); break;
                case 10: Query10(esql); break;
+               case 11: Query11(esql); break;
                case 999: keepon = false; break;
                default : System.out.println("Unrecognized choice!"); break;
             }
@@ -3985,6 +3987,277 @@ public class EmbeddedSQL {
             playerRows
          );
          System.out.println("Total home special teams player(s): " + playerRows.size());
+      }catch(Exception e){
+         System.err.println(e.getMessage());
+      }
+   }
+
+
+   // =========================================================================
+   // QUERY 11: OPPONENT & TEAM SCOUTING COVERAGE (STATISTICAL ANALYSTS FOCUS)
+   // =========================================================================
+
+   public static void Query11(EmbeddedSQL esql){
+      try{
+         System.out.println("\n==========================================================================================================");
+         System.out.println("             OPPONENT & TEAM SCOUTING COVERAGE (STATISTICAL ANALYSTS FOCUS AUDIT)");
+         System.out.println("==========================================================================================================\n");
+
+         // Joins Statistical_Team with Team_Players and Opposing_Players via Analyze_Team and
+         // Analyze_Opposing, classifying each player's position unit (Offensive, Defensive, Special Teams)
+         // and verifying whether each analyst's scouting assignments align with their focus
+         // ('offensive', 'defensive', or 'both'), plus checking coverage of upcoming opponent teams in Games.
+         String query =
+            "WITH AllAssignments AS ( " +
+            "   SELECT " +
+            "      st.stid, " +
+            "      INITCAP(st.fname || ' ' || st.lname) AS analyst_name, " +
+            "      LOWER(st.focus) AS focus_raw, " +
+            "      INITCAP(st.focus) AS analyst_focus, " +
+            "      'Home' AS player_side, " +
+            "      'Home Franchise' AS team_name, " +
+            "      tp.pid AS player_id, " +
+            "      INITCAP(tp.fname || ' ' || tp.lname) AS player_name, " +
+            "      UPPER(tp.positions) AS positions, " +
+            "      CASE " +
+            "         WHEN UPPER(tp.positions) ~ '(^|[,/ ])(QB|RB|HB|FB|WR|TE|OT|OG|OL|C|LT|RT|LG|RG)($|[,/ ])' " +
+            "          AND UPPER(tp.positions) ~ '(^|[,/ ])(DE|DT|NT|DL|LB|ILB|OLB|MLB|EDGE|CB|DB|FS|SS|S)($|[,/ ])' THEN 'Both' " +
+            "         WHEN UPPER(tp.positions) ~ '(^|[,/ ])(QB|RB|HB|FB|WR|TE|OT|OG|OL|C|LT|RT|LG|RG)($|[,/ ])' THEN 'Offensive' " +
+            "         WHEN UPPER(tp.positions) ~ '(^|[,/ ])(DE|DT|NT|DL|LB|ILB|OLB|MLB|EDGE|CB|DB|FS|SS|S)($|[,/ ])' THEN 'Defensive' " +
+            "         WHEN UPPER(tp.positions) ~ '(^|[,/ ])(K|P|LS|KR|PR|ST)($|[,/ ])' THEN 'Special Teams' " +
+            "         ELSE 'Other' " +
+            "      END AS player_unit, " +
+            "      at.date AS report_date, " +
+            "      COALESCE(at.analysis, 'No notes') AS analysis_notes " +
+            "   FROM Statistical_Team st " +
+            "   JOIN Analyze_Team at ON st.stid = at.stid " +
+            "   JOIN Team_Players tp ON at.pid = tp.pid " +
+            "   UNION ALL " +
+            "   SELECT " +
+            "      st.stid, " +
+            "      INITCAP(st.fname || ' ' || st.lname) AS analyst_name, " +
+            "      LOWER(st.focus) AS focus_raw, " +
+            "      INITCAP(st.focus) AS analyst_focus, " +
+            "      'Away' AS player_side, " +
+            "      INITCAP(op.team) AS team_name, " +
+            "      op.opid AS player_id, " +
+            "      INITCAP(op.fname || ' ' || op.lname) AS player_name, " +
+            "      UPPER(op.positions) AS positions, " +
+            "      CASE " +
+            "         WHEN UPPER(op.positions) ~ '(^|[,/ ])(QB|RB|HB|FB|WR|TE|OT|OG|OL|C|LT|RT|LG|RG)($|[,/ ])' " +
+            "          AND UPPER(op.positions) ~ '(^|[,/ ])(DE|DT|NT|DL|LB|ILB|OLB|MLB|EDGE|CB|DB|FS|SS|S)($|[,/ ])' THEN 'Both' " +
+            "         WHEN UPPER(op.positions) ~ '(^|[,/ ])(QB|RB|HB|FB|WR|TE|OT|OG|OL|C|LT|RT|LG|RG)($|[,/ ])' THEN 'Offensive' " +
+            "         WHEN UPPER(op.positions) ~ '(^|[,/ ])(DE|DT|NT|DL|LB|ILB|OLB|MLB|EDGE|CB|DB|FS|SS|S)($|[,/ ])' THEN 'Defensive' " +
+            "         WHEN UPPER(op.positions) ~ '(^|[,/ ])(K|P|LS|KR|PR|ST)($|[,/ ])' THEN 'Special Teams' " +
+            "         ELSE 'Other' " +
+            "      END AS player_unit, " +
+            "      ao.date AS report_date, " +
+            "      COALESCE(ao.analysis, 'No notes') AS analysis_notes " +
+            "   FROM Statistical_Team st " +
+            "   JOIN Analyze_Opposing ao ON st.stid = ao.stid " +
+            "   JOIN Opposing_Players op ON ao.opid = op.opid " +
+            "), " +
+            "EvaluatedAssignments AS ( " +
+            "   SELECT " +
+            "      *, " +
+            "      CASE " +
+            "         WHEN focus_raw = 'both' THEN 'MATCH (Both)' " +
+            "         WHEN focus_raw = LOWER(player_unit) OR player_unit = 'Both' THEN 'MATCH' " +
+            "         ELSE 'MISMATCH (' || analyst_focus || ' -> ' || player_unit || ')' " +
+            "      END AS focus_alignment " +
+            "   FROM AllAssignments " +
+            "), " +
+            "AnalystSummary AS ( " +
+            "   SELECT " +
+            "      st.stid, " +
+            "      INITCAP(st.fname || ' ' || st.lname) || ' (#' || st.stid || ')' AS analyst_label, " +
+            "      INITCAP(st.focus) AS analyst_focus, " +
+            "      COUNT(ea.player_id) FILTER (WHERE ea.player_side = 'Home') AS home_reports, " +
+            "      COUNT(ea.player_id) FILTER (WHERE ea.player_side = 'Away') AS away_reports, " +
+            "      COUNT(ea.player_id) FILTER (WHERE ea.focus_alignment LIKE 'MATCH%') AS aligned_reports, " +
+            "      COUNT(ea.player_id) FILTER (WHERE ea.focus_alignment LIKE 'MISMATCH%') AS misaligned_reports, " +
+            "      COALESCE(STRING_AGG(DISTINCT ea.team_name, ', ' ORDER BY ea.team_name) FILTER (WHERE ea.player_side = 'Away'), 'None') AS opponent_teams_scouted " +
+            "   FROM Statistical_Team st " +
+            "   LEFT JOIN EvaluatedAssignments ea ON st.stid = ea.stid " +
+            "   GROUP BY st.stid, st.fname, st.lname, st.focus " +
+            "), " +
+            "GameOpponentCoverage AS ( " +
+            "   SELECT " +
+            "      g.gid, " +
+            "      CAST(g.date_of_game AS VARCHAR) AS game_date, " +
+            "      INITCAP(g.away_team) AS opponent_team, " +
+            "      COUNT(DISTINCT ea.player_id) AS scouted_opp_players, " +
+            "      COUNT(DISTINCT ea.stid) FILTER (WHERE ea.focus_raw IN ('offensive', 'both')) AS off_analysts, " +
+            "      COUNT(DISTINCT ea.stid) FILTER (WHERE ea.focus_raw IN ('defensive', 'both')) AS def_analysts, " +
+            "      COALESCE(STRING_AGG(DISTINCT ea.analyst_name || ' (' || LEFT(ea.analyst_focus, 3) || ')', ', '), 'None') AS assigned_analysts " +
+            "   FROM Games g " +
+            "   LEFT JOIN EvaluatedAssignments ea " +
+            "      ON ea.player_side = 'Away' " +
+            "     AND LOWER(ea.team_name) = LOWER(g.away_team) " +
+            "   GROUP BY g.gid, g.date_of_game, g.home_team, g.away_team " +
+            ") " +
+            "SELECT " +
+            "   1 AS sec, " +
+            "   stid AS ord1, " +
+            "   NULL::date AS ord2, " +
+            "   analyst_label AS col1, " +
+            "   analyst_focus AS col2, " +
+            "   CAST(home_reports AS VARCHAR) AS col3, " +
+            "   CAST(away_reports AS VARCHAR) AS col4, " +
+            "   aligned_reports || ' / ' || (aligned_reports + misaligned_reports) AS col5, " +
+            "   opponent_teams_scouted AS col6, " +
+            "   CASE " +
+            "      WHEN (aligned_reports + misaligned_reports) = 0 THEN 'NO ASSIGNMENTS' " +
+            "      WHEN misaligned_reports = 0 THEN 'VERIFIED (100% Aligned)' " +
+            "      ELSE 'REVIEW (' || misaligned_reports || ' Mismatch)' " +
+            "   END AS col7 " +
+            "FROM AnalystSummary " +
+            "UNION ALL " +
+            "SELECT " +
+            "   2 AS sec, " +
+            "   gid AS ord1, " +
+            "   NULL::date AS ord2, " +
+            "   '#' || gid AS col1, " +
+            "   game_date AS col2, " +
+            "   opponent_team AS col3, " +
+            "   CAST(scouted_opp_players AS VARCHAR) AS col4, " +
+            "   off_analysts || ' Off / ' || def_analysts || ' Def' AS col5, " +
+            "   assigned_analysts AS col6, " +
+            "   CASE " +
+            "      WHEN off_analysts > 0 AND def_analysts > 0 THEN 'FULL (Off & Def)' " +
+            "      WHEN off_analysts > 0 THEN 'PARTIAL (Off Only)' " +
+            "      WHEN def_analysts > 0 THEN 'PARTIAL (Def Only)' " +
+            "      ELSE 'UNSCOUTED' " +
+            "   END AS col7 " +
+            "FROM GameOpponentCoverage " +
+            "UNION ALL " +
+            "SELECT " +
+            "   3 AS sec, " +
+            "   stid AS ord1, " +
+            "   report_date AS ord2, " +
+            "   analyst_name || ' (' || LEFT(analyst_focus, 3) || ')' AS col1, " +
+            "   player_side AS col2, " +
+            "   team_name AS col3, " +
+            "   player_name AS col4, " +
+            "   positions || ' (' || player_unit || ')' AS col5, " +
+            "   CAST(report_date AS VARCHAR) AS col6, " +
+            "   focus_alignment AS col7 " +
+            "FROM EvaluatedAssignments " +
+            "ORDER BY sec ASC, ord1 ASC, ord2 DESC NULLS LAST;";
+
+         List<String[]> analystRows = new ArrayList<>();
+         List<String[]> gameRows = new ArrayList<>();
+         List<String[]> detailRows = new ArrayList<>();
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            while (rs.next()) {
+               int sec = rs.getInt("sec");
+               if (sec == 1) {
+                  analystRows.add(new String[] {
+                     rs.getString("col1"),
+                     rs.getString("col2"),
+                     rs.getString("col3"),
+                     rs.getString("col4"),
+                     rs.getString("col5"),
+                     rs.getString("col6"),
+                     rs.getString("col7")
+                  });
+               } else if (sec == 2) {
+                  gameRows.add(new String[] {
+                     rs.getString("col1"),
+                     rs.getString("col2"),
+                     rs.getString("col3"),
+                     rs.getString("col4"),
+                     rs.getString("col5"),
+                     rs.getString("col6"),
+                     rs.getString("col7")
+                  });
+               } else {
+                  detailRows.add(new String[] {
+                     rs.getString("col1"),
+                     rs.getString("col2"),
+                     rs.getString("col3"),
+                     rs.getString("col4"),
+                     rs.getString("col5"),
+                     rs.getString("col6"),
+                     rs.getString("col7")
+                  });
+               }
+            }
+         }
+
+         System.out.println("[1] STATISTICAL ANALYST WORKLOAD & FOCUS VERIFICATION SUMMARY");
+         printFormattedAsciiTable(
+            new String[] {"Analyst", "Focus", "Team Reports", "Opp Reports", "Focus Match", "Opponent Teams Scouted", "Verification Status"},
+            analystRows
+         );
+         System.out.println();
+
+         System.out.println("[2] SCHEDULED GAMES & OPPONENT SCOUTING COVERAGE");
+         printFormattedAsciiTable(
+            new String[] {"Game", "Date", "Opponent", "Scouted", "Unit Split", "Assigned Analysts", "Coverage Status"},
+            gameRows
+         );
+         System.out.println();
+
+         System.out.println("[3] DETAILED SCOUTING ASSIGNMENTS (GROUPED BY ANALYST)");
+         if (detailRows.isEmpty()) {
+            System.out.println("(No scouting assignments found)");
+         } else {
+            String[] detailHeaders = new String[] {"Side", "Team", "Player", "Position (Unit)", "Date", "Focus Check"};
+            int numCol = detailHeaders.length;
+            int[] colWidths = new int[numCol];
+            for (int i = 0; i < numCol; i++) {
+               colWidths[i] = detailHeaders[i].length();
+            }
+            for (String[] r : detailRows) {
+               // r[0] = Analyst (Focus), r[1..6] = Side, Team, Player, Position (Unit), Date, Focus Check
+               for (int i = 0; i < numCol; i++) {
+                  String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
+                  if (val.length() > colWidths[i]) {
+                     colWidths[i] = val.length();
+                  }
+               }
+            }
+
+            StringBuilder border = new StringBuilder("+");
+            for (int w : colWidths) {
+               for (int j = 0; j < w + 2; j++) border.append("-");
+               border.append("+");
+            }
+            String borderLine = border.toString();
+
+            System.out.println(borderLine);
+            System.out.print("|");
+            for (int i = 0; i < numCol; i++) {
+               System.out.printf(" %-" + colWidths[i] + "s |", detailHeaders[i]);
+            }
+            System.out.println();
+            System.out.println(borderLine);
+
+            String currentAnalyst = "";
+            for (String[] r : detailRows) {
+               String analystBanner = r[0];
+               if (!analystBanner.equals(currentAnalyst)) {
+                  if (!currentAnalyst.isEmpty()) {
+                     System.out.println(borderLine);
+                  }
+                  currentAnalyst = analystBanner;
+                  int innerWidth = borderLine.length() - 4;
+                  System.out.printf("| %-" + innerWidth + "s |%n", ">> ANALYST: " + analystBanner);
+                  System.out.println(borderLine);
+               }
+               System.out.print("|");
+               for (int i = 0; i < numCol; i++) {
+                  String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
+                  System.out.printf(" %-" + colWidths[i] + "s |", val);
+               }
+               System.out.println();
+            }
+            System.out.println(borderLine);
+         }
+         System.out.println("Total scouting report(s) audited: " + detailRows.size());
       }catch(Exception e){
          System.err.println(e.getMessage());
       }
