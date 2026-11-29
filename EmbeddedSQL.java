@@ -380,7 +380,8 @@ public class EmbeddedSQL {
             System.out.println("7. Players who generate more yards than average for their position");
             System.out.println("8. NFL compliance audit");
             System.out.println("9. Franchise Hierarchy Report: Player Mentorship Pairs & Coaching Chain of Command");
-            System.out.println("10. < EXIT");
+            System.out.println("10. Special Teams Kicking & Return Summary (Home Players)");
+            System.out.println("999. < EXIT");
 
             switch (readChoice()){
                case 0: QueryExample(esql); break;
@@ -393,7 +394,8 @@ public class EmbeddedSQL {
                case 7: Query7(esql); break;
                case 8: Query8(esql); break;
                case 9: Query9(esql); break;
-               case 10: keepon = false; break;
+               case 10: Query10(esql); break;
+               case 999: keepon = false; break;
                default : System.out.println("Unrecognized choice!"); break;
             }
          }
@@ -3815,6 +3817,174 @@ public class EmbeddedSQL {
             System.out.println(borderLine);
          }
          System.out.println("Total coach(es) evaluated: " + coachingRows.size());
+      }catch(Exception e){
+         System.err.println(e.getMessage());
+      }
+   }
+
+
+   // =========================================================================
+   // QUERY 10: SPECIAL TEAMS KICKING & RETURN SUMMARY (HOME PLAYERS)
+   // =========================================================================
+
+   public static void Query10(EmbeddedSQL esql){
+      try{
+         System.out.println("\n==========================================================================================================");
+         System.out.println("                      SPECIAL TEAMS KICKING & RETURN SUMMARY (HOME PLAYERS)");
+         System.out.println("==========================================================================================================\n");
+
+         // Aggregates field goal accuracy and return yardage from Special_Teams_Stats_Home
+         // joined with Team_Players for all home special teams contributors, showing both
+         // team-wide aggregate totals/rates and per-player kicking, punting, and return breakdowns.
+         String query =
+            "WITH HomeST AS ( " +
+            "   SELECT " +
+            "      tp.pid, " +
+            "      INITCAP(tp.fname || ' ' || tp.lname) AS player_name, " +
+            "      COALESCE('#' || CAST(tp.jersey_number AS VARCHAR), 'N/A') AS jersey, " +
+            "      UPPER(tp.positions) AS positions, " +
+            "      st.snaps_played, " +
+            "      st.field_goals_made, " +
+            "      st.field_goal_attempts, " +
+            "      CASE " +
+            "         WHEN st.field_goal_attempts > 0 " +
+            "            THEN ROUND((st.field_goals_made::numeric / st.field_goal_attempts::numeric) * 100, 1) " +
+            "         ELSE NULL " +
+            "      END AS fg_pct, " +
+            "      COALESCE((SELECT MAX(len) FROM unnest(st.field_goal_kick_lengths) AS len), 0) AS longest_fg, " +
+            "      st.extra_points_made, " +
+            "      st.extra_point_attempts, " +
+            "      st.punt_attempts, " +
+            "      st.punt_yards, " +
+            "      st.punts_blocked, " +
+            "      st.kick_return_yards, " +
+            "      st.punt_return_yards, " +
+            "      (st.kick_return_yards + st.punt_return_yards) AS total_return_yards, " +
+            "      st.penalties " +
+            "   FROM Team_Players tp " +
+            "   JOIN Special_Teams_Stats_Home st ON tp.pid = st.pid " +
+            "), " +
+            "TeamTotals AS ( " +
+            "   SELECT " +
+            "      COUNT(*) AS total_players, " +
+            "      COALESCE(SUM(snaps_played), 0) AS total_snaps, " +
+            "      COALESCE(SUM(field_goals_made), 0) AS total_fg_made, " +
+            "      COALESCE(SUM(field_goal_attempts), 0) AS total_fg_att, " +
+            "      CASE " +
+            "         WHEN COALESCE(SUM(field_goal_attempts), 0) > 0 " +
+            "            THEN CAST(ROUND((SUM(field_goals_made)::numeric / SUM(field_goal_attempts)::numeric) * 100, 1) AS VARCHAR) || '%' " +
+            "         ELSE 'N/A' " +
+            "      END AS team_fg_pct, " +
+            "      COALESCE(MAX(longest_fg), 0) AS team_long_fg, " +
+            "      COALESCE(SUM(extra_points_made), 0) AS total_xp_made, " +
+            "      COALESCE(SUM(extra_point_attempts), 0) AS total_xp_att, " +
+            "      CASE " +
+            "         WHEN COALESCE(SUM(extra_point_attempts), 0) > 0 " +
+            "            THEN CAST(ROUND((SUM(extra_points_made)::numeric / SUM(extra_point_attempts)::numeric) * 100, 1) AS VARCHAR) || '%' " +
+            "         ELSE 'N/A' " +
+            "      END AS team_xp_pct, " +
+            "      COALESCE(SUM(punt_attempts), 0) AS total_punts, " +
+            "      COALESCE(SUM(punt_yards), 0) AS total_punt_yds, " +
+            "      CASE " +
+            "         WHEN COALESCE(SUM(punt_attempts), 0) > 0 " +
+            "            THEN CAST(ROUND(SUM(punt_yards)::numeric / SUM(punt_attempts)::numeric, 1) AS VARCHAR) || ' yds' " +
+            "         ELSE 'N/A' " +
+            "      END AS avg_punt_yds, " +
+            "      COALESCE(SUM(punts_blocked), 0) AS total_punts_blocked, " +
+            "      COALESCE(SUM(kick_return_yards), 0) AS total_kr_yds, " +
+            "      COALESCE(SUM(punt_return_yards), 0) AS total_pr_yds, " +
+            "      COALESCE(SUM(total_return_yards), 0) AS combined_ret_yds, " +
+            "      COALESCE(ROUND(AVG(total_return_yards), 1), 0.0) AS avg_ret_yds_per_player " +
+            "   FROM HomeST " +
+            ") " +
+            "SELECT " +
+            "   1 AS sec, " +
+            "   1 AS ord, " +
+            "   'Field Goal Accuracy (Team Total)' AS col1, " +
+            "   total_fg_made || ' / ' || total_fg_att || ' (' || team_fg_pct || ')' AS col2, " +
+            "   'Longest Made FG: ' || CASE WHEN team_long_fg > 0 THEN team_long_fg || ' yds' ELSE 'N/A' END AS col3, " +
+            "   '' AS col4, '' AS col5, '' AS col6, '' AS col7, '' AS col8 " +
+            "FROM TeamTotals " +
+            "UNION ALL " +
+            "SELECT " +
+            "   1, 2, " +
+            "   'Extra Point Accuracy (Team Total)', " +
+            "   total_xp_made || ' / ' || total_xp_att || ' (' || team_xp_pct || ')', " +
+            "   'Special Teams Contributors: ' || total_players || ' player(s) (' || total_snaps || ' snaps)', " +
+            "   '', '', '', '', '' " +
+            "FROM TeamTotals " +
+            "UNION ALL " +
+            "SELECT " +
+            "   1, 3, " +
+            "   'Combined Return Yardage (KR + PR)', " +
+            "   combined_ret_yds || ' yds total', " +
+            "   'Kick Returns: ' || total_kr_yds || ' yds | Punt Returns: ' || total_pr_yds || ' yds (Avg ' || avg_ret_yds_per_player || ' yds/player)', " +
+            "   '', '', '', '', '' " +
+            "FROM TeamTotals " +
+            "UNION ALL " +
+            "SELECT " +
+            "   1, 4, " +
+            "   'Punting & Block Production', " +
+            "   total_punts || ' punts / ' || total_punt_yds || ' yds', " +
+            "   'Gross Avg: ' || avg_punt_yds || ' | Punts Blocked: ' || total_punts_blocked, " +
+            "   '', '', '', '', '' " +
+            "FROM TeamTotals " +
+            "UNION ALL " +
+            "SELECT " +
+            "   2 AS sec, " +
+            "   -(field_goals_made * 100 + total_return_yards + punt_yards) AS ord, " +
+            "   player_name || ' (' || jersey || ')' AS col1, " +
+            "   positions AS col2, " +
+            "   CAST(snaps_played AS VARCHAR) AS col3, " +
+            "   CASE WHEN field_goal_attempts > 0 THEN field_goals_made || '/' || field_goal_attempts || ' (' || fg_pct || '%)' ELSE '0/0 (N/A)' END AS col4, " +
+            "   CASE WHEN longest_fg > 0 THEN longest_fg || ' yds' ELSE '-' END AS col5, " +
+            "   CASE WHEN extra_point_attempts > 0 THEN extra_points_made || '/' || extra_point_attempts ELSE '0/0' END AS col6, " +
+            "   kick_return_yards || ' KR / ' || punt_return_yards || ' PR' AS col7, " +
+            "   total_return_yards || ' yds' AS col8 " +
+            "FROM HomeST " +
+            "ORDER BY sec ASC, ord ASC;";
+
+         List<String[]> summaryRows = new ArrayList<>();
+         List<String[]> playerRows = new ArrayList<>();
+
+         try (Statement stmt = esql.getConnection().createStatement();
+              ResultSet rs = stmt.executeQuery(query)) {
+            while (rs.next()) {
+               int sec = rs.getInt("sec");
+               if (sec == 1) {
+                  summaryRows.add(new String[] {
+                     rs.getString("col1"),
+                     rs.getString("col2"),
+                     rs.getString("col3")
+                  });
+               } else {
+                  playerRows.add(new String[] {
+                     rs.getString("col1"),
+                     rs.getString("col2"),
+                     rs.getString("col3"),
+                     rs.getString("col4"),
+                     rs.getString("col5"),
+                     rs.getString("col6"),
+                     rs.getString("col7"),
+                     rs.getString("col8")
+                  });
+               }
+            }
+         }
+
+         System.out.println("[1] TEAM SPECIAL TEAMS AGGREGATE SUMMARY (KICKING ACCURACY & RETURN YARDAGE)");
+         printFormattedAsciiTable(
+            new String[] {"Special Teams Category", "Aggregate Total / Rate", "Breakdown & Highlights"},
+            summaryRows
+         );
+         System.out.println();
+
+         System.out.println("[2] HOME PLAYER SPECIAL TEAMS BREAKDOWN (SPECIAL_TEAMS_STATS_HOME + TEAM_PLAYERS)");
+         printFormattedAsciiTable(
+            new String[] {"Home Player", "Pos", "Snaps", "FG Made/Att (%)", "Long FG", "XP Made/Att", "Return Split", "Total Ret Yds"},
+            playerRows
+         );
+         System.out.println("Total home special teams player(s): " + playerRows.size());
       }catch(Exception e){
          System.err.println(e.getMessage());
       }
