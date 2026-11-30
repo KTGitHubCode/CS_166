@@ -22,7 +22,7 @@ source ./createDB.sh
 
 Populate the database tables by importing the SQL script on port 1126:
 
-cs166_psql -p 1126 nfl_team < Create_Table_project.sql
+cs166_psql -p 1326 nfl_team < Create_Table_project.sql
 
 
 4. Compile and Run the Application
