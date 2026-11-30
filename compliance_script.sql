@@ -24,3 +24,9 @@ WHERE o.passing_yards < 0 OR o.rushing_yards < 0 OR o.receiving_yards < 0;
 -- 4. Confirm Full Franchise Payroll Across All 7 Employee Tables
 SELECT * FROM vw_franchise_payroll;
 
+-- 5. Highest experience Team Player
+SELECT tp.fname, tp.lname, tp.pid
+FROM Team_Players tp
+WHERE tp.experience = (SELECT MAX(tp1.experience)
+                        FROM Team_Players tp1)
+
