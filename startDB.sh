@@ -27,5 +27,5 @@ initdb
 
 sleep 1
 #Start folder
-export PGPORT=1126
+export PGPORT=35926
 pg_ctl -o "-c unix_socket_directories=$PGSOCKETS -p $PGPORT" start
