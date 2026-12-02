@@ -1,5 +1,6 @@
 # Compiled Java files
 *.class
+**/*.class
 
 # Packaged files
 *.jar
@@ -21,9 +22,5 @@
 *.tmp
 
 README.md
-compile.sh
-createDB.sh
-startDB.sh
-stopDB.sh
 compliance_script.sql
-validity.sql
+validity.sql*.class
