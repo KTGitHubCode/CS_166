@@ -4,3 +4,1203 @@
 404|2013|Throws 64% of deep targets toward left sideline when blitzed.|2026-11-26
 405|2017|Quickest average time-to-throw (2.28s) on slant-flat concepts.|2026-12-03
 408|2023|Wins 28% of double-team reps on 1st-down inside zone runs.|2026-12-10
+412|2277|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-04
+406|2912|throws 62% of deep targets toward left sideline when blitzed.|2026-08-04
+418|2203|completion percentage drops 16 points under interior a-gap pressure.|2026-08-04
+434|2346|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-04
+413|2234|completion percentage drops 16 points under interior a-gap pressure.|2026-08-04
+422|3123|completion percentage drops 16 points under interior a-gap pressure.|2026-08-04
+414|3098|throws 62% of deep targets toward left sideline when blitzed.|2026-08-04
+407|2842|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-04
+420|2336|completion percentage drops 16 points under interior a-gap pressure.|2026-08-04
+419|3135|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-04
+427|2684|throws 62% of deep targets toward left sideline when blitzed.|2026-08-04
+433|2608|leads division in scramble yards outside right hash.|2026-08-04
+435|2003|throws 62% of deep targets toward left sideline when blitzed.|2026-08-04
+408|3051|leads division in scramble yards outside right hash.|2026-08-04
+405|3161|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-04
+428|2002|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-04
+436|3103|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-04
+439|3162|throws 62% of deep targets toward left sideline when blitzed.|2026-08-04
+432|2042|leads division in scramble yards outside right hash.|2026-08-04
+423|2124|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-04
+440|2201|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-06
+421|2359|throws 62% of deep targets toward left sideline when blitzed.|2026-08-06
+439|2111|completion percentage drops 16 points under interior a-gap pressure.|2026-08-06
+436|2621|leads division in scramble yards outside right hash.|2026-08-06
+428|2189|completion percentage drops 16 points under interior a-gap pressure.|2026-08-06
+414|2928|throws 62% of deep targets toward left sideline when blitzed.|2026-08-06
+429|2877|throws 62% of deep targets toward left sideline when blitzed.|2026-08-06
+409|2652|leads division in scramble yards outside right hash.|2026-08-06
+431|2204|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-06
+404|2709|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-06
+416|2427|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-06
+402|2888|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-06
+434|2870|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-06
+425|2319|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-06
+424|2585|throws 62% of deep targets toward left sideline when blitzed.|2026-08-06
+415|2215|leads division in scramble yards outside right hash.|2026-08-06
+435|2948|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-06
+407|2283|throws 62% of deep targets toward left sideline when blitzed.|2026-08-06
+413|2245|completion percentage drops 16 points under interior a-gap pressure.|2026-08-06
+419|3125|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-06
+424|2342|completion percentage drops 16 points under interior a-gap pressure.|2026-08-08
+422|2616|leads division in scramble yards outside right hash.|2026-08-08
+402|2502|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-08
+428|3150|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-08
+416|2265|completion percentage drops 16 points under interior a-gap pressure.|2026-08-08
+437|2388|completion percentage drops 16 points under interior a-gap pressure.|2026-08-08
+420|3074|completion percentage drops 16 points under interior a-gap pressure.|2026-08-08
+425|2443|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-08
+408|2092|leads division in scramble yards outside right hash.|2026-08-08
+419|2210|throws 62% of deep targets toward left sideline when blitzed.|2026-08-08
+439|3167|throws 62% of deep targets toward left sideline when blitzed.|2026-08-08
+413|2907|throws 62% of deep targets toward left sideline when blitzed.|2026-08-08
+411|2334|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-08
+417|2856|throws 62% of deep targets toward left sideline when blitzed.|2026-08-08
+414|2294|throws 62% of deep targets toward left sideline when blitzed.|2026-08-08
+423|2457|throws 62% of deep targets toward left sideline when blitzed.|2026-08-08
+410|2933|throws 62% of deep targets toward left sideline when blitzed.|2026-08-08
+412|3108|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-08
+403|2061|completion percentage drops 16 points under interior a-gap pressure.|2026-08-08
+409|2473|leads division in scramble yards outside right hash.|2026-08-08
+435|2702|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-10
+414|2227|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-10
+431|3186|leads division in scramble yards outside right hash.|2026-08-10
+417|2349|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-10
+418|2558|leads division in scramble yards outside right hash.|2026-08-10
+424|2264|leads division in scramble yards outside right hash.|2026-08-10
+404|2258|completion percentage drops 16 points under interior a-gap pressure.|2026-08-10
+428|2858|completion percentage drops 16 points under interior a-gap pressure.|2026-08-10
+409|2845|completion percentage drops 16 points under interior a-gap pressure.|2026-08-10
+415|2716|leads division in scramble yards outside right hash.|2026-08-10
+423|2386|leads division in scramble yards outside right hash.|2026-08-10
+420|2370|completion percentage drops 16 points under interior a-gap pressure.|2026-08-10
+413|2776|throws 62% of deep targets toward left sideline when blitzed.|2026-08-10
+402|2233|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-10
+426|2363|completion percentage drops 16 points under interior a-gap pressure.|2026-08-10
+429|2004|throws 62% of deep targets toward left sideline when blitzed.|2026-08-10
+436|3035|throws 62% of deep targets toward left sideline when blitzed.|2026-08-10
+416|3137|completion percentage drops 16 points under interior a-gap pressure.|2026-08-10
+425|2278|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-10
+433|2127|throws 62% of deep targets toward left sideline when blitzed.|2026-08-10
+432|2223|completion percentage drops 16 points under interior a-gap pressure.|2026-08-12
+410|2442|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-12
+420|2766|completion percentage drops 16 points under interior a-gap pressure.|2026-08-12
+440|2971|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-12
+424|3121|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-12
+401|2688|completion percentage drops 16 points under interior a-gap pressure.|2026-08-12
+412|3027|completion percentage drops 16 points under interior a-gap pressure.|2026-08-12
+405|2396|leads division in scramble yards outside right hash.|2026-08-12
+403|2904|leads division in scramble yards outside right hash.|2026-08-12
+417|2919|throws 62% of deep targets toward left sideline when blitzed.|2026-08-12
+426|2486|throws 62% of deep targets toward left sideline when blitzed.|2026-08-12
+409|2313|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-12
+431|2944|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-12
+439|2443|leads division in scramble yards outside right hash.|2026-08-12
+436|2836|completion percentage drops 16 points under interior a-gap pressure.|2026-08-12
+423|2109|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-12
+421|3026|leads division in scramble yards outside right hash.|2026-08-12
+406|2779|throws 62% of deep targets toward left sideline when blitzed.|2026-08-12
+430|3092|completion percentage drops 16 points under interior a-gap pressure.|2026-08-12
+415|2183|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-12
+429|3121|completion percentage drops 16 points under interior a-gap pressure.|2026-08-14
+405|2248|throws 62% of deep targets toward left sideline when blitzed.|2026-08-14
+414|2541|throws 62% of deep targets toward left sideline when blitzed.|2026-08-14
+435|3172|throws 62% of deep targets toward left sideline when blitzed.|2026-08-14
+406|2951|completion percentage drops 16 points under interior a-gap pressure.|2026-08-14
+425|2655|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-14
+418|3101|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-14
+438|2774|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-14
+437|2270|completion percentage drops 16 points under interior a-gap pressure.|2026-08-14
+434|2719|throws 62% of deep targets toward left sideline when blitzed.|2026-08-14
+440|2420|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-14
+411|2599|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-14
+409|2134|leads division in scramble yards outside right hash.|2026-08-14
+439|3090|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-14
+410|2865|leads division in scramble yards outside right hash.|2026-08-14
+407|2694|throws 62% of deep targets toward left sideline when blitzed.|2026-08-14
+413|2044|leads division in scramble yards outside right hash.|2026-08-14
+433|2342|leads division in scramble yards outside right hash.|2026-08-14
+436|2394|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-14
+404|2261|throws 62% of deep targets toward left sideline when blitzed.|2026-08-14
+422|2320|throws 62% of deep targets toward left sideline when blitzed.|2026-08-16
+437|2240|completion percentage drops 16 points under interior a-gap pressure.|2026-08-16
+406|2415|leads division in scramble yards outside right hash.|2026-08-16
+436|2805|completion percentage drops 16 points under interior a-gap pressure.|2026-08-16
+410|3153|completion percentage drops 16 points under interior a-gap pressure.|2026-08-16
+404|2767|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-16
+426|2064|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-16
+402|2478|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-16
+416|2815|leads division in scramble yards outside right hash.|2026-08-16
+428|2941|completion percentage drops 16 points under interior a-gap pressure.|2026-08-16
+403|2656|throws 62% of deep targets toward left sideline when blitzed.|2026-08-16
+409|2195|throws 62% of deep targets toward left sideline when blitzed.|2026-08-16
+407|2319|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-16
+411|2042|leads division in scramble yards outside right hash.|2026-08-16
+425|2891|throws 62% of deep targets toward left sideline when blitzed.|2026-08-16
+434|3004|throws 62% of deep targets toward left sideline when blitzed.|2026-08-16
+432|2748|completion percentage drops 16 points under interior a-gap pressure.|2026-08-16
+408|2190|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-16
+401|2854|throws 62% of deep targets toward left sideline when blitzed.|2026-08-16
+427|2857|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-16
+415|2543|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-18
+436|3124|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-18
+411|3192|leads division in scramble yards outside right hash.|2026-08-18
+422|2939|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-18
+438|2272|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-18
+416|2930|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-18
+440|2521|throws 62% of deep targets toward left sideline when blitzed.|2026-08-18
+406|3029|leads division in scramble yards outside right hash.|2026-08-18
+426|2978|throws 62% of deep targets toward left sideline when blitzed.|2026-08-18
+429|2287|throws 62% of deep targets toward left sideline when blitzed.|2026-08-18
+424|2126|leads division in scramble yards outside right hash.|2026-08-18
+414|2127|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-18
+423|2471|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-18
+405|2382|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-18
+437|3007|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-18
+439|2543|throws 62% of deep targets toward left sideline when blitzed.|2026-08-18
+435|2203|completion percentage drops 16 points under interior a-gap pressure.|2026-08-18
+419|2293|leads division in scramble yards outside right hash.|2026-08-18
+431|2564|throws 62% of deep targets toward left sideline when blitzed.|2026-08-18
+412|2574|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-18
+423|2953|completion percentage drops 16 points under interior a-gap pressure.|2026-08-20
+422|2189|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-20
+436|2386|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-20
+425|2274|throws 62% of deep targets toward left sideline when blitzed.|2026-08-20
+430|2649|throws 62% of deep targets toward left sideline when blitzed.|2026-08-20
+414|2691|throws 62% of deep targets toward left sideline when blitzed.|2026-08-20
+402|2753|throws 62% of deep targets toward left sideline when blitzed.|2026-08-20
+420|2199|throws 62% of deep targets toward left sideline when blitzed.|2026-08-20
+406|2340|leads division in scramble yards outside right hash.|2026-08-20
+434|2577|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-20
+418|2895|leads division in scramble yards outside right hash.|2026-08-20
+413|2557|leads division in scramble yards outside right hash.|2026-08-20
+405|2045|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-20
+439|2006|leads division in scramble yards outside right hash.|2026-08-20
+404|3110|completion percentage drops 16 points under interior a-gap pressure.|2026-08-20
+416|2064|completion percentage drops 16 points under interior a-gap pressure.|2026-08-20
+431|2744|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-20
+421|3146|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-20
+415|2233|leads division in scramble yards outside right hash.|2026-08-20
+410|2122|completion percentage drops 16 points under interior a-gap pressure.|2026-08-20
+436|2682|leads division in scramble yards outside right hash.|2026-08-22
+426|3172|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-22
+402|2231|throws 62% of deep targets toward left sideline when blitzed.|2026-08-22
+415|3080|throws 62% of deep targets toward left sideline when blitzed.|2026-08-22
+440|2001|throws 62% of deep targets toward left sideline when blitzed.|2026-08-22
+410|2858|throws 62% of deep targets toward left sideline when blitzed.|2026-08-22
+406|3169|leads division in scramble yards outside right hash.|2026-08-22
+432|2978|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-22
+430|2517|leads division in scramble yards outside right hash.|2026-08-22
+404|2021|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-22
+411|2812|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-22
+403|2787|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-22
+413|2433|completion percentage drops 16 points under interior a-gap pressure.|2026-08-22
+429|2525|throws 62% of deep targets toward left sideline when blitzed.|2026-08-22
+434|2054|leads division in scramble yards outside right hash.|2026-08-22
+408|2687|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-22
+427|2382|completion percentage drops 16 points under interior a-gap pressure.|2026-08-22
+425|2607|throws 62% of deep targets toward left sideline when blitzed.|2026-08-22
+424|2050|throws 62% of deep targets toward left sideline when blitzed.|2026-08-22
+414|2044|completion percentage drops 16 points under interior a-gap pressure.|2026-08-22
+412|2598|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-24
+404|2127|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-24
+427|3185|throws 62% of deep targets toward left sideline when blitzed.|2026-08-24
+440|2868|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-24
+408|2063|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-24
+416|2409|completion percentage drops 16 points under interior a-gap pressure.|2026-08-24
+426|2244|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-24
+432|3017|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-24
+438|3142|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-24
+409|2935|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-24
+402|2748|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-24
+413|2878|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-24
+406|2298|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-24
+433|3014|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-24
+419|2757|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-24
+420|2019|leads division in scramble yards outside right hash.|2026-08-24
+437|2126|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-24
+436|2129|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-24
+415|2625|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-24
+435|2180|throws 62% of deep targets toward left sideline when blitzed.|2026-08-24
+409|3145|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-26
+406|2847|completion percentage drops 16 points under interior a-gap pressure.|2026-08-26
+437|2869|leads division in scramble yards outside right hash.|2026-08-26
+438|2848|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-26
+431|2764|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-26
+424|2549|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-26
+434|2702|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-26
+439|2453|throws 62% of deep targets toward left sideline when blitzed.|2026-08-26
+412|2974|completion percentage drops 16 points under interior a-gap pressure.|2026-08-26
+435|2890|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-26
+432|2607|completion percentage drops 16 points under interior a-gap pressure.|2026-08-26
+410|2166|throws 62% of deep targets toward left sideline when blitzed.|2026-08-26
+433|2612|completion percentage drops 16 points under interior a-gap pressure.|2026-08-26
+420|2297|completion percentage drops 16 points under interior a-gap pressure.|2026-08-26
+426|2978|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-26
+422|2127|completion percentage drops 16 points under interior a-gap pressure.|2026-08-26
+403|2216|completion percentage drops 16 points under interior a-gap pressure.|2026-08-26
+417|2878|throws 62% of deep targets toward left sideline when blitzed.|2026-08-26
+415|2803|throws 62% of deep targets toward left sideline when blitzed.|2026-08-26
+418|2788|completion percentage drops 16 points under interior a-gap pressure.|2026-08-26
+427|2165|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-28
+436|2561|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-28
+438|2828|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-28
+415|2325|throws 62% of deep targets toward left sideline when blitzed.|2026-08-28
+426|2014|completion percentage drops 16 points under interior a-gap pressure.|2026-08-28
+431|2973|throws 62% of deep targets toward left sideline when blitzed.|2026-08-28
+429|3105|leads division in scramble yards outside right hash.|2026-08-28
+405|2963|leads division in scramble yards outside right hash.|2026-08-28
+406|2117|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-28
+439|2972|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-28
+433|3102|throws 62% of deep targets toward left sideline when blitzed.|2026-08-28
+419|3001|completion percentage drops 16 points under interior a-gap pressure.|2026-08-28
+417|2281|throws 62% of deep targets toward left sideline when blitzed.|2026-08-28
+424|2384|completion percentage drops 16 points under interior a-gap pressure.|2026-08-28
+435|2755|throws 62% of deep targets toward left sideline when blitzed.|2026-08-28
+413|2775|throws 62% of deep targets toward left sideline when blitzed.|2026-08-28
+434|2394|throws 62% of deep targets toward left sideline when blitzed.|2026-08-28
+423|2762|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-28
+409|2255|throws 62% of deep targets toward left sideline when blitzed.|2026-08-28
+414|3086|leads division in scramble yards outside right hash.|2026-08-28
+424|2799|completion percentage drops 16 points under interior a-gap pressure.|2026-08-30
+416|2906|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-30
+432|2428|completion percentage drops 16 points under interior a-gap pressure.|2026-08-30
+410|2178|leads division in scramble yards outside right hash.|2026-08-30
+419|3172|leads division in scramble yards outside right hash.|2026-08-30
+420|2174|leads division in scramble yards outside right hash.|2026-08-30
+428|2970|leads division in scramble yards outside right hash.|2026-08-30
+407|2772|completion percentage drops 16 points under interior a-gap pressure.|2026-08-30
+421|3050|completion percentage drops 16 points under interior a-gap pressure.|2026-08-30
+409|3155|throws 62% of deep targets toward left sideline when blitzed.|2026-08-30
+415|2983|completion percentage drops 16 points under interior a-gap pressure.|2026-08-30
+437|3092|leads division in scramble yards outside right hash.|2026-08-30
+429|2122|completion percentage drops 16 points under interior a-gap pressure.|2026-08-30
+433|2361|completion percentage drops 16 points under interior a-gap pressure.|2026-08-30
+403|3096|throws 62% of deep targets toward left sideline when blitzed.|2026-08-30
+427|2997|completion percentage drops 16 points under interior a-gap pressure.|2026-08-30
+402|2788|completion percentage drops 16 points under interior a-gap pressure.|2026-08-30
+439|2212|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-30
+408|2049|wins 29% of double-team reps on 1st-down inside zone runs.|2026-08-30
+425|2408|favors bull-rush to inside spin move on 3rd-and-long.|2026-08-30
+410|2664|throws 62% of deep targets toward left sideline when blitzed.|2026-09-01
+411|2246|completion percentage drops 16 points under interior a-gap pressure.|2026-09-01
+420|2412|completion percentage drops 16 points under interior a-gap pressure.|2026-09-01
+434|2143|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-01
+414|2063|throws 62% of deep targets toward left sideline when blitzed.|2026-09-01
+429|2867|leads division in scramble yards outside right hash.|2026-09-01
+412|3028|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-01
+435|2051|leads division in scramble yards outside right hash.|2026-09-01
+437|3097|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-01
+402|2582|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-01
+432|3116|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-01
+417|2216|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-01
+413|2730|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-01
+407|2156|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-01
+438|2031|completion percentage drops 16 points under interior a-gap pressure.|2026-09-01
+421|2881|completion percentage drops 16 points under interior a-gap pressure.|2026-09-01
+403|2687|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-01
+424|3131|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-01
+415|2116|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-01
+431|2715|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-01
+411|2398|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-03
+405|2966|throws 62% of deep targets toward left sideline when blitzed.|2026-09-03
+406|2793|leads division in scramble yards outside right hash.|2026-09-03
+412|2792|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-03
+408|2774|completion percentage drops 16 points under interior a-gap pressure.|2026-09-03
+403|2384|completion percentage drops 16 points under interior a-gap pressure.|2026-09-03
+422|2228|completion percentage drops 16 points under interior a-gap pressure.|2026-09-03
+416|3071|leads division in scramble yards outside right hash.|2026-09-03
+431|2539|leads division in scramble yards outside right hash.|2026-09-03
+417|2375|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-03
+436|2541|leads division in scramble yards outside right hash.|2026-09-03
+419|2838|leads division in scramble yards outside right hash.|2026-09-03
+438|2155|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-03
+404|2125|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-03
+426|2151|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-03
+435|2237|throws 62% of deep targets toward left sideline when blitzed.|2026-09-03
+423|2762|throws 62% of deep targets toward left sideline when blitzed.|2026-09-03
+427|2734|leads division in scramble yards outside right hash.|2026-09-03
+418|2572|throws 62% of deep targets toward left sideline when blitzed.|2026-09-03
+434|2358|completion percentage drops 16 points under interior a-gap pressure.|2026-09-03
+436|2692|leads division in scramble yards outside right hash.|2026-09-05
+438|2969|leads division in scramble yards outside right hash.|2026-09-05
+411|2595|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-05
+423|2412|throws 62% of deep targets toward left sideline when blitzed.|2026-09-05
+409|2484|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-05
+402|2877|completion percentage drops 16 points under interior a-gap pressure.|2026-09-05
+431|2096|leads division in scramble yards outside right hash.|2026-09-05
+405|3143|completion percentage drops 16 points under interior a-gap pressure.|2026-09-05
+408|2173|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-05
+428|2625|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-05
+439|3084|leads division in scramble yards outside right hash.|2026-09-05
+412|2785|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-05
+403|2667|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-05
+422|2258|leads division in scramble yards outside right hash.|2026-09-05
+426|2819|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-05
+429|3157|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-05
+430|2497|throws 62% of deep targets toward left sideline when blitzed.|2026-09-05
+418|2709|leads division in scramble yards outside right hash.|2026-09-05
+415|2786|completion percentage drops 16 points under interior a-gap pressure.|2026-09-05
+413|2229|completion percentage drops 16 points under interior a-gap pressure.|2026-09-05
+403|3020|throws 62% of deep targets toward left sideline when blitzed.|2026-09-07
+404|2844|throws 62% of deep targets toward left sideline when blitzed.|2026-09-07
+413|2273|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-07
+426|3093|throws 62% of deep targets toward left sideline when blitzed.|2026-09-07
+427|3177|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-07
+409|2542|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-07
+428|2135|throws 62% of deep targets toward left sideline when blitzed.|2026-09-07
+420|2685|throws 62% of deep targets toward left sideline when blitzed.|2026-09-07
+438|2075|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-07
+412|2014|completion percentage drops 16 points under interior a-gap pressure.|2026-09-07
+434|2768|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-07
+430|2154|throws 62% of deep targets toward left sideline when blitzed.|2026-09-07
+410|3083|completion percentage drops 16 points under interior a-gap pressure.|2026-09-07
+423|3198|leads division in scramble yards outside right hash.|2026-09-07
+429|2447|leads division in scramble yards outside right hash.|2026-09-07
+440|3086|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-07
+424|2615|completion percentage drops 16 points under interior a-gap pressure.|2026-09-07
+417|3177|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-07
+433|2176|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-07
+407|2066|leads division in scramble yards outside right hash.|2026-09-07
+411|2696|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-09
+435|2766|throws 62% of deep targets toward left sideline when blitzed.|2026-09-09
+404|2593|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-09
+439|2690|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-09
+412|3178|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-09
+409|3030|leads division in scramble yards outside right hash.|2026-09-09
+429|2495|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-09
+427|2632|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-09
+402|2785|throws 62% of deep targets toward left sideline when blitzed.|2026-09-09
+415|2321|leads division in scramble yards outside right hash.|2026-09-09
+413|2250|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-09
+434|2353|completion percentage drops 16 points under interior a-gap pressure.|2026-09-09
+410|3012|throws 62% of deep targets toward left sideline when blitzed.|2026-09-09
+407|2339|completion percentage drops 16 points under interior a-gap pressure.|2026-09-09
+438|2178|throws 62% of deep targets toward left sideline when blitzed.|2026-09-09
+408|2109|throws 62% of deep targets toward left sideline when blitzed.|2026-09-09
+422|2401|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-09
+426|2623|leads division in scramble yards outside right hash.|2026-09-09
+406|2658|leads division in scramble yards outside right hash.|2026-09-09
+431|2572|completion percentage drops 16 points under interior a-gap pressure.|2026-09-09
+435|2061|completion percentage drops 16 points under interior a-gap pressure.|2026-09-11
+421|3047|throws 62% of deep targets toward left sideline when blitzed.|2026-09-11
+440|2180|leads division in scramble yards outside right hash.|2026-09-11
+439|2375|leads division in scramble yards outside right hash.|2026-09-11
+436|2298|throws 62% of deep targets toward left sideline when blitzed.|2026-09-11
+424|2827|throws 62% of deep targets toward left sideline when blitzed.|2026-09-11
+437|2659|leads division in scramble yards outside right hash.|2026-09-11
+402|2517|throws 62% of deep targets toward left sideline when blitzed.|2026-09-11
+425|2947|throws 62% of deep targets toward left sideline when blitzed.|2026-09-11
+414|2001|completion percentage drops 16 points under interior a-gap pressure.|2026-09-11
+428|2262|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-11
+438|2012|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-11
+422|2527|throws 62% of deep targets toward left sideline when blitzed.|2026-09-11
+405|3004|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-11
+406|2669|throws 62% of deep targets toward left sideline when blitzed.|2026-09-11
+420|2944|leads division in scramble yards outside right hash.|2026-09-11
+429|3115|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-11
+409|3037|throws 62% of deep targets toward left sideline when blitzed.|2026-09-11
+404|3160|leads division in scramble yards outside right hash.|2026-09-11
+413|2220|throws 62% of deep targets toward left sideline when blitzed.|2026-09-11
+406|2682|throws 62% of deep targets toward left sideline when blitzed.|2026-09-13
+429|2862|throws 62% of deep targets toward left sideline when blitzed.|2026-09-13
+432|2993|completion percentage drops 16 points under interior a-gap pressure.|2026-09-13
+405|2358|leads division in scramble yards outside right hash.|2026-09-13
+430|2700|throws 62% of deep targets toward left sideline when blitzed.|2026-09-13
+427|2161|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-13
+408|2293|leads division in scramble yards outside right hash.|2026-09-13
+414|2822|throws 62% of deep targets toward left sideline when blitzed.|2026-09-13
+438|2744|completion percentage drops 16 points under interior a-gap pressure.|2026-09-13
+409|2532|completion percentage drops 16 points under interior a-gap pressure.|2026-09-13
+404|2700|leads division in scramble yards outside right hash.|2026-09-13
+431|2856|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-13
+439|2717|leads division in scramble yards outside right hash.|2026-09-13
+424|2681|leads division in scramble yards outside right hash.|2026-09-13
+401|3076|leads division in scramble yards outside right hash.|2026-09-13
+420|2327|completion percentage drops 16 points under interior a-gap pressure.|2026-09-13
+440|2241|leads division in scramble yards outside right hash.|2026-09-13
+425|2200|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-13
+418|2179|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-13
+434|2756|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-13
+423|3142|throws 62% of deep targets toward left sideline when blitzed.|2026-09-15
+412|2327|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-15
+437|2752|leads division in scramble yards outside right hash.|2026-09-15
+427|2161|leads division in scramble yards outside right hash.|2026-09-15
+430|2681|throws 62% of deep targets toward left sideline when blitzed.|2026-09-15
+404|2714|completion percentage drops 16 points under interior a-gap pressure.|2026-09-15
+410|2922|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-15
+411|2126|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-15
+420|2304|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-15
+440|2319|throws 62% of deep targets toward left sideline when blitzed.|2026-09-15
+426|2221|completion percentage drops 16 points under interior a-gap pressure.|2026-09-15
+416|3159|completion percentage drops 16 points under interior a-gap pressure.|2026-09-15
+407|2389|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-15
+431|2560|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-15
+421|3018|completion percentage drops 16 points under interior a-gap pressure.|2026-09-15
+428|2544|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-15
+413|2229|leads division in scramble yards outside right hash.|2026-09-15
+403|2421|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-15
+429|2693|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-15
+419|2634|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-15
+419|2116|throws 62% of deep targets toward left sideline when blitzed.|2026-09-17
+416|2379|throws 62% of deep targets toward left sideline when blitzed.|2026-09-17
+429|2848|completion percentage drops 16 points under interior a-gap pressure.|2026-09-17
+415|2426|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-17
+435|2866|completion percentage drops 16 points under interior a-gap pressure.|2026-09-17
+440|2677|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-17
+439|2822|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-17
+434|2515|leads division in scramble yards outside right hash.|2026-09-17
+438|2671|completion percentage drops 16 points under interior a-gap pressure.|2026-09-17
+401|2818|completion percentage drops 16 points under interior a-gap pressure.|2026-09-17
+410|2222|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-17
+436|2404|completion percentage drops 16 points under interior a-gap pressure.|2026-09-17
+409|2775|completion percentage drops 16 points under interior a-gap pressure.|2026-09-17
+424|3183|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-17
+428|2701|completion percentage drops 16 points under interior a-gap pressure.|2026-09-17
+431|2741|leads division in scramble yards outside right hash.|2026-09-17
+404|2761|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-17
+427|2544|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-17
+406|3164|completion percentage drops 16 points under interior a-gap pressure.|2026-09-17
+426|2810|leads division in scramble yards outside right hash.|2026-09-17
+418|2750|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-19
+427|2255|leads division in scramble yards outside right hash.|2026-09-19
+409|2871|throws 62% of deep targets toward left sideline when blitzed.|2026-09-19
+437|2567|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-19
+414|3045|leads division in scramble yards outside right hash.|2026-09-19
+408|2672|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-19
+431|2866|throws 62% of deep targets toward left sideline when blitzed.|2026-09-19
+429|2075|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-19
+440|2124|completion percentage drops 16 points under interior a-gap pressure.|2026-09-19
+412|2520|leads division in scramble yards outside right hash.|2026-09-19
+424|2055|leads division in scramble yards outside right hash.|2026-09-19
+434|3054|completion percentage drops 16 points under interior a-gap pressure.|2026-09-19
+410|3123|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-19
+416|3187|leads division in scramble yards outside right hash.|2026-09-19
+403|2127|throws 62% of deep targets toward left sideline when blitzed.|2026-09-19
+404|2771|throws 62% of deep targets toward left sideline when blitzed.|2026-09-19
+419|2585|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-19
+428|2700|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-19
+411|2557|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-19
+433|2910|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-19
+408|2219|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-21
+417|2445|completion percentage drops 16 points under interior a-gap pressure.|2026-09-21
+432|2376|leads division in scramble yards outside right hash.|2026-09-21
+423|2376|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-21
+435|2251|completion percentage drops 16 points under interior a-gap pressure.|2026-09-21
+416|2373|leads division in scramble yards outside right hash.|2026-09-21
+410|2768|throws 62% of deep targets toward left sideline when blitzed.|2026-09-21
+422|2821|leads division in scramble yards outside right hash.|2026-09-21
+437|2677|completion percentage drops 16 points under interior a-gap pressure.|2026-09-21
+433|2140|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-21
+413|2085|throws 62% of deep targets toward left sideline when blitzed.|2026-09-21
+406|2196|completion percentage drops 16 points under interior a-gap pressure.|2026-09-21
+428|2772|leads division in scramble yards outside right hash.|2026-09-21
+440|2998|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-21
+425|3087|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-21
+421|2955|completion percentage drops 16 points under interior a-gap pressure.|2026-09-21
+439|2101|leads division in scramble yards outside right hash.|2026-09-21
+430|2255|throws 62% of deep targets toward left sideline when blitzed.|2026-09-21
+438|2650|throws 62% of deep targets toward left sideline when blitzed.|2026-09-21
+407|2386|leads division in scramble yards outside right hash.|2026-09-21
+412|2199|leads division in scramble yards outside right hash.|2026-09-23
+408|2231|completion percentage drops 16 points under interior a-gap pressure.|2026-09-23
+422|3100|throws 62% of deep targets toward left sideline when blitzed.|2026-09-23
+428|2625|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-23
+411|2477|throws 62% of deep targets toward left sideline when blitzed.|2026-09-23
+431|2997|completion percentage drops 16 points under interior a-gap pressure.|2026-09-23
+402|2227|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-23
+401|2745|throws 62% of deep targets toward left sideline when blitzed.|2026-09-23
+406|2717|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-23
+432|2818|leads division in scramble yards outside right hash.|2026-09-23
+416|2280|completion percentage drops 16 points under interior a-gap pressure.|2026-09-23
+413|3175|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-23
+404|2972|completion percentage drops 16 points under interior a-gap pressure.|2026-09-23
+405|2783|throws 62% of deep targets toward left sideline when blitzed.|2026-09-23
+407|2059|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-23
+403|3127|completion percentage drops 16 points under interior a-gap pressure.|2026-09-23
+419|2590|leads division in scramble yards outside right hash.|2026-09-23
+426|2206|leads division in scramble yards outside right hash.|2026-09-23
+436|2117|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-23
+418|2806|leads division in scramble yards outside right hash.|2026-09-23
+434|3140|throws 62% of deep targets toward left sideline when blitzed.|2026-09-25
+405|3034|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-25
+435|2286|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-25
+433|2944|leads division in scramble yards outside right hash.|2026-09-25
+406|3036|leads division in scramble yards outside right hash.|2026-09-25
+423|2294|throws 62% of deep targets toward left sideline when blitzed.|2026-09-25
+418|2797|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-25
+412|2342|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-25
+410|2271|completion percentage drops 16 points under interior a-gap pressure.|2026-09-25
+419|3043|leads division in scramble yards outside right hash.|2026-09-25
+422|2927|completion percentage drops 16 points under interior a-gap pressure.|2026-09-25
+427|3009|completion percentage drops 16 points under interior a-gap pressure.|2026-09-25
+438|2291|throws 62% of deep targets toward left sideline when blitzed.|2026-09-25
+408|3084|leads division in scramble yards outside right hash.|2026-09-25
+420|3098|throws 62% of deep targets toward left sideline when blitzed.|2026-09-25
+402|2191|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-25
+431|2267|completion percentage drops 16 points under interior a-gap pressure.|2026-09-25
+432|2794|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-25
+415|2796|leads division in scramble yards outside right hash.|2026-09-25
+436|2042|throws 62% of deep targets toward left sideline when blitzed.|2026-09-25
+438|2880|leads division in scramble yards outside right hash.|2026-09-27
+440|2349|leads division in scramble yards outside right hash.|2026-09-27
+439|3176|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-27
+422|2057|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-27
+425|2579|leads division in scramble yards outside right hash.|2026-09-27
+431|2489|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-27
+427|2351|throws 62% of deep targets toward left sideline when blitzed.|2026-09-27
+421|2698|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-27
+432|2319|throws 62% of deep targets toward left sideline when blitzed.|2026-09-27
+409|3061|leads division in scramble yards outside right hash.|2026-09-27
+423|2078|leads division in scramble yards outside right hash.|2026-09-27
+424|2459|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-27
+406|2752|throws 62% of deep targets toward left sideline when blitzed.|2026-09-27
+430|3168|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-27
+411|2314|throws 62% of deep targets toward left sideline when blitzed.|2026-09-27
+417|2137|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-27
+420|2396|throws 62% of deep targets toward left sideline when blitzed.|2026-09-27
+436|2203|completion percentage drops 16 points under interior a-gap pressure.|2026-09-27
+433|2960|completion percentage drops 16 points under interior a-gap pressure.|2026-09-27
+428|2446|leads division in scramble yards outside right hash.|2026-09-27
+435|2307|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-29
+410|2262|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-29
+408|2147|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-29
+417|3034|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-29
+424|2375|completion percentage drops 16 points under interior a-gap pressure.|2026-09-29
+431|2221|completion percentage drops 16 points under interior a-gap pressure.|2026-09-29
+429|2872|throws 62% of deep targets toward left sideline when blitzed.|2026-09-29
+420|2768|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-29
+414|2247|completion percentage drops 16 points under interior a-gap pressure.|2026-09-29
+406|2706|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-29
+421|3157|completion percentage drops 16 points under interior a-gap pressure.|2026-09-29
+402|2555|leads division in scramble yards outside right hash.|2026-09-29
+416|2852|throws 62% of deep targets toward left sideline when blitzed.|2026-09-29
+418|2150|wins 29% of double-team reps on 1st-down inside zone runs.|2026-09-29
+440|2475|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-29
+426|3027|throws 62% of deep targets toward left sideline when blitzed.|2026-09-29
+401|2397|leads division in scramble yards outside right hash.|2026-09-29
+412|2718|completion percentage drops 16 points under interior a-gap pressure.|2026-09-29
+425|2295|favors bull-rush to inside spin move on 3rd-and-long.|2026-09-29
+432|2706|throws 62% of deep targets toward left sideline when blitzed.|2026-09-29
+434|2809|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-01
+428|3197|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-01
+418|2442|leads division in scramble yards outside right hash.|2026-10-01
+427|2822|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-01
+426|2631|throws 62% of deep targets toward left sideline when blitzed.|2026-10-01
+417|2015|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-01
+404|2878|leads division in scramble yards outside right hash.|2026-10-01
+401|2116|completion percentage drops 16 points under interior a-gap pressure.|2026-10-01
+432|2776|leads division in scramble yards outside right hash.|2026-10-01
+429|3151|leads division in scramble yards outside right hash.|2026-10-01
+407|2234|leads division in scramble yards outside right hash.|2026-10-01
+416|2178|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-01
+438|2681|leads division in scramble yards outside right hash.|2026-10-01
+402|2352|completion percentage drops 16 points under interior a-gap pressure.|2026-10-01
+439|2431|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-01
+423|2525|leads division in scramble yards outside right hash.|2026-10-01
+409|3187|throws 62% of deep targets toward left sideline when blitzed.|2026-10-01
+403|2897|completion percentage drops 16 points under interior a-gap pressure.|2026-10-01
+421|2928|completion percentage drops 16 points under interior a-gap pressure.|2026-10-01
+406|2139|throws 62% of deep targets toward left sideline when blitzed.|2026-10-01
+407|3100|leads division in scramble yards outside right hash.|2026-10-03
+431|2119|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-03
+422|3052|completion percentage drops 16 points under interior a-gap pressure.|2026-10-03
+404|2291|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-03
+418|2897|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-03
+419|3008|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-03
+416|2560|completion percentage drops 16 points under interior a-gap pressure.|2026-10-03
+423|2182|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-03
+439|3132|completion percentage drops 16 points under interior a-gap pressure.|2026-10-03
+406|3180|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-03
+420|2783|completion percentage drops 16 points under interior a-gap pressure.|2026-10-03
+432|2013|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-03
+426|3063|leads division in scramble yards outside right hash.|2026-10-03
+412|2361|throws 62% of deep targets toward left sideline when blitzed.|2026-10-03
+440|2334|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-03
+409|2254|throws 62% of deep targets toward left sideline when blitzed.|2026-10-03
+413|2535|leads division in scramble yards outside right hash.|2026-10-03
+410|3081|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-03
+403|2351|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-03
+415|2845|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-03
+412|2754|completion percentage drops 16 points under interior a-gap pressure.|2026-10-05
+426|2085|completion percentage drops 16 points under interior a-gap pressure.|2026-10-05
+405|2601|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-05
+404|2505|throws 62% of deep targets toward left sideline when blitzed.|2026-10-05
+406|2644|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-05
+420|2649|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-05
+407|2765|throws 62% of deep targets toward left sideline when blitzed.|2026-10-05
+439|2889|leads division in scramble yards outside right hash.|2026-10-05
+415|3153|completion percentage drops 16 points under interior a-gap pressure.|2026-10-05
+418|3136|leads division in scramble yards outside right hash.|2026-10-05
+437|2500|completion percentage drops 16 points under interior a-gap pressure.|2026-10-05
+417|2858|completion percentage drops 16 points under interior a-gap pressure.|2026-10-05
+411|2286|throws 62% of deep targets toward left sideline when blitzed.|2026-10-05
+430|2975|leads division in scramble yards outside right hash.|2026-10-05
+416|2022|throws 62% of deep targets toward left sideline when blitzed.|2026-10-05
+435|2073|leads division in scramble yards outside right hash.|2026-10-05
+423|2068|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-05
+440|2043|throws 62% of deep targets toward left sideline when blitzed.|2026-10-05
+432|2563|throws 62% of deep targets toward left sideline when blitzed.|2026-10-05
+431|2090|throws 62% of deep targets toward left sideline when blitzed.|2026-10-05
+411|2315|throws 62% of deep targets toward left sideline when blitzed.|2026-10-07
+405|2311|throws 62% of deep targets toward left sideline when blitzed.|2026-10-07
+409|2474|throws 62% of deep targets toward left sideline when blitzed.|2026-10-07
+419|2974|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-07
+410|2571|leads division in scramble yards outside right hash.|2026-10-07
+434|3082|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-07
+403|2734|throws 62% of deep targets toward left sideline when blitzed.|2026-10-07
+432|2611|leads division in scramble yards outside right hash.|2026-10-07
+416|2488|completion percentage drops 16 points under interior a-gap pressure.|2026-10-07
+404|2038|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-07
+421|3026|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-07
+423|2845|completion percentage drops 16 points under interior a-gap pressure.|2026-10-07
+413|2237|leads division in scramble yards outside right hash.|2026-10-07
+422|3146|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-07
+429|3061|leads division in scramble yards outside right hash.|2026-10-07
+417|2534|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-07
+424|2685|leads division in scramble yards outside right hash.|2026-10-07
+414|2638|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-07
+412|2756|throws 62% of deep targets toward left sideline when blitzed.|2026-10-07
+425|2518|leads division in scramble yards outside right hash.|2026-10-07
+427|2485|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-09
+420|2276|completion percentage drops 16 points under interior a-gap pressure.|2026-10-09
+407|3199|leads division in scramble yards outside right hash.|2026-10-09
+414|2244|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-09
+417|2309|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-09
+421|2648|leads division in scramble yards outside right hash.|2026-10-09
+408|2975|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-09
+428|2038|throws 62% of deep targets toward left sideline when blitzed.|2026-10-09
+429|3135|leads division in scramble yards outside right hash.|2026-10-09
+440|3153|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-09
+438|2041|throws 62% of deep targets toward left sideline when blitzed.|2026-10-09
+413|3180|throws 62% of deep targets toward left sideline when blitzed.|2026-10-09
+404|2006|throws 62% of deep targets toward left sideline when blitzed.|2026-10-09
+416|2459|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-09
+430|2582|leads division in scramble yards outside right hash.|2026-10-09
+437|2139|leads division in scramble yards outside right hash.|2026-10-09
+410|2257|throws 62% of deep targets toward left sideline when blitzed.|2026-10-09
+403|2626|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-09
+434|3021|leads division in scramble yards outside right hash.|2026-10-09
+426|2929|leads division in scramble yards outside right hash.|2026-10-09
+436|2159|leads division in scramble yards outside right hash.|2026-10-11
+431|2345|completion percentage drops 16 points under interior a-gap pressure.|2026-10-11
+413|2635|completion percentage drops 16 points under interior a-gap pressure.|2026-10-11
+404|2798|leads division in scramble yards outside right hash.|2026-10-11
+406|3090|throws 62% of deep targets toward left sideline when blitzed.|2026-10-11
+409|2234|completion percentage drops 16 points under interior a-gap pressure.|2026-10-11
+438|2892|leads division in scramble yards outside right hash.|2026-10-11
+430|2421|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-11
+427|2108|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-11
+414|2907|completion percentage drops 16 points under interior a-gap pressure.|2026-10-11
+433|2125|completion percentage drops 16 points under interior a-gap pressure.|2026-10-11
+440|3154|throws 62% of deep targets toward left sideline when blitzed.|2026-10-11
+417|2429|leads division in scramble yards outside right hash.|2026-10-11
+435|2030|completion percentage drops 16 points under interior a-gap pressure.|2026-10-11
+424|2865|throws 62% of deep targets toward left sideline when blitzed.|2026-10-11
+432|2503|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-11
+428|3195|leads division in scramble yards outside right hash.|2026-10-11
+410|2746|completion percentage drops 16 points under interior a-gap pressure.|2026-10-11
+407|2727|leads division in scramble yards outside right hash.|2026-10-11
+416|2292|completion percentage drops 16 points under interior a-gap pressure.|2026-10-11
+406|2111|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-13
+431|2243|completion percentage drops 16 points under interior a-gap pressure.|2026-10-13
+426|2561|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-13
+416|2470|completion percentage drops 16 points under interior a-gap pressure.|2026-10-13
+420|3017|throws 62% of deep targets toward left sideline when blitzed.|2026-10-13
+411|3060|throws 62% of deep targets toward left sideline when blitzed.|2026-10-13
+414|2954|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-13
+430|2472|completion percentage drops 16 points under interior a-gap pressure.|2026-10-13
+436|2881|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-13
+424|3040|throws 62% of deep targets toward left sideline when blitzed.|2026-10-13
+403|2130|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-13
+434|2554|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-13
+440|2694|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-13
+413|2911|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-13
+433|2687|throws 62% of deep targets toward left sideline when blitzed.|2026-10-13
+428|2581|leads division in scramble yards outside right hash.|2026-10-13
+410|2004|throws 62% of deep targets toward left sideline when blitzed.|2026-10-13
+401|2517|leads division in scramble yards outside right hash.|2026-10-13
+423|2676|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-13
+422|2746|completion percentage drops 16 points under interior a-gap pressure.|2026-10-13
+427|2275|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-15
+429|3029|throws 62% of deep targets toward left sideline when blitzed.|2026-10-15
+432|3171|leads division in scramble yards outside right hash.|2026-10-15
+433|3157|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-15
+419|2511|leads division in scramble yards outside right hash.|2026-10-15
+430|2984|completion percentage drops 16 points under interior a-gap pressure.|2026-10-15
+405|2012|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-15
+413|2331|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-15
+407|2710|completion percentage drops 16 points under interior a-gap pressure.|2026-10-15
+412|2855|completion percentage drops 16 points under interior a-gap pressure.|2026-10-15
+438|2975|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-15
+409|2882|throws 62% of deep targets toward left sideline when blitzed.|2026-10-15
+440|2476|leads division in scramble yards outside right hash.|2026-10-15
+424|2711|throws 62% of deep targets toward left sideline when blitzed.|2026-10-15
+431|2896|throws 62% of deep targets toward left sideline when blitzed.|2026-10-15
+428|2989|completion percentage drops 16 points under interior a-gap pressure.|2026-10-15
+417|2378|throws 62% of deep targets toward left sideline when blitzed.|2026-10-15
+402|2486|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-15
+437|2297|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-15
+408|3018|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-15
+421|2514|throws 62% of deep targets toward left sideline when blitzed.|2026-10-17
+431|2596|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-17
+420|2400|completion percentage drops 16 points under interior a-gap pressure.|2026-10-17
+416|2394|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-17
+423|2010|leads division in scramble yards outside right hash.|2026-10-17
+433|2771|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-17
+404|2374|throws 62% of deep targets toward left sideline when blitzed.|2026-10-17
+415|2330|throws 62% of deep targets toward left sideline when blitzed.|2026-10-17
+427|2561|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-17
+418|2516|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-17
+412|2090|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-17
+428|3016|leads division in scramble yards outside right hash.|2026-10-17
+409|3013|throws 62% of deep targets toward left sideline when blitzed.|2026-10-17
+407|2952|throws 62% of deep targets toward left sideline when blitzed.|2026-10-17
+436|2776|leads division in scramble yards outside right hash.|2026-10-17
+402|2787|throws 62% of deep targets toward left sideline when blitzed.|2026-10-17
+410|2377|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-17
+403|2490|throws 62% of deep targets toward left sideline when blitzed.|2026-10-17
+440|3194|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-17
+408|2334|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-17
+430|3067|throws 62% of deep targets toward left sideline when blitzed.|2026-10-19
+439|3069|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-19
+434|3198|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-19
+417|2094|completion percentage drops 16 points under interior a-gap pressure.|2026-10-19
+407|2510|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-19
+437|2047|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-19
+401|2087|completion percentage drops 16 points under interior a-gap pressure.|2026-10-19
+419|2043|completion percentage drops 16 points under interior a-gap pressure.|2026-10-19
+404|2636|throws 62% of deep targets toward left sideline when blitzed.|2026-10-19
+433|2588|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-19
+436|3035|completion percentage drops 16 points under interior a-gap pressure.|2026-10-19
+414|2216|leads division in scramble yards outside right hash.|2026-10-19
+431|3033|throws 62% of deep targets toward left sideline when blitzed.|2026-10-19
+418|2330|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-19
+408|2984|throws 62% of deep targets toward left sideline when blitzed.|2026-10-19
+402|2156|completion percentage drops 16 points under interior a-gap pressure.|2026-10-19
+420|2882|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-19
+421|2780|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-19
+435|2271|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-19
+405|2127|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-19
+412|3022|throws 62% of deep targets toward left sideline when blitzed.|2026-10-21
+440|2321|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-21
+435|2057|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-21
+413|3030|leads division in scramble yards outside right hash.|2026-10-21
+418|2930|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-21
+432|2300|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-21
+409|3034|throws 62% of deep targets toward left sideline when blitzed.|2026-10-21
+419|2868|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-21
+424|2436|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-21
+403|2508|leads division in scramble yards outside right hash.|2026-10-21
+404|2215|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-21
+406|2326|leads division in scramble yards outside right hash.|2026-10-21
+407|3088|completion percentage drops 16 points under interior a-gap pressure.|2026-10-21
+408|3193|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-21
+429|2385|throws 62% of deep targets toward left sideline when blitzed.|2026-10-21
+437|2849|leads division in scramble yards outside right hash.|2026-10-21
+434|2086|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-21
+426|2740|completion percentage drops 16 points under interior a-gap pressure.|2026-10-21
+421|2143|leads division in scramble yards outside right hash.|2026-10-21
+438|2302|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-21
+410|2978|leads division in scramble yards outside right hash.|2026-10-23
+433|2294|completion percentage drops 16 points under interior a-gap pressure.|2026-10-23
+424|3191|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-23
+411|2789|throws 62% of deep targets toward left sideline when blitzed.|2026-10-23
+408|3057|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-23
+405|2653|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-23
+412|2700|leads division in scramble yards outside right hash.|2026-10-23
+440|2295|completion percentage drops 16 points under interior a-gap pressure.|2026-10-23
+404|2789|leads division in scramble yards outside right hash.|2026-10-23
+402|2706|completion percentage drops 16 points under interior a-gap pressure.|2026-10-23
+429|2298|completion percentage drops 16 points under interior a-gap pressure.|2026-10-23
+437|2018|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-23
+425|2609|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-23
+431|3090|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-23
+422|3122|completion percentage drops 16 points under interior a-gap pressure.|2026-10-23
+430|2480|throws 62% of deep targets toward left sideline when blitzed.|2026-10-23
+432|3015|completion percentage drops 16 points under interior a-gap pressure.|2026-10-23
+407|2321|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-23
+406|2633|throws 62% of deep targets toward left sideline when blitzed.|2026-10-23
+418|2340|throws 62% of deep targets toward left sideline when blitzed.|2026-10-23
+417|2408|completion percentage drops 16 points under interior a-gap pressure.|2026-10-25
+427|2728|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-25
+412|2491|completion percentage drops 16 points under interior a-gap pressure.|2026-10-25
+407|3086|throws 62% of deep targets toward left sideline when blitzed.|2026-10-25
+413|2516|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-25
+435|2959|throws 62% of deep targets toward left sideline when blitzed.|2026-10-25
+437|2227|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-25
+416|3150|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-25
+406|2873|completion percentage drops 16 points under interior a-gap pressure.|2026-10-25
+429|3132|leads division in scramble yards outside right hash.|2026-10-25
+408|2079|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-25
+424|3062|completion percentage drops 16 points under interior a-gap pressure.|2026-10-25
+436|3044|leads division in scramble yards outside right hash.|2026-10-25
+421|2748|throws 62% of deep targets toward left sideline when blitzed.|2026-10-25
+405|2176|leads division in scramble yards outside right hash.|2026-10-25
+434|2224|completion percentage drops 16 points under interior a-gap pressure.|2026-10-25
+415|3145|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-25
+432|2732|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-25
+418|3035|completion percentage drops 16 points under interior a-gap pressure.|2026-10-25
+411|2034|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-25
+425|2756|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-27
+401|2583|completion percentage drops 16 points under interior a-gap pressure.|2026-10-27
+424|2187|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-27
+418|2251|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-27
+421|2063|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-27
+415|2508|leads division in scramble yards outside right hash.|2026-10-27
+432|3098|leads division in scramble yards outside right hash.|2026-10-27
+426|2616|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-27
+412|2985|throws 62% of deep targets toward left sideline when blitzed.|2026-10-27
+420|2276|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-27
+416|2443|completion percentage drops 16 points under interior a-gap pressure.|2026-10-27
+429|2024|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-27
+427|2676|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-27
+414|2373|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-27
+410|2389|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-27
+437|2311|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-27
+405|3039|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-27
+438|2748|completion percentage drops 16 points under interior a-gap pressure.|2026-10-27
+422|2266|leads division in scramble yards outside right hash.|2026-10-27
+404|2597|throws 62% of deep targets toward left sideline when blitzed.|2026-10-27
+433|2438|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-29
+414|2556|throws 62% of deep targets toward left sideline when blitzed.|2026-10-29
+428|2239|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-29
+408|2775|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-29
+411|2404|completion percentage drops 16 points under interior a-gap pressure.|2026-10-29
+419|2838|completion percentage drops 16 points under interior a-gap pressure.|2026-10-29
+422|2297|throws 62% of deep targets toward left sideline when blitzed.|2026-10-29
+410|3005|completion percentage drops 16 points under interior a-gap pressure.|2026-10-29
+415|2588|completion percentage drops 16 points under interior a-gap pressure.|2026-10-29
+430|2484|throws 62% of deep targets toward left sideline when blitzed.|2026-10-29
+431|2264|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-29
+407|2559|leads division in scramble yards outside right hash.|2026-10-29
+439|2774|leads division in scramble yards outside right hash.|2026-10-29
+426|2024|leads division in scramble yards outside right hash.|2026-10-29
+424|2208|leads division in scramble yards outside right hash.|2026-10-29
+423|2743|throws 62% of deep targets toward left sideline when blitzed.|2026-10-29
+420|3187|throws 62% of deep targets toward left sideline when blitzed.|2026-10-29
+421|2416|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-29
+438|2024|throws 62% of deep targets toward left sideline when blitzed.|2026-10-29
+434|2817|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-29
+409|2914|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-31
+403|2454|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-31
+414|2043|completion percentage drops 16 points under interior a-gap pressure.|2026-10-31
+406|2901|throws 62% of deep targets toward left sideline when blitzed.|2026-10-31
+408|3031|completion percentage drops 16 points under interior a-gap pressure.|2026-10-31
+437|2452|leads division in scramble yards outside right hash.|2026-10-31
+404|2262|completion percentage drops 16 points under interior a-gap pressure.|2026-10-31
+401|2706|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-31
+434|2441|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-31
+430|2284|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-31
+423|2887|completion percentage drops 16 points under interior a-gap pressure.|2026-10-31
+433|2422|leads division in scramble yards outside right hash.|2026-10-31
+410|2192|completion percentage drops 16 points under interior a-gap pressure.|2026-10-31
+439|2353|leads division in scramble yards outside right hash.|2026-10-31
+411|2780|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-31
+417|2776|completion percentage drops 16 points under interior a-gap pressure.|2026-10-31
+413|3121|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-31
+435|3156|wins 29% of double-team reps on 1st-down inside zone runs.|2026-10-31
+429|2804|leads division in scramble yards outside right hash.|2026-10-31
+432|3077|favors bull-rush to inside spin move on 3rd-and-long.|2026-10-31
+425|3005|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-02
+427|2388|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-02
+407|2422|completion percentage drops 16 points under interior a-gap pressure.|2026-11-02
+434|2788|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-02
+409|2148|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-02
+421|2007|throws 62% of deep targets toward left sideline when blitzed.|2026-11-02
+437|2962|throws 62% of deep targets toward left sideline when blitzed.|2026-11-02
+438|2873|leads division in scramble yards outside right hash.|2026-11-02
+413|2189|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-02
+412|2661|throws 62% of deep targets toward left sideline when blitzed.|2026-11-02
+415|2037|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-02
+406|2967|throws 62% of deep targets toward left sideline when blitzed.|2026-11-02
+419|2240|throws 62% of deep targets toward left sideline when blitzed.|2026-11-02
+433|2289|completion percentage drops 16 points under interior a-gap pressure.|2026-11-02
+424|2960|leads division in scramble yards outside right hash.|2026-11-02
+405|2439|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-02
+429|2172|leads division in scramble yards outside right hash.|2026-11-02
+403|2349|throws 62% of deep targets toward left sideline when blitzed.|2026-11-02
+431|3139|throws 62% of deep targets toward left sideline when blitzed.|2026-11-02
+439|3074|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-02
+412|2923|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-04
+404|2863|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-04
+420|3118|leads division in scramble yards outside right hash.|2026-11-04
+415|2450|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-04
+409|3181|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-04
+418|2120|completion percentage drops 16 points under interior a-gap pressure.|2026-11-04
+414|3078|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-04
+429|2898|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-04
+424|2023|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-04
+440|3101|completion percentage drops 16 points under interior a-gap pressure.|2026-11-04
+423|2062|throws 62% of deep targets toward left sideline when blitzed.|2026-11-04
+439|2910|leads division in scramble yards outside right hash.|2026-11-04
+401|2075|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-04
+402|2221|throws 62% of deep targets toward left sideline when blitzed.|2026-11-04
+425|3115|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-04
+406|2990|leads division in scramble yards outside right hash.|2026-11-04
+434|2671|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-04
+426|2002|completion percentage drops 16 points under interior a-gap pressure.|2026-11-04
+413|2920|leads division in scramble yards outside right hash.|2026-11-04
+432|2663|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-04
+432|2626|throws 62% of deep targets toward left sideline when blitzed.|2026-11-06
+434|2987|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-06
+427|2893|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-06
+419|2493|throws 62% of deep targets toward left sideline when blitzed.|2026-11-06
+428|2706|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-06
+410|3014|completion percentage drops 16 points under interior a-gap pressure.|2026-11-06
+423|2743|completion percentage drops 16 points under interior a-gap pressure.|2026-11-06
+430|2313|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-06
+402|2888|leads division in scramble yards outside right hash.|2026-11-06
+403|3101|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-06
+420|2881|completion percentage drops 16 points under interior a-gap pressure.|2026-11-06
+424|2832|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-06
+412|3186|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-06
+404|2787|completion percentage drops 16 points under interior a-gap pressure.|2026-11-06
+408|2001|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-06
+407|3059|leads division in scramble yards outside right hash.|2026-11-06
+422|3002|completion percentage drops 16 points under interior a-gap pressure.|2026-11-06
+436|2691|leads division in scramble yards outside right hash.|2026-11-06
+401|3200|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-06
+438|3154|leads division in scramble yards outside right hash.|2026-11-06
+433|2928|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-08
+429|2304|completion percentage drops 16 points under interior a-gap pressure.|2026-11-08
+435|2855|completion percentage drops 16 points under interior a-gap pressure.|2026-11-08
+422|2924|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-08
+432|2833|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-08
+409|2315|leads division in scramble yards outside right hash.|2026-11-08
+416|2126|throws 62% of deep targets toward left sideline when blitzed.|2026-11-08
+436|2691|leads division in scramble yards outside right hash.|2026-11-08
+402|3156|throws 62% of deep targets toward left sideline when blitzed.|2026-11-08
+415|3081|completion percentage drops 16 points under interior a-gap pressure.|2026-11-08
+401|2647|throws 62% of deep targets toward left sideline when blitzed.|2026-11-08
+408|3044|completion percentage drops 16 points under interior a-gap pressure.|2026-11-08
+405|2294|throws 62% of deep targets toward left sideline when blitzed.|2026-11-08
+426|2729|leads division in scramble yards outside right hash.|2026-11-08
+437|2466|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-08
+438|3103|leads division in scramble yards outside right hash.|2026-11-08
+423|3061|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-08
+434|2093|leads division in scramble yards outside right hash.|2026-11-08
+417|2888|completion percentage drops 16 points under interior a-gap pressure.|2026-11-08
+411|2781|throws 62% of deep targets toward left sideline when blitzed.|2026-11-08
+434|2780|throws 62% of deep targets toward left sideline when blitzed.|2026-11-10
+401|3049|throws 62% of deep targets toward left sideline when blitzed.|2026-11-10
+421|2975|leads division in scramble yards outside right hash.|2026-11-10
+430|2850|throws 62% of deep targets toward left sideline when blitzed.|2026-11-10
+403|2408|leads division in scramble yards outside right hash.|2026-11-10
+432|3081|completion percentage drops 16 points under interior a-gap pressure.|2026-11-10
+427|2628|leads division in scramble yards outside right hash.|2026-11-10
+425|2237|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-10
+412|2003|completion percentage drops 16 points under interior a-gap pressure.|2026-11-10
+433|3097|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-10
+407|2114|completion percentage drops 16 points under interior a-gap pressure.|2026-11-10
+429|2880|throws 62% of deep targets toward left sideline when blitzed.|2026-11-10
+418|2888|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-10
+414|2372|completion percentage drops 16 points under interior a-gap pressure.|2026-11-10
+416|2757|throws 62% of deep targets toward left sideline when blitzed.|2026-11-10
+415|2959|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-10
+419|2891|throws 62% of deep targets toward left sideline when blitzed.|2026-11-10
+437|2630|completion percentage drops 16 points under interior a-gap pressure.|2026-11-10
+405|2201|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-10
+404|2317|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-10
+433|2450|completion percentage drops 16 points under interior a-gap pressure.|2026-11-12
+435|2983|completion percentage drops 16 points under interior a-gap pressure.|2026-11-12
+408|2687|completion percentage drops 16 points under interior a-gap pressure.|2026-11-12
+440|2662|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-12
+429|2742|completion percentage drops 16 points under interior a-gap pressure.|2026-11-12
+436|2263|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-12
+438|2199|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-12
+434|2854|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-12
+401|2809|throws 62% of deep targets toward left sideline when blitzed.|2026-11-12
+439|2565|completion percentage drops 16 points under interior a-gap pressure.|2026-11-12
+432|3184|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-12
+419|2737|completion percentage drops 16 points under interior a-gap pressure.|2026-11-12
+422|2092|throws 62% of deep targets toward left sideline when blitzed.|2026-11-12
+431|2511|leads division in scramble yards outside right hash.|2026-11-12
+410|2477|completion percentage drops 16 points under interior a-gap pressure.|2026-11-12
+417|2992|leads division in scramble yards outside right hash.|2026-11-12
+420|2969|leads division in scramble yards outside right hash.|2026-11-12
+411|2149|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-12
+412|3143|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-12
+428|2593|completion percentage drops 16 points under interior a-gap pressure.|2026-11-12
+409|2290|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-14
+420|2374|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-14
+434|2527|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-14
+406|2721|throws 62% of deep targets toward left sideline when blitzed.|2026-11-14
+432|2118|throws 62% of deep targets toward left sideline when blitzed.|2026-11-14
+412|2383|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-14
+416|3118|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-14
+422|2807|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-14
+411|2278|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-14
+424|2644|completion percentage drops 16 points under interior a-gap pressure.|2026-11-14
+408|2985|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-14
+421|2140|throws 62% of deep targets toward left sideline when blitzed.|2026-11-14
+428|3104|throws 62% of deep targets toward left sideline when blitzed.|2026-11-14
+431|2524|completion percentage drops 16 points under interior a-gap pressure.|2026-11-14
+429|2799|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-14
+415|3096|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-14
+401|2432|throws 62% of deep targets toward left sideline when blitzed.|2026-11-14
+423|2007|throws 62% of deep targets toward left sideline when blitzed.|2026-11-14
+436|2254|leads division in scramble yards outside right hash.|2026-11-14
+410|2798|completion percentage drops 16 points under interior a-gap pressure.|2026-11-14
+439|3090|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-16
+401|2420|leads division in scramble yards outside right hash.|2026-11-16
+405|2038|completion percentage drops 16 points under interior a-gap pressure.|2026-11-16
+418|2154|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-16
+421|2977|completion percentage drops 16 points under interior a-gap pressure.|2026-11-16
+422|2237|throws 62% of deep targets toward left sideline when blitzed.|2026-11-16
+407|3139|completion percentage drops 16 points under interior a-gap pressure.|2026-11-16
+417|2306|completion percentage drops 16 points under interior a-gap pressure.|2026-11-16
+419|2700|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-16
+434|3172|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-16
+423|2031|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-16
+435|2336|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-16
+416|2982|leads division in scramble yards outside right hash.|2026-11-16
+431|3030|completion percentage drops 16 points under interior a-gap pressure.|2026-11-16
+428|2056|throws 62% of deep targets toward left sideline when blitzed.|2026-11-16
+410|2561|throws 62% of deep targets toward left sideline when blitzed.|2026-11-16
+437|2965|throws 62% of deep targets toward left sideline when blitzed.|2026-11-16
+438|2360|completion percentage drops 16 points under interior a-gap pressure.|2026-11-16
+427|2687|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-16
+440|2393|throws 62% of deep targets toward left sideline when blitzed.|2026-11-16
+418|2972|leads division in scramble yards outside right hash.|2026-11-18
+436|3005|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-18
+401|2315|completion percentage drops 16 points under interior a-gap pressure.|2026-11-18
+402|2630|throws 62% of deep targets toward left sideline when blitzed.|2026-11-18
+431|2414|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-18
+420|2021|leads division in scramble yards outside right hash.|2026-11-18
+430|3133|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-18
+411|2802|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-18
+426|2631|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-18
+407|2430|leads division in scramble yards outside right hash.|2026-11-18
+422|2335|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-18
+413|2211|throws 62% of deep targets toward left sideline when blitzed.|2026-11-18
+440|3014|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-18
+425|2473|throws 62% of deep targets toward left sideline when blitzed.|2026-11-18
+403|2275|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-18
+437|2189|completion percentage drops 16 points under interior a-gap pressure.|2026-11-18
+439|2171|throws 62% of deep targets toward left sideline when blitzed.|2026-11-18
+409|2861|leads division in scramble yards outside right hash.|2026-11-18
+423|2673|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-18
+414|2462|throws 62% of deep targets toward left sideline when blitzed.|2026-11-18
+418|3120|leads division in scramble yards outside right hash.|2026-11-20
+419|2789|completion percentage drops 16 points under interior a-gap pressure.|2026-11-20
+405|2334|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-20
+406|2519|throws 62% of deep targets toward left sideline when blitzed.|2026-11-20
+411|2122|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-20
+429|2393|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-20
+404|2252|throws 62% of deep targets toward left sideline when blitzed.|2026-11-20
+413|2458|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-20
+409|2454|leads division in scramble yards outside right hash.|2026-11-20
+436|2048|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-20
+415|2577|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-20
+425|2755|completion percentage drops 16 points under interior a-gap pressure.|2026-11-20
+403|2022|throws 62% of deep targets toward left sideline when blitzed.|2026-11-20
+412|2691|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-20
+426|3010|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-20
+433|2749|leads division in scramble yards outside right hash.|2026-11-20
+408|2138|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-20
+401|2235|throws 62% of deep targets toward left sideline when blitzed.|2026-11-20
+414|2418|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-20
+420|2118|completion percentage drops 16 points under interior a-gap pressure.|2026-11-20
+433|2655|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-22
+431|3086|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-22
+405|3037|completion percentage drops 16 points under interior a-gap pressure.|2026-11-22
+440|2195|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-22
+406|2053|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-22
+410|2397|throws 62% of deep targets toward left sideline when blitzed.|2026-11-22
+428|2467|throws 62% of deep targets toward left sideline when blitzed.|2026-11-22
+437|2452|throws 62% of deep targets toward left sideline when blitzed.|2026-11-22
+424|3173|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-22
+439|2296|leads division in scramble yards outside right hash.|2026-11-22
+436|2814|throws 62% of deep targets toward left sideline when blitzed.|2026-11-22
+413|2935|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-22
+423|2816|completion percentage drops 16 points under interior a-gap pressure.|2026-11-22
+432|2709|leads division in scramble yards outside right hash.|2026-11-22
+418|3159|throws 62% of deep targets toward left sideline when blitzed.|2026-11-22
+409|2580|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-22
+412|2537|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-22
+415|2828|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-22
+422|3197|completion percentage drops 16 points under interior a-gap pressure.|2026-11-22
+408|2400|completion percentage drops 16 points under interior a-gap pressure.|2026-11-22
+427|3048|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-24
+419|2472|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-24
+422|2432|throws 62% of deep targets toward left sideline when blitzed.|2026-11-24
+409|2476|completion percentage drops 16 points under interior a-gap pressure.|2026-11-24
+421|2431|throws 62% of deep targets toward left sideline when blitzed.|2026-11-24
+402|2098|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-24
+434|2640|throws 62% of deep targets toward left sideline when blitzed.|2026-11-24
+439|2526|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-24
+405|2369|leads division in scramble yards outside right hash.|2026-11-24
+425|2135|completion percentage drops 16 points under interior a-gap pressure.|2026-11-24
+404|2628|leads division in scramble yards outside right hash.|2026-11-24
+440|2193|leads division in scramble yards outside right hash.|2026-11-24
+437|2375|leads division in scramble yards outside right hash.|2026-11-24
+426|2827|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-24
+432|2896|throws 62% of deep targets toward left sideline when blitzed.|2026-11-24
+436|2599|throws 62% of deep targets toward left sideline when blitzed.|2026-11-24
+418|2300|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-24
+429|3023|throws 62% of deep targets toward left sideline when blitzed.|2026-11-24
+410|2483|throws 62% of deep targets toward left sideline when blitzed.|2026-11-24
+420|2387|throws 62% of deep targets toward left sideline when blitzed.|2026-11-24
+428|2796|throws 62% of deep targets toward left sideline when blitzed.|2026-11-26
+417|3091|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-26
+433|2265|leads division in scramble yards outside right hash.|2026-11-26
+412|2479|throws 62% of deep targets toward left sideline when blitzed.|2026-11-26
+401|2543|throws 62% of deep targets toward left sideline when blitzed.|2026-11-26
+438|2729|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-26
+440|2060|leads division in scramble yards outside right hash.|2026-11-26
+435|2429|leads division in scramble yards outside right hash.|2026-11-26
+432|3106|leads division in scramble yards outside right hash.|2026-11-26
+422|2110|throws 62% of deep targets toward left sideline when blitzed.|2026-11-26
+406|3117|throws 62% of deep targets toward left sideline when blitzed.|2026-11-26
+407|2577|throws 62% of deep targets toward left sideline when blitzed.|2026-11-26
+409|2269|leads division in scramble yards outside right hash.|2026-11-26
+416|3153|throws 62% of deep targets toward left sideline when blitzed.|2026-11-26
+403|2908|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-26
+405|2445|leads division in scramble yards outside right hash.|2026-11-26
+434|3116|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-26
+419|2354|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-26
+437|2064|completion percentage drops 16 points under interior a-gap pressure.|2026-11-26
+408|2969|leads division in scramble yards outside right hash.|2026-11-26
+404|2111|completion percentage drops 16 points under interior a-gap pressure.|2026-11-28
+423|3009|leads division in scramble yards outside right hash.|2026-11-28
+427|3125|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-28
+402|2513|completion percentage drops 16 points under interior a-gap pressure.|2026-11-28
+439|2346|throws 62% of deep targets toward left sideline when blitzed.|2026-11-28
+403|2805|completion percentage drops 16 points under interior a-gap pressure.|2026-11-28
+418|3033|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-28
+414|2397|completion percentage drops 16 points under interior a-gap pressure.|2026-11-28
+408|2474|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-28
+407|2222|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-28
+411|2257|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-28
+429|2497|completion percentage drops 16 points under interior a-gap pressure.|2026-11-28
+412|2885|throws 62% of deep targets toward left sideline when blitzed.|2026-11-28
+438|2837|leads division in scramble yards outside right hash.|2026-11-28
+419|2402|leads division in scramble yards outside right hash.|2026-11-28
+401|2188|completion percentage drops 16 points under interior a-gap pressure.|2026-11-28
+428|2411|leads division in scramble yards outside right hash.|2026-11-28
+409|2043|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-28
+417|2887|leads division in scramble yards outside right hash.|2026-11-28
+405|2696|leads division in scramble yards outside right hash.|2026-11-28
+419|3115|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-30
+413|2200|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-30
+404|2927|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-30
+430|3106|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-30
+409|2742|completion percentage drops 16 points under interior a-gap pressure.|2026-11-30
+439|2736|completion percentage drops 16 points under interior a-gap pressure.|2026-11-30
+410|2983|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-30
+432|2243|completion percentage drops 16 points under interior a-gap pressure.|2026-11-30
+435|2565|throws 62% of deep targets toward left sideline when blitzed.|2026-11-30
+434|2114|completion percentage drops 16 points under interior a-gap pressure.|2026-11-30
+438|2786|throws 62% of deep targets toward left sideline when blitzed.|2026-11-30
+408|3133|favors bull-rush to inside spin move on 3rd-and-long.|2026-11-30
+402|2502|leads division in scramble yards outside right hash.|2026-11-30
+418|2726|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-30
+415|2763|completion percentage drops 16 points under interior a-gap pressure.|2026-11-30
+406|2292|leads division in scramble yards outside right hash.|2026-11-30
+440|2344|throws 62% of deep targets toward left sideline when blitzed.|2026-11-30
+425|2752|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-30
+424|3136|wins 29% of double-team reps on 1st-down inside zone runs.|2026-11-30
+403|2340|throws 62% of deep targets toward left sideline when blitzed.|2026-11-30

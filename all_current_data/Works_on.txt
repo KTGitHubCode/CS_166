@@ -6,3 +6,1511 @@
 601|1042|Post-op aquatic therapy; progressive loading|FALSE|2026-11-10
 605|1014|Core stabilization & soft-tissue massage|TRUE|2026-11-25
 606|1020|Isometric neck strengthening; cleared for practice|TRUE|2026-11-25
+601|1071|post-op immobilization & swelling control|FALSE|2026-11-01
+602|1072|non-weight-bearing aquatic gait therapy|FALSE|2026-11-02
+603|1073|early isometric range-of-motion progression|FALSE|2026-11-03
+604|1074|post-op immobilization & swelling control|FALSE|2026-11-04
+605|1075|non-weight-bearing aquatic gait therapy|FALSE|2026-11-05
+606|1076|early isometric range-of-motion progression|FALSE|2026-11-06
+607|1077|post-op immobilization & swelling control|FALSE|2026-11-07
+608|1078|non-weight-bearing aquatic gait therapy|FALSE|2026-11-08
+615|1066|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-16
+602|1003|post-practice cryotherapy & recovery protocol|TRUE|2026-07-16
+622|1048|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-16
+609|1017|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-16
+616|1052|post-practice cryotherapy & recovery protocol|TRUE|2026-07-16
+601|1070|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-16
+650|1001|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-16
+623|1028|post-practice cryotherapy & recovery protocol|TRUE|2026-07-16
+625|1056|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-16
+621|1002|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-16
+640|1040|core stability & hip mobility session; cleared|TRUE|2026-07-16
+627|1071|post-op immobilization & swelling control|FALSE|2026-07-16
+649|1067|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-16
+605|1001|post-practice cryotherapy & recovery protocol|TRUE|2026-07-16
+626|1041|post-practice cryotherapy & recovery protocol|TRUE|2026-07-16
+632|1064|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-16
+639|1003|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-16
+618|1032|post-practice cryotherapy & recovery protocol|TRUE|2026-07-16
+641|1041|core stability & hip mobility session; cleared|TRUE|2026-07-16
+610|1075|early isometric range-of-motion progression|FALSE|2026-07-16
+631|1018|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-18
+617|1057|core stability & hip mobility session; cleared|TRUE|2026-07-18
+620|1055|core stability & hip mobility session; cleared|TRUE|2026-07-18
+636|1011|core stability & hip mobility session; cleared|TRUE|2026-07-18
+605|1076|post-op immobilization & swelling control|FALSE|2026-07-18
+614|1025|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-18
+609|1023|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-18
+612|1054|core stability & hip mobility session; cleared|TRUE|2026-07-18
+607|1030|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-18
+637|1040|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-18
+623|1066|post-practice cryotherapy & recovery protocol|TRUE|2026-07-18
+601|1016|core stability & hip mobility session; cleared|TRUE|2026-07-18
+622|1018|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-18
+641|1052|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-18
+650|1060|core stability & hip mobility session; cleared|TRUE|2026-07-18
+613|1022|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-18
+606|1015|post-practice cryotherapy & recovery protocol|TRUE|2026-07-18
+611|1023|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-18
+633|1025|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-18
+642|1056|post-practice cryotherapy & recovery protocol|TRUE|2026-07-18
+642|1050|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-20
+650|1035|early isometric range-of-motion progression|FALSE|2026-07-20
+635|1005|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-20
+622|1030|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-20
+643|1021|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-20
+621|1033|post-practice cryotherapy & recovery protocol|TRUE|2026-07-20
+620|1057|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-20
+647|1037|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-20
+624|1008|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-20
+632|1056|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-20
+603|1019|core stability & hip mobility session; cleared|TRUE|2026-07-20
+615|1006|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-20
+640|1072|post-op immobilization & swelling control|FALSE|2026-07-20
+638|1036|post-op immobilization & swelling control|FALSE|2026-07-20
+646|1076|post-op immobilization & swelling control|FALSE|2026-07-20
+637|1062|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-20
+639|1018|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-20
+604|1049|core stability & hip mobility session; cleared|TRUE|2026-07-20
+608|1026|post-practice cryotherapy & recovery protocol|TRUE|2026-07-20
+607|1027|post-practice cryotherapy & recovery protocol|TRUE|2026-07-20
+623|1004|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-22
+612|1075|post-op immobilization & swelling control|FALSE|2026-07-22
+650|1047|core stability & hip mobility session; cleared|TRUE|2026-07-22
+628|1006|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-22
+642|1035|post-op immobilization & swelling control|FALSE|2026-07-22
+611|1056|core stability & hip mobility session; cleared|TRUE|2026-07-22
+618|1009|core stability & hip mobility session; cleared|TRUE|2026-07-22
+604|1002|core stability & hip mobility session; cleared|TRUE|2026-07-22
+649|1076|early isometric range-of-motion progression|FALSE|2026-07-22
+621|1035|post-op immobilization & swelling control|FALSE|2026-07-22
+625|1072|non-weight-bearing aquatic gait therapy|FALSE|2026-07-22
+645|1078|post-op immobilization & swelling control|FALSE|2026-07-22
+638|1027|post-practice cryotherapy & recovery protocol|TRUE|2026-07-22
+608|1043|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-22
+615|1001|post-practice cryotherapy & recovery protocol|TRUE|2026-07-22
+610|1012|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-22
+647|1067|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-22
+630|1034|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-22
+629|1059|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-22
+602|1077|early isometric range-of-motion progression|FALSE|2026-07-22
+632|1054|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-24
+619|1046|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-24
+644|1020|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-24
+642|1069|post-practice cryotherapy & recovery protocol|TRUE|2026-07-24
+636|1046|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-24
+645|1048|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-24
+627|1063|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-24
+612|1056|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-24
+625|1066|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-24
+607|1007|early isometric range-of-motion progression|FALSE|2026-07-24
+623|1043|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-24
+626|1051|core stability & hip mobility session; cleared|TRUE|2026-07-24
+601|1067|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-24
+641|1036|non-weight-bearing aquatic gait therapy|FALSE|2026-07-24
+648|1036|non-weight-bearing aquatic gait therapy|FALSE|2026-07-24
+622|1022|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-24
+634|1048|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-24
+646|1054|post-practice cryotherapy & recovery protocol|TRUE|2026-07-24
+610|1040|post-practice cryotherapy & recovery protocol|TRUE|2026-07-24
+603|1011|post-practice cryotherapy & recovery protocol|TRUE|2026-07-24
+627|1054|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-26
+604|1040|post-practice cryotherapy & recovery protocol|TRUE|2026-07-26
+614|1071|non-weight-bearing aquatic gait therapy|FALSE|2026-07-26
+628|1047|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-26
+650|1073|non-weight-bearing aquatic gait therapy|FALSE|2026-07-26
+615|1023|core stability & hip mobility session; cleared|TRUE|2026-07-26
+603|1065|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-26
+610|1036|early isometric range-of-motion progression|FALSE|2026-07-26
+611|1039|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-26
+631|1008|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-26
+606|1015|core stability & hip mobility session; cleared|TRUE|2026-07-26
+630|1016|post-practice cryotherapy & recovery protocol|TRUE|2026-07-26
+617|1066|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-26
+640|1066|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-26
+637|1008|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-26
+601|1004|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-26
+641|1018|post-practice cryotherapy & recovery protocol|TRUE|2026-07-26
+626|1073|non-weight-bearing aquatic gait therapy|FALSE|2026-07-26
+618|1045|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-26
+639|1058|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-26
+646|1029|core stability & hip mobility session; cleared|TRUE|2026-07-28
+616|1076|early isometric range-of-motion progression|FALSE|2026-07-28
+625|1042|non-weight-bearing aquatic gait therapy|FALSE|2026-07-28
+607|1060|post-practice cryotherapy & recovery protocol|TRUE|2026-07-28
+635|1011|post-practice cryotherapy & recovery protocol|TRUE|2026-07-28
+643|1044|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-28
+626|1052|post-practice cryotherapy & recovery protocol|TRUE|2026-07-28
+628|1031|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-28
+620|1026|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-28
+606|1057|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-28
+603|1014|core stability & hip mobility session; cleared|TRUE|2026-07-28
+624|1013|post-practice cryotherapy & recovery protocol|TRUE|2026-07-28
+629|1062|post-practice cryotherapy & recovery protocol|TRUE|2026-07-28
+644|1025|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-28
+645|1051|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-28
+605|1025|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-28
+638|1030|post-practice cryotherapy & recovery protocol|TRUE|2026-07-28
+649|1071|early isometric range-of-motion progression|FALSE|2026-07-28
+608|1016|post-practice cryotherapy & recovery protocol|TRUE|2026-07-28
+640|1030|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-28
+610|1053|core stability & hip mobility session; cleared|TRUE|2026-07-30
+640|1050|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-30
+608|1010|core stability & hip mobility session; cleared|TRUE|2026-07-30
+649|1031|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-30
+617|1019|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-30
+644|1048|post-practice cryotherapy & recovery protocol|TRUE|2026-07-30
+627|1060|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-30
+645|1035|early isometric range-of-motion progression|FALSE|2026-07-30
+615|1002|post-practice cryotherapy & recovery protocol|TRUE|2026-07-30
+643|1003|core stability & hip mobility session; cleared|TRUE|2026-07-30
+638|1025|core stability & hip mobility session; cleared|TRUE|2026-07-30
+611|1013|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-30
+601|1051|post-practice cryotherapy & recovery protocol|TRUE|2026-07-30
+605|1045|soft-tissue myofascial release; cleared for practice|TRUE|2026-07-30
+609|1007|non-weight-bearing aquatic gait therapy|FALSE|2026-07-30
+621|1021|dynamic warm-up & ankle taping; full clearance|TRUE|2026-07-30
+602|1069|core stability & hip mobility session; cleared|TRUE|2026-07-30
+619|1055|core stability & hip mobility session; cleared|TRUE|2026-07-30
+642|1071|early isometric range-of-motion progression|FALSE|2026-07-30
+633|1073|post-op immobilization & swelling control|FALSE|2026-07-30
+610|1033|post-practice cryotherapy & recovery protocol|TRUE|2026-08-01
+603|1064|post-practice cryotherapy & recovery protocol|TRUE|2026-08-01
+611|1061|post-practice cryotherapy & recovery protocol|TRUE|2026-08-01
+648|1018|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-01
+602|1075|non-weight-bearing aquatic gait therapy|FALSE|2026-08-01
+646|1038|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-01
+629|1069|core stability & hip mobility session; cleared|TRUE|2026-08-01
+634|1040|core stability & hip mobility session; cleared|TRUE|2026-08-01
+645|1032|post-practice cryotherapy & recovery protocol|TRUE|2026-08-01
+635|1035|early isometric range-of-motion progression|FALSE|2026-08-01
+618|1016|core stability & hip mobility session; cleared|TRUE|2026-08-01
+647|1004|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-01
+628|1021|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-01
+607|1012|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-01
+636|1026|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-01
+612|1007|post-op immobilization & swelling control|FALSE|2026-08-01
+623|1037|post-practice cryotherapy & recovery protocol|TRUE|2026-08-01
+642|1001|core stability & hip mobility session; cleared|TRUE|2026-08-01
+613|1007|early isometric range-of-motion progression|FALSE|2026-08-01
+617|1026|core stability & hip mobility session; cleared|TRUE|2026-08-01
+628|1033|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-03
+611|1062|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-03
+609|1061|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-03
+618|1021|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-03
+626|1037|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-03
+640|1077|non-weight-bearing aquatic gait therapy|FALSE|2026-08-03
+631|1069|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-03
+636|1040|post-practice cryotherapy & recovery protocol|TRUE|2026-08-03
+642|1029|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-03
+647|1058|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-03
+608|1044|core stability & hip mobility session; cleared|TRUE|2026-08-03
+649|1051|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-03
+629|1006|post-practice cryotherapy & recovery protocol|TRUE|2026-08-03
+614|1005|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-03
+639|1010|core stability & hip mobility session; cleared|TRUE|2026-08-03
+612|1068|core stability & hip mobility session; cleared|TRUE|2026-08-03
+604|1013|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-03
+610|1010|post-practice cryotherapy & recovery protocol|TRUE|2026-08-03
+641|1062|post-practice cryotherapy & recovery protocol|TRUE|2026-08-03
+632|1035|non-weight-bearing aquatic gait therapy|FALSE|2026-08-03
+608|1057|core stability & hip mobility session; cleared|TRUE|2026-08-05
+633|1020|core stability & hip mobility session; cleared|TRUE|2026-08-05
+601|1075|post-op immobilization & swelling control|FALSE|2026-08-05
+628|1010|post-practice cryotherapy & recovery protocol|TRUE|2026-08-05
+641|1013|post-practice cryotherapy & recovery protocol|TRUE|2026-08-05
+645|1037|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-05
+620|1078|early isometric range-of-motion progression|FALSE|2026-08-05
+634|1001|post-practice cryotherapy & recovery protocol|TRUE|2026-08-05
+621|1042|non-weight-bearing aquatic gait therapy|FALSE|2026-08-05
+636|1073|post-op immobilization & swelling control|FALSE|2026-08-05
+649|1004|post-practice cryotherapy & recovery protocol|TRUE|2026-08-05
+616|1006|core stability & hip mobility session; cleared|TRUE|2026-08-05
+639|1013|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-05
+631|1021|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-05
+642|1011|core stability & hip mobility session; cleared|TRUE|2026-08-05
+629|1018|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-05
+619|1059|post-practice cryotherapy & recovery protocol|TRUE|2026-08-05
+617|1052|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-05
+607|1036|early isometric range-of-motion progression|FALSE|2026-08-05
+630|1001|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-05
+601|1029|post-practice cryotherapy & recovery protocol|TRUE|2026-08-07
+638|1006|core stability & hip mobility session; cleared|TRUE|2026-08-07
+639|1015|core stability & hip mobility session; cleared|TRUE|2026-08-07
+629|1065|core stability & hip mobility session; cleared|TRUE|2026-08-07
+627|1069|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-07
+634|1066|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-07
+612|1037|post-practice cryotherapy & recovery protocol|TRUE|2026-08-07
+643|1038|core stability & hip mobility session; cleared|TRUE|2026-08-07
+603|1058|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-07
+624|1014|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-07
+602|1001|post-practice cryotherapy & recovery protocol|TRUE|2026-08-07
+609|1065|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-07
+650|1028|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-07
+648|1019|core stability & hip mobility session; cleared|TRUE|2026-08-07
+649|1010|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-07
+604|1023|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-07
+607|1032|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-07
+628|1034|core stability & hip mobility session; cleared|TRUE|2026-08-07
+622|1021|post-practice cryotherapy & recovery protocol|TRUE|2026-08-07
+640|1020|core stability & hip mobility session; cleared|TRUE|2026-08-07
+606|1054|post-practice cryotherapy & recovery protocol|TRUE|2026-08-09
+619|1075|non-weight-bearing aquatic gait therapy|FALSE|2026-08-09
+615|1056|core stability & hip mobility session; cleared|TRUE|2026-08-09
+633|1016|post-practice cryotherapy & recovery protocol|TRUE|2026-08-09
+623|1021|core stability & hip mobility session; cleared|TRUE|2026-08-09
+620|1060|core stability & hip mobility session; cleared|TRUE|2026-08-09
+646|1067|post-practice cryotherapy & recovery protocol|TRUE|2026-08-09
+613|1021|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-09
+625|1012|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-09
+622|1044|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-09
+634|1059|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-09
+610|1034|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-09
+639|1077|non-weight-bearing aquatic gait therapy|FALSE|2026-08-09
+648|1073|early isometric range-of-motion progression|FALSE|2026-08-09
+617|1057|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-09
+602|1012|post-practice cryotherapy & recovery protocol|TRUE|2026-08-09
+638|1068|post-practice cryotherapy & recovery protocol|TRUE|2026-08-09
+631|1033|post-practice cryotherapy & recovery protocol|TRUE|2026-08-09
+640|1020|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-09
+637|1029|post-practice cryotherapy & recovery protocol|TRUE|2026-08-09
+649|1067|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-11
+644|1068|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-11
+639|1034|core stability & hip mobility session; cleared|TRUE|2026-08-11
+622|1024|core stability & hip mobility session; cleared|TRUE|2026-08-11
+647|1035|non-weight-bearing aquatic gait therapy|FALSE|2026-08-11
+632|1029|post-practice cryotherapy & recovery protocol|TRUE|2026-08-11
+603|1019|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-11
+631|1074|non-weight-bearing aquatic gait therapy|FALSE|2026-08-11
+645|1014|post-practice cryotherapy & recovery protocol|TRUE|2026-08-11
+646|1048|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-11
+602|1014|post-practice cryotherapy & recovery protocol|TRUE|2026-08-11
+626|1010|core stability & hip mobility session; cleared|TRUE|2026-08-11
+641|1029|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-11
+642|1066|core stability & hip mobility session; cleared|TRUE|2026-08-11
+627|1045|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-11
+640|1042|post-op immobilization & swelling control|FALSE|2026-08-11
+648|1041|post-practice cryotherapy & recovery protocol|TRUE|2026-08-11
+620|1034|post-practice cryotherapy & recovery protocol|TRUE|2026-08-11
+609|1070|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-11
+633|1025|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-11
+607|1021|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-13
+636|1005|core stability & hip mobility session; cleared|TRUE|2026-08-13
+641|1026|core stability & hip mobility session; cleared|TRUE|2026-08-13
+601|1054|post-practice cryotherapy & recovery protocol|TRUE|2026-08-13
+642|1062|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-13
+614|1066|core stability & hip mobility session; cleared|TRUE|2026-08-13
+609|1067|core stability & hip mobility session; cleared|TRUE|2026-08-13
+634|1069|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-13
+619|1051|post-practice cryotherapy & recovery protocol|TRUE|2026-08-13
+623|1022|core stability & hip mobility session; cleared|TRUE|2026-08-13
+632|1035|early isometric range-of-motion progression|FALSE|2026-08-13
+617|1032|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-13
+604|1057|core stability & hip mobility session; cleared|TRUE|2026-08-13
+631|1035|early isometric range-of-motion progression|FALSE|2026-08-13
+650|1022|post-practice cryotherapy & recovery protocol|TRUE|2026-08-13
+603|1033|post-practice cryotherapy & recovery protocol|TRUE|2026-08-13
+630|1044|post-practice cryotherapy & recovery protocol|TRUE|2026-08-13
+610|1030|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-13
+646|1075|post-op immobilization & swelling control|FALSE|2026-08-13
+644|1003|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-13
+640|1005|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-15
+609|1048|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-15
+622|1059|core stability & hip mobility session; cleared|TRUE|2026-08-15
+635|1003|core stability & hip mobility session; cleared|TRUE|2026-08-15
+630|1070|post-practice cryotherapy & recovery protocol|TRUE|2026-08-15
+626|1031|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-15
+639|1041|core stability & hip mobility session; cleared|TRUE|2026-08-15
+608|1008|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-15
+632|1027|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-15
+644|1065|post-practice cryotherapy & recovery protocol|TRUE|2026-08-15
+649|1005|core stability & hip mobility session; cleared|TRUE|2026-08-15
+633|1026|post-practice cryotherapy & recovery protocol|TRUE|2026-08-15
+619|1065|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-15
+607|1078|post-op immobilization & swelling control|FALSE|2026-08-15
+631|1023|core stability & hip mobility session; cleared|TRUE|2026-08-15
+605|1055|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-15
+610|1047|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-15
+638|1033|core stability & hip mobility session; cleared|TRUE|2026-08-15
+637|1027|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-15
+646|1052|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-15
+639|1002|post-practice cryotherapy & recovery protocol|TRUE|2026-08-17
+606|1061|post-practice cryotherapy & recovery protocol|TRUE|2026-08-17
+648|1004|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-17
+617|1020|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-17
+632|1059|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-17
+647|1011|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-17
+636|1027|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-17
+603|1014|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-17
+630|1048|core stability & hip mobility session; cleared|TRUE|2026-08-17
+619|1024|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-17
+621|1017|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-17
+643|1029|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-17
+628|1062|post-practice cryotherapy & recovery protocol|TRUE|2026-08-17
+605|1063|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-17
+629|1066|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-17
+649|1076|non-weight-bearing aquatic gait therapy|FALSE|2026-08-17
+610|1047|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-17
+634|1067|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-17
+623|1054|post-practice cryotherapy & recovery protocol|TRUE|2026-08-17
+616|1063|core stability & hip mobility session; cleared|TRUE|2026-08-17
+616|1078|non-weight-bearing aquatic gait therapy|FALSE|2026-08-19
+624|1056|core stability & hip mobility session; cleared|TRUE|2026-08-19
+614|1001|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-19
+628|1030|post-practice cryotherapy & recovery protocol|TRUE|2026-08-19
+644|1030|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-19
+621|1058|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-19
+647|1045|post-practice cryotherapy & recovery protocol|TRUE|2026-08-19
+605|1045|core stability & hip mobility session; cleared|TRUE|2026-08-19
+612|1076|non-weight-bearing aquatic gait therapy|FALSE|2026-08-19
+619|1056|core stability & hip mobility session; cleared|TRUE|2026-08-19
+635|1006|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-19
+650|1050|post-practice cryotherapy & recovery protocol|TRUE|2026-08-19
+625|1063|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-19
+601|1056|post-practice cryotherapy & recovery protocol|TRUE|2026-08-19
+610|1062|post-practice cryotherapy & recovery protocol|TRUE|2026-08-19
+613|1041|post-practice cryotherapy & recovery protocol|TRUE|2026-08-19
+642|1021|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-19
+606|1041|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-19
+626|1003|post-practice cryotherapy & recovery protocol|TRUE|2026-08-19
+640|1041|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-19
+633|1066|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-21
+632|1048|post-practice cryotherapy & recovery protocol|TRUE|2026-08-21
+644|1001|post-practice cryotherapy & recovery protocol|TRUE|2026-08-21
+609|1043|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-21
+634|1039|core stability & hip mobility session; cleared|TRUE|2026-08-21
+630|1076|post-op immobilization & swelling control|FALSE|2026-08-21
+645|1028|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-21
+642|1076|post-op immobilization & swelling control|FALSE|2026-08-21
+615|1068|post-practice cryotherapy & recovery protocol|TRUE|2026-08-21
+612|1053|post-practice cryotherapy & recovery protocol|TRUE|2026-08-21
+614|1048|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-21
+604|1038|core stability & hip mobility session; cleared|TRUE|2026-08-21
+631|1076|non-weight-bearing aquatic gait therapy|FALSE|2026-08-21
+602|1060|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-21
+621|1011|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-21
+622|1037|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-21
+607|1076|post-op immobilization & swelling control|FALSE|2026-08-21
+617|1057|post-practice cryotherapy & recovery protocol|TRUE|2026-08-21
+624|1066|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-21
+618|1039|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-21
+645|1016|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-23
+622|1048|post-practice cryotherapy & recovery protocol|TRUE|2026-08-23
+629|1027|core stability & hip mobility session; cleared|TRUE|2026-08-23
+634|1030|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-23
+649|1058|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-23
+617|1043|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-23
+620|1068|core stability & hip mobility session; cleared|TRUE|2026-08-23
+631|1072|post-op immobilization & swelling control|FALSE|2026-08-23
+611|1023|post-practice cryotherapy & recovery protocol|TRUE|2026-08-23
+642|1017|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-23
+640|1034|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-23
+630|1056|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-23
+644|1060|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-23
+623|1039|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-23
+616|1039|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-23
+610|1050|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-23
+626|1057|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-23
+643|1057|core stability & hip mobility session; cleared|TRUE|2026-08-23
+612|1076|early isometric range-of-motion progression|FALSE|2026-08-23
+603|1067|core stability & hip mobility session; cleared|TRUE|2026-08-23
+602|1001|core stability & hip mobility session; cleared|TRUE|2026-08-25
+618|1071|post-op immobilization & swelling control|FALSE|2026-08-25
+635|1053|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-25
+627|1025|core stability & hip mobility session; cleared|TRUE|2026-08-25
+649|1076|non-weight-bearing aquatic gait therapy|FALSE|2026-08-25
+626|1051|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-25
+645|1066|core stability & hip mobility session; cleared|TRUE|2026-08-25
+633|1010|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-25
+640|1052|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-25
+604|1057|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-25
+620|1067|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-25
+619|1013|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-25
+643|1008|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-25
+621|1058|post-practice cryotherapy & recovery protocol|TRUE|2026-08-25
+606|1072|post-op immobilization & swelling control|FALSE|2026-08-25
+622|1053|core stability & hip mobility session; cleared|TRUE|2026-08-25
+611|1056|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-25
+608|1013|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-25
+615|1041|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-25
+623|1003|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-25
+639|1056|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-27
+606|1039|post-practice cryotherapy & recovery protocol|TRUE|2026-08-27
+623|1075|non-weight-bearing aquatic gait therapy|FALSE|2026-08-27
+643|1019|post-practice cryotherapy & recovery protocol|TRUE|2026-08-27
+646|1006|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-27
+650|1042|post-op immobilization & swelling control|FALSE|2026-08-27
+604|1056|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-27
+632|1051|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-27
+638|1021|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-27
+617|1044|post-practice cryotherapy & recovery protocol|TRUE|2026-08-27
+631|1039|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-27
+629|1040|core stability & hip mobility session; cleared|TRUE|2026-08-27
+624|1032|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-27
+641|1039|core stability & hip mobility session; cleared|TRUE|2026-08-27
+626|1012|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-27
+602|1046|core stability & hip mobility session; cleared|TRUE|2026-08-27
+628|1014|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-27
+614|1062|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-27
+636|1028|core stability & hip mobility session; cleared|TRUE|2026-08-27
+637|1049|core stability & hip mobility session; cleared|TRUE|2026-08-27
+617|1027|post-practice cryotherapy & recovery protocol|TRUE|2026-08-29
+645|1066|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-29
+626|1029|post-practice cryotherapy & recovery protocol|TRUE|2026-08-29
+620|1028|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-29
+644|1014|post-practice cryotherapy & recovery protocol|TRUE|2026-08-29
+648|1056|core stability & hip mobility session; cleared|TRUE|2026-08-29
+642|1036|early isometric range-of-motion progression|FALSE|2026-08-29
+624|1028|core stability & hip mobility session; cleared|TRUE|2026-08-29
+606|1051|post-practice cryotherapy & recovery protocol|TRUE|2026-08-29
+631|1033|core stability & hip mobility session; cleared|TRUE|2026-08-29
+623|1019|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-29
+608|1078|non-weight-bearing aquatic gait therapy|FALSE|2026-08-29
+638|1031|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-29
+625|1028|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-29
+612|1049|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-29
+616|1070|core stability & hip mobility session; cleared|TRUE|2026-08-29
+610|1036|early isometric range-of-motion progression|FALSE|2026-08-29
+615|1064|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-29
+632|1041|core stability & hip mobility session; cleared|TRUE|2026-08-29
+650|1072|post-op immobilization & swelling control|FALSE|2026-08-29
+622|1038|core stability & hip mobility session; cleared|TRUE|2026-08-31
+615|1026|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-31
+625|1022|post-practice cryotherapy & recovery protocol|TRUE|2026-08-31
+627|1046|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-31
+650|1044|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-31
+606|1049|core stability & hip mobility session; cleared|TRUE|2026-08-31
+608|1071|non-weight-bearing aquatic gait therapy|FALSE|2026-08-31
+638|1074|post-op immobilization & swelling control|FALSE|2026-08-31
+611|1001|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-31
+645|1074|non-weight-bearing aquatic gait therapy|FALSE|2026-08-31
+619|1075|non-weight-bearing aquatic gait therapy|FALSE|2026-08-31
+632|1062|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-31
+614|1005|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-31
+649|1053|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-31
+641|1068|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-31
+612|1039|dynamic warm-up & ankle taping; full clearance|TRUE|2026-08-31
+617|1046|post-practice cryotherapy & recovery protocol|TRUE|2026-08-31
+602|1039|post-practice cryotherapy & recovery protocol|TRUE|2026-08-31
+639|1029|soft-tissue myofascial release; cleared for practice|TRUE|2026-08-31
+643|1010|core stability & hip mobility session; cleared|TRUE|2026-08-31
+647|1067|core stability & hip mobility session; cleared|TRUE|2026-09-02
+637|1041|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-02
+627|1056|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-02
+638|1034|core stability & hip mobility session; cleared|TRUE|2026-09-02
+618|1043|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-02
+608|1056|core stability & hip mobility session; cleared|TRUE|2026-09-02
+626|1049|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-02
+621|1065|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-02
+635|1010|core stability & hip mobility session; cleared|TRUE|2026-09-02
+650|1068|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-02
+639|1025|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-02
+620|1017|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-02
+628|1052|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-02
+633|1031|core stability & hip mobility session; cleared|TRUE|2026-09-02
+612|1016|core stability & hip mobility session; cleared|TRUE|2026-09-02
+648|1016|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-02
+609|1030|core stability & hip mobility session; cleared|TRUE|2026-09-02
+632|1065|core stability & hip mobility session; cleared|TRUE|2026-09-02
+622|1018|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-02
+624|1033|post-practice cryotherapy & recovery protocol|TRUE|2026-09-02
+636|1045|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-04
+624|1078|non-weight-bearing aquatic gait therapy|FALSE|2026-09-04
+646|1024|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-04
+645|1026|core stability & hip mobility session; cleared|TRUE|2026-09-04
+643|1065|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-04
+606|1026|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-04
+608|1025|core stability & hip mobility session; cleared|TRUE|2026-09-04
+647|1069|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-04
+618|1021|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-04
+648|1026|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-04
+637|1070|post-practice cryotherapy & recovery protocol|TRUE|2026-09-04
+622|1035|post-op immobilization & swelling control|FALSE|2026-09-04
+633|1055|post-practice cryotherapy & recovery protocol|TRUE|2026-09-04
+609|1074|early isometric range-of-motion progression|FALSE|2026-09-04
+628|1052|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-04
+649|1051|core stability & hip mobility session; cleared|TRUE|2026-09-04
+629|1014|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-04
+614|1068|post-practice cryotherapy & recovery protocol|TRUE|2026-09-04
+603|1017|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-04
+638|1010|post-practice cryotherapy & recovery protocol|TRUE|2026-09-04
+601|1071|post-op immobilization & swelling control|FALSE|2026-09-06
+645|1038|core stability & hip mobility session; cleared|TRUE|2026-09-06
+606|1018|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-06
+619|1068|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-06
+611|1004|core stability & hip mobility session; cleared|TRUE|2026-09-06
+650|1027|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-06
+641|1002|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-06
+613|1045|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-06
+602|1072|early isometric range-of-motion progression|FALSE|2026-09-06
+635|1069|post-practice cryotherapy & recovery protocol|TRUE|2026-09-06
+640|1009|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-06
+614|1009|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-06
+627|1005|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-06
+621|1032|post-practice cryotherapy & recovery protocol|TRUE|2026-09-06
+644|1040|post-practice cryotherapy & recovery protocol|TRUE|2026-09-06
+610|1069|post-practice cryotherapy & recovery protocol|TRUE|2026-09-06
+609|1032|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-06
+626|1056|post-practice cryotherapy & recovery protocol|TRUE|2026-09-06
+608|1068|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-06
+637|1030|post-practice cryotherapy & recovery protocol|TRUE|2026-09-06
+635|1017|post-practice cryotherapy & recovery protocol|TRUE|2026-09-08
+612|1069|post-practice cryotherapy & recovery protocol|TRUE|2026-09-08
+602|1009|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-08
+629|1023|post-practice cryotherapy & recovery protocol|TRUE|2026-09-08
+605|1006|core stability & hip mobility session; cleared|TRUE|2026-09-08
+647|1076|early isometric range-of-motion progression|FALSE|2026-09-08
+617|1005|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-08
+608|1061|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-08
+636|1062|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-08
+639|1039|core stability & hip mobility session; cleared|TRUE|2026-09-08
+622|1033|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-08
+643|1062|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-08
+633|1051|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-08
+634|1013|core stability & hip mobility session; cleared|TRUE|2026-09-08
+614|1072|early isometric range-of-motion progression|FALSE|2026-09-08
+650|1035|early isometric range-of-motion progression|FALSE|2026-09-08
+613|1007|non-weight-bearing aquatic gait therapy|FALSE|2026-09-08
+620|1078|non-weight-bearing aquatic gait therapy|FALSE|2026-09-08
+648|1030|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-08
+624|1029|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-08
+635|1042|non-weight-bearing aquatic gait therapy|FALSE|2026-09-10
+631|1015|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-10
+648|1020|post-practice cryotherapy & recovery protocol|TRUE|2026-09-10
+614|1049|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-10
+620|1067|post-practice cryotherapy & recovery protocol|TRUE|2026-09-10
+634|1003|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-10
+637|1072|early isometric range-of-motion progression|FALSE|2026-09-10
+625|1050|post-practice cryotherapy & recovery protocol|TRUE|2026-09-10
+633|1037|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-10
+607|1055|post-practice cryotherapy & recovery protocol|TRUE|2026-09-10
+624|1006|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-10
+609|1020|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-10
+643|1036|early isometric range-of-motion progression|FALSE|2026-09-10
+642|1070|core stability & hip mobility session; cleared|TRUE|2026-09-10
+604|1006|post-practice cryotherapy & recovery protocol|TRUE|2026-09-10
+644|1030|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-10
+649|1032|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-10
+628|1068|post-practice cryotherapy & recovery protocol|TRUE|2026-09-10
+650|1051|post-practice cryotherapy & recovery protocol|TRUE|2026-09-10
+602|1062|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-10
+640|1066|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-12
+616|1033|core stability & hip mobility session; cleared|TRUE|2026-09-12
+601|1003|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-12
+634|1062|core stability & hip mobility session; cleared|TRUE|2026-09-12
+637|1071|early isometric range-of-motion progression|FALSE|2026-09-12
+644|1012|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-12
+629|1001|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-12
+624|1073|post-op immobilization & swelling control|FALSE|2026-09-12
+618|1030|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-12
+632|1026|core stability & hip mobility session; cleared|TRUE|2026-09-12
+648|1045|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-12
+636|1043|post-practice cryotherapy & recovery protocol|TRUE|2026-09-12
+605|1007|post-op immobilization & swelling control|FALSE|2026-09-12
+631|1014|post-practice cryotherapy & recovery protocol|TRUE|2026-09-12
+643|1078|post-op immobilization & swelling control|FALSE|2026-09-12
+608|1005|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-12
+607|1021|core stability & hip mobility session; cleared|TRUE|2026-09-12
+606|1038|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-12
+614|1011|core stability & hip mobility session; cleared|TRUE|2026-09-12
+641|1065|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-12
+616|1051|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-14
+642|1014|core stability & hip mobility session; cleared|TRUE|2026-09-14
+611|1032|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-14
+648|1001|post-practice cryotherapy & recovery protocol|TRUE|2026-09-14
+620|1039|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-14
+602|1027|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-14
+625|1051|core stability & hip mobility session; cleared|TRUE|2026-09-14
+628|1064|post-practice cryotherapy & recovery protocol|TRUE|2026-09-14
+647|1048|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-14
+631|1049|post-practice cryotherapy & recovery protocol|TRUE|2026-09-14
+644|1036|post-op immobilization & swelling control|FALSE|2026-09-14
+626|1053|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-14
+621|1001|core stability & hip mobility session; cleared|TRUE|2026-09-14
+606|1077|early isometric range-of-motion progression|FALSE|2026-09-14
+633|1052|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-14
+629|1055|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-14
+622|1041|core stability & hip mobility session; cleared|TRUE|2026-09-14
+609|1003|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-14
+632|1011|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-14
+639|1047|core stability & hip mobility session; cleared|TRUE|2026-09-14
+630|1004|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-16
+618|1036|post-op immobilization & swelling control|FALSE|2026-09-16
+619|1064|post-practice cryotherapy & recovery protocol|TRUE|2026-09-16
+609|1053|post-practice cryotherapy & recovery protocol|TRUE|2026-09-16
+627|1067|core stability & hip mobility session; cleared|TRUE|2026-09-16
+604|1037|core stability & hip mobility session; cleared|TRUE|2026-09-16
+628|1023|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-16
+644|1019|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-16
+646|1076|post-op immobilization & swelling control|FALSE|2026-09-16
+648|1027|core stability & hip mobility session; cleared|TRUE|2026-09-16
+634|1009|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-16
+610|1062|post-practice cryotherapy & recovery protocol|TRUE|2026-09-16
+611|1017|post-practice cryotherapy & recovery protocol|TRUE|2026-09-16
+614|1074|post-op immobilization & swelling control|FALSE|2026-09-16
+643|1077|post-op immobilization & swelling control|FALSE|2026-09-16
+620|1063|core stability & hip mobility session; cleared|TRUE|2026-09-16
+629|1063|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-16
+636|1020|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-16
+640|1047|post-practice cryotherapy & recovery protocol|TRUE|2026-09-16
+617|1049|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-16
+617|1053|post-practice cryotherapy & recovery protocol|TRUE|2026-09-18
+601|1041|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-18
+640|1075|post-op immobilization & swelling control|FALSE|2026-09-18
+632|1035|post-op immobilization & swelling control|FALSE|2026-09-18
+609|1067|core stability & hip mobility session; cleared|TRUE|2026-09-18
+648|1050|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-18
+641|1009|core stability & hip mobility session; cleared|TRUE|2026-09-18
+650|1003|post-practice cryotherapy & recovery protocol|TRUE|2026-09-18
+636|1069|post-practice cryotherapy & recovery protocol|TRUE|2026-09-18
+645|1015|core stability & hip mobility session; cleared|TRUE|2026-09-18
+612|1013|core stability & hip mobility session; cleared|TRUE|2026-09-18
+611|1042|post-op immobilization & swelling control|FALSE|2026-09-18
+620|1023|core stability & hip mobility session; cleared|TRUE|2026-09-18
+635|1043|post-practice cryotherapy & recovery protocol|TRUE|2026-09-18
+625|1040|core stability & hip mobility session; cleared|TRUE|2026-09-18
+626|1008|core stability & hip mobility session; cleared|TRUE|2026-09-18
+622|1055|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-18
+639|1070|post-practice cryotherapy & recovery protocol|TRUE|2026-09-18
+633|1016|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-18
+642|1052|post-practice cryotherapy & recovery protocol|TRUE|2026-09-18
+648|1072|early isometric range-of-motion progression|FALSE|2026-09-20
+631|1055|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-20
+641|1030|core stability & hip mobility session; cleared|TRUE|2026-09-20
+608|1042|early isometric range-of-motion progression|FALSE|2026-09-20
+637|1029|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-20
+606|1077|early isometric range-of-motion progression|FALSE|2026-09-20
+626|1075|non-weight-bearing aquatic gait therapy|FALSE|2026-09-20
+621|1067|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-20
+623|1049|core stability & hip mobility session; cleared|TRUE|2026-09-20
+625|1013|core stability & hip mobility session; cleared|TRUE|2026-09-20
+635|1068|core stability & hip mobility session; cleared|TRUE|2026-09-20
+622|1024|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-20
+629|1013|core stability & hip mobility session; cleared|TRUE|2026-09-20
+603|1048|post-practice cryotherapy & recovery protocol|TRUE|2026-09-20
+620|1059|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-20
+642|1034|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-20
+624|1019|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-20
+640|1044|core stability & hip mobility session; cleared|TRUE|2026-09-20
+602|1033|core stability & hip mobility session; cleared|TRUE|2026-09-20
+617|1023|core stability & hip mobility session; cleared|TRUE|2026-09-20
+603|1040|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-22
+612|1070|post-practice cryotherapy & recovery protocol|TRUE|2026-09-22
+610|1044|post-practice cryotherapy & recovery protocol|TRUE|2026-09-22
+650|1001|core stability & hip mobility session; cleared|TRUE|2026-09-22
+627|1048|core stability & hip mobility session; cleared|TRUE|2026-09-22
+646|1051|core stability & hip mobility session; cleared|TRUE|2026-09-22
+608|1078|post-op immobilization & swelling control|FALSE|2026-09-22
+604|1004|core stability & hip mobility session; cleared|TRUE|2026-09-22
+623|1053|post-practice cryotherapy & recovery protocol|TRUE|2026-09-22
+643|1024|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-22
+645|1068|post-practice cryotherapy & recovery protocol|TRUE|2026-09-22
+602|1054|core stability & hip mobility session; cleared|TRUE|2026-09-22
+618|1076|non-weight-bearing aquatic gait therapy|FALSE|2026-09-22
+647|1016|core stability & hip mobility session; cleared|TRUE|2026-09-22
+619|1003|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-22
+622|1027|post-practice cryotherapy & recovery protocol|TRUE|2026-09-22
+601|1002|post-practice cryotherapy & recovery protocol|TRUE|2026-09-22
+613|1056|core stability & hip mobility session; cleared|TRUE|2026-09-22
+609|1075|post-op immobilization & swelling control|FALSE|2026-09-22
+638|1024|post-practice cryotherapy & recovery protocol|TRUE|2026-09-22
+635|1077|post-op immobilization & swelling control|FALSE|2026-09-24
+619|1019|core stability & hip mobility session; cleared|TRUE|2026-09-24
+644|1045|post-practice cryotherapy & recovery protocol|TRUE|2026-09-24
+604|1060|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-24
+649|1021|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-24
+646|1032|post-practice cryotherapy & recovery protocol|TRUE|2026-09-24
+607|1005|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-24
+605|1078|non-weight-bearing aquatic gait therapy|FALSE|2026-09-24
+637|1012|post-practice cryotherapy & recovery protocol|TRUE|2026-09-24
+641|1012|post-practice cryotherapy & recovery protocol|TRUE|2026-09-24
+620|1027|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-24
+643|1062|core stability & hip mobility session; cleared|TRUE|2026-09-24
+611|1020|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-24
+624|1071|post-op immobilization & swelling control|FALSE|2026-09-24
+640|1039|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-24
+634|1024|post-practice cryotherapy & recovery protocol|TRUE|2026-09-24
+650|1046|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-24
+636|1011|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-24
+631|1038|post-practice cryotherapy & recovery protocol|TRUE|2026-09-24
+638|1050|core stability & hip mobility session; cleared|TRUE|2026-09-24
+632|1036|non-weight-bearing aquatic gait therapy|FALSE|2026-09-26
+633|1047|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-26
+621|1015|post-practice cryotherapy & recovery protocol|TRUE|2026-09-26
+607|1067|core stability & hip mobility session; cleared|TRUE|2026-09-26
+616|1072|post-op immobilization & swelling control|FALSE|2026-09-26
+637|1051|post-practice cryotherapy & recovery protocol|TRUE|2026-09-26
+605|1070|core stability & hip mobility session; cleared|TRUE|2026-09-26
+623|1038|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-26
+648|1019|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-26
+627|1023|core stability & hip mobility session; cleared|TRUE|2026-09-26
+636|1036|early isometric range-of-motion progression|FALSE|2026-09-26
+638|1040|core stability & hip mobility session; cleared|TRUE|2026-09-26
+640|1037|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-26
+612|1077|post-op immobilization & swelling control|FALSE|2026-09-26
+610|1015|core stability & hip mobility session; cleared|TRUE|2026-09-26
+617|1013|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-26
+629|1047|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-26
+645|1046|post-practice cryotherapy & recovery protocol|TRUE|2026-09-26
+608|1061|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-26
+622|1007|non-weight-bearing aquatic gait therapy|FALSE|2026-09-26
+615|1060|post-practice cryotherapy & recovery protocol|TRUE|2026-09-28
+620|1071|post-op immobilization & swelling control|FALSE|2026-09-28
+627|1002|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-28
+601|1072|non-weight-bearing aquatic gait therapy|FALSE|2026-09-28
+637|1077|post-op immobilization & swelling control|FALSE|2026-09-28
+603|1023|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-28
+634|1051|core stability & hip mobility session; cleared|TRUE|2026-09-28
+612|1040|post-practice cryotherapy & recovery protocol|TRUE|2026-09-28
+609|1014|core stability & hip mobility session; cleared|TRUE|2026-09-28
+621|1046|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-28
+619|1032|post-practice cryotherapy & recovery protocol|TRUE|2026-09-28
+602|1073|non-weight-bearing aquatic gait therapy|FALSE|2026-09-28
+650|1047|post-practice cryotherapy & recovery protocol|TRUE|2026-09-28
+635|1025|post-practice cryotherapy & recovery protocol|TRUE|2026-09-28
+643|1019|post-practice cryotherapy & recovery protocol|TRUE|2026-09-28
+625|1055|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-28
+641|1076|post-op immobilization & swelling control|FALSE|2026-09-28
+631|1012|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-28
+630|1063|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-28
+605|1056|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-28
+648|1074|non-weight-bearing aquatic gait therapy|FALSE|2026-09-30
+616|1024|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-30
+640|1020|post-practice cryotherapy & recovery protocol|TRUE|2026-09-30
+639|1059|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-30
+643|1032|core stability & hip mobility session; cleared|TRUE|2026-09-30
+611|1001|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-30
+608|1054|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-30
+635|1074|early isometric range-of-motion progression|FALSE|2026-09-30
+618|1025|core stability & hip mobility session; cleared|TRUE|2026-09-30
+615|1043|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-30
+604|1050|dynamic warm-up & ankle taping; full clearance|TRUE|2026-09-30
+620|1059|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-30
+637|1069|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-30
+630|1039|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-30
+644|1044|post-practice cryotherapy & recovery protocol|TRUE|2026-09-30
+607|1071|early isometric range-of-motion progression|FALSE|2026-09-30
+626|1042|non-weight-bearing aquatic gait therapy|FALSE|2026-09-30
+623|1020|post-practice cryotherapy & recovery protocol|TRUE|2026-09-30
+628|1024|soft-tissue myofascial release; cleared for practice|TRUE|2026-09-30
+629|1045|post-practice cryotherapy & recovery protocol|TRUE|2026-09-30
+639|1071|early isometric range-of-motion progression|FALSE|2026-10-02
+633|1063|post-practice cryotherapy & recovery protocol|TRUE|2026-10-02
+643|1038|core stability & hip mobility session; cleared|TRUE|2026-10-02
+619|1040|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-02
+627|1008|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-02
+601|1028|post-practice cryotherapy & recovery protocol|TRUE|2026-10-02
+612|1033|post-practice cryotherapy & recovery protocol|TRUE|2026-10-02
+617|1037|core stability & hip mobility session; cleared|TRUE|2026-10-02
+635|1049|post-practice cryotherapy & recovery protocol|TRUE|2026-10-02
+631|1015|post-practice cryotherapy & recovery protocol|TRUE|2026-10-02
+646|1040|core stability & hip mobility session; cleared|TRUE|2026-10-02
+641|1039|core stability & hip mobility session; cleared|TRUE|2026-10-02
+621|1015|core stability & hip mobility session; cleared|TRUE|2026-10-02
+618|1045|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-02
+629|1043|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-02
+640|1042|post-op immobilization & swelling control|FALSE|2026-10-02
+634|1053|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-02
+632|1036|non-weight-bearing aquatic gait therapy|FALSE|2026-10-02
+611|1078|post-op immobilization & swelling control|FALSE|2026-10-02
+648|1019|core stability & hip mobility session; cleared|TRUE|2026-10-02
+611|1073|early isometric range-of-motion progression|FALSE|2026-10-04
+634|1028|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-04
+647|1006|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-04
+630|1023|core stability & hip mobility session; cleared|TRUE|2026-10-04
+606|1061|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-04
+641|1040|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-04
+633|1044|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-04
+612|1050|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-04
+644|1023|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-04
+602|1029|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-04
+638|1072|non-weight-bearing aquatic gait therapy|FALSE|2026-10-04
+636|1008|post-practice cryotherapy & recovery protocol|TRUE|2026-10-04
+627|1033|post-practice cryotherapy & recovery protocol|TRUE|2026-10-04
+631|1043|post-practice cryotherapy & recovery protocol|TRUE|2026-10-04
+610|1036|early isometric range-of-motion progression|FALSE|2026-10-04
+607|1045|core stability & hip mobility session; cleared|TRUE|2026-10-04
+604|1067|core stability & hip mobility session; cleared|TRUE|2026-10-04
+642|1015|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-04
+623|1047|post-practice cryotherapy & recovery protocol|TRUE|2026-10-04
+616|1045|core stability & hip mobility session; cleared|TRUE|2026-10-04
+633|1052|post-practice cryotherapy & recovery protocol|TRUE|2026-10-06
+610|1033|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-06
+607|1027|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-06
+618|1042|early isometric range-of-motion progression|FALSE|2026-10-06
+629|1007|post-op immobilization & swelling control|FALSE|2026-10-06
+643|1045|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-06
+648|1044|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-06
+613|1023|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-06
+627|1056|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-06
+647|1005|core stability & hip mobility session; cleared|TRUE|2026-10-06
+641|1029|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-06
+645|1001|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-06
+604|1058|core stability & hip mobility session; cleared|TRUE|2026-10-06
+624|1003|post-practice cryotherapy & recovery protocol|TRUE|2026-10-06
+626|1072|early isometric range-of-motion progression|FALSE|2026-10-06
+635|1019|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-06
+616|1055|core stability & hip mobility session; cleared|TRUE|2026-10-06
+609|1010|core stability & hip mobility session; cleared|TRUE|2026-10-06
+615|1016|post-practice cryotherapy & recovery protocol|TRUE|2026-10-06
+630|1025|core stability & hip mobility session; cleared|TRUE|2026-10-06
+618|1038|post-practice cryotherapy & recovery protocol|TRUE|2026-10-08
+634|1074|post-op immobilization & swelling control|FALSE|2026-10-08
+641|1045|core stability & hip mobility session; cleared|TRUE|2026-10-08
+608|1017|core stability & hip mobility session; cleared|TRUE|2026-10-08
+632|1069|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-08
+639|1056|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-08
+611|1046|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-08
+626|1012|post-practice cryotherapy & recovery protocol|TRUE|2026-10-08
+637|1040|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-08
+621|1028|core stability & hip mobility session; cleared|TRUE|2026-10-08
+601|1061|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-08
+636|1066|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-08
+646|1031|core stability & hip mobility session; cleared|TRUE|2026-10-08
+620|1078|early isometric range-of-motion progression|FALSE|2026-10-08
+631|1061|post-practice cryotherapy & recovery protocol|TRUE|2026-10-08
+623|1022|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-08
+617|1078|post-op immobilization & swelling control|FALSE|2026-10-08
+627|1055|core stability & hip mobility session; cleared|TRUE|2026-10-08
+649|1042|post-op immobilization & swelling control|FALSE|2026-10-08
+613|1074|early isometric range-of-motion progression|FALSE|2026-10-08
+632|1036|early isometric range-of-motion progression|FALSE|2026-10-10
+605|1061|post-practice cryotherapy & recovery protocol|TRUE|2026-10-10
+608|1049|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-10
+602|1031|core stability & hip mobility session; cleared|TRUE|2026-10-10
+623|1071|non-weight-bearing aquatic gait therapy|FALSE|2026-10-10
+611|1046|core stability & hip mobility session; cleared|TRUE|2026-10-10
+607|1010|post-practice cryotherapy & recovery protocol|TRUE|2026-10-10
+612|1022|post-practice cryotherapy & recovery protocol|TRUE|2026-10-10
+630|1001|core stability & hip mobility session; cleared|TRUE|2026-10-10
+638|1017|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-10
+642|1036|non-weight-bearing aquatic gait therapy|FALSE|2026-10-10
+610|1044|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-10
+641|1077|non-weight-bearing aquatic gait therapy|FALSE|2026-10-10
+617|1071|non-weight-bearing aquatic gait therapy|FALSE|2026-10-10
+606|1024|post-practice cryotherapy & recovery protocol|TRUE|2026-10-10
+635|1035|post-op immobilization & swelling control|FALSE|2026-10-10
+647|1064|post-practice cryotherapy & recovery protocol|TRUE|2026-10-10
+624|1066|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-10
+633|1023|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-10
+645|1039|post-practice cryotherapy & recovery protocol|TRUE|2026-10-10
+622|1078|non-weight-bearing aquatic gait therapy|FALSE|2026-10-12
+613|1004|core stability & hip mobility session; cleared|TRUE|2026-10-12
+649|1017|post-practice cryotherapy & recovery protocol|TRUE|2026-10-12
+602|1028|core stability & hip mobility session; cleared|TRUE|2026-10-12
+638|1014|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-12
+646|1016|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-12
+608|1036|early isometric range-of-motion progression|FALSE|2026-10-12
+629|1027|core stability & hip mobility session; cleared|TRUE|2026-10-12
+621|1057|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-12
+641|1042|non-weight-bearing aquatic gait therapy|FALSE|2026-10-12
+609|1010|post-practice cryotherapy & recovery protocol|TRUE|2026-10-12
+634|1010|post-practice cryotherapy & recovery protocol|TRUE|2026-10-12
+631|1023|core stability & hip mobility session; cleared|TRUE|2026-10-12
+624|1065|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-12
+607|1024|post-practice cryotherapy & recovery protocol|TRUE|2026-10-12
+605|1025|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-12
+626|1006|post-practice cryotherapy & recovery protocol|TRUE|2026-10-12
+617|1026|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-12
+633|1012|post-practice cryotherapy & recovery protocol|TRUE|2026-10-12
+635|1011|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-12
+616|1072|post-op immobilization & swelling control|FALSE|2026-10-14
+604|1065|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-14
+641|1006|core stability & hip mobility session; cleared|TRUE|2026-10-14
+612|1015|post-practice cryotherapy & recovery protocol|TRUE|2026-10-14
+626|1051|post-practice cryotherapy & recovery protocol|TRUE|2026-10-14
+642|1061|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-14
+621|1055|core stability & hip mobility session; cleared|TRUE|2026-10-14
+647|1074|early isometric range-of-motion progression|FALSE|2026-10-14
+634|1068|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-14
+602|1077|early isometric range-of-motion progression|FALSE|2026-10-14
+633|1023|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-14
+620|1054|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-14
+636|1015|core stability & hip mobility session; cleared|TRUE|2026-10-14
+618|1063|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-14
+603|1039|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-14
+605|1030|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-14
+609|1005|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-14
+611|1029|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-14
+630|1055|core stability & hip mobility session; cleared|TRUE|2026-10-14
+622|1041|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-14
+621|1036|early isometric range-of-motion progression|FALSE|2026-10-16
+646|1068|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-16
+630|1078|post-op immobilization & swelling control|FALSE|2026-10-16
+605|1010|core stability & hip mobility session; cleared|TRUE|2026-10-16
+610|1062|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-16
+635|1062|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-16
+634|1062|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-16
+611|1058|core stability & hip mobility session; cleared|TRUE|2026-10-16
+636|1038|core stability & hip mobility session; cleared|TRUE|2026-10-16
+645|1038|core stability & hip mobility session; cleared|TRUE|2026-10-16
+614|1056|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-16
+631|1020|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-16
+648|1013|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-16
+618|1071|non-weight-bearing aquatic gait therapy|FALSE|2026-10-16
+628|1012|post-practice cryotherapy & recovery protocol|TRUE|2026-10-16
+619|1031|core stability & hip mobility session; cleared|TRUE|2026-10-16
+624|1055|post-practice cryotherapy & recovery protocol|TRUE|2026-10-16
+620|1047|post-practice cryotherapy & recovery protocol|TRUE|2026-10-16
+632|1036|early isometric range-of-motion progression|FALSE|2026-10-16
+639|1054|post-practice cryotherapy & recovery protocol|TRUE|2026-10-16
+620|1009|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-18
+616|1049|core stability & hip mobility session; cleared|TRUE|2026-10-18
+623|1027|post-practice cryotherapy & recovery protocol|TRUE|2026-10-18
+634|1060|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-18
+625|1038|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-18
+611|1028|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-18
+617|1062|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-18
+624|1052|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-18
+603|1026|post-practice cryotherapy & recovery protocol|TRUE|2026-10-18
+610|1030|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-18
+647|1010|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-18
+605|1013|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-18
+632|1033|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-18
+633|1018|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-18
+628|1071|early isometric range-of-motion progression|FALSE|2026-10-18
+606|1058|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-18
+629|1034|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-18
+602|1030|post-practice cryotherapy & recovery protocol|TRUE|2026-10-18
+609|1064|post-practice cryotherapy & recovery protocol|TRUE|2026-10-18
+642|1036|post-op immobilization & swelling control|FALSE|2026-10-18
+649|1026|core stability & hip mobility session; cleared|TRUE|2026-10-20
+607|1006|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-20
+622|1035|early isometric range-of-motion progression|FALSE|2026-10-20
+631|1073|non-weight-bearing aquatic gait therapy|FALSE|2026-10-20
+611|1054|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-20
+639|1030|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-20
+648|1055|post-practice cryotherapy & recovery protocol|TRUE|2026-10-20
+606|1005|core stability & hip mobility session; cleared|TRUE|2026-10-20
+613|1026|post-practice cryotherapy & recovery protocol|TRUE|2026-10-20
+610|1021|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-20
+614|1071|early isometric range-of-motion progression|FALSE|2026-10-20
+618|1067|post-practice cryotherapy & recovery protocol|TRUE|2026-10-20
+643|1057|core stability & hip mobility session; cleared|TRUE|2026-10-20
+625|1030|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-20
+621|1014|core stability & hip mobility session; cleared|TRUE|2026-10-20
+626|1060|core stability & hip mobility session; cleared|TRUE|2026-10-20
+623|1008|post-practice cryotherapy & recovery protocol|TRUE|2026-10-20
+630|1026|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-20
+612|1054|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-20
+633|1025|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-20
+644|1061|core stability & hip mobility session; cleared|TRUE|2026-10-22
+609|1037|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-22
+630|1053|core stability & hip mobility session; cleared|TRUE|2026-10-22
+640|1003|post-practice cryotherapy & recovery protocol|TRUE|2026-10-22
+625|1038|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-22
+632|1038|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-22
+621|1039|core stability & hip mobility session; cleared|TRUE|2026-10-22
+627|1078|non-weight-bearing aquatic gait therapy|FALSE|2026-10-22
+603|1048|post-practice cryotherapy & recovery protocol|TRUE|2026-10-22
+610|1043|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-22
+602|1010|post-practice cryotherapy & recovery protocol|TRUE|2026-10-22
+628|1026|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-22
+615|1041|core stability & hip mobility session; cleared|TRUE|2026-10-22
+643|1059|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-22
+604|1002|post-practice cryotherapy & recovery protocol|TRUE|2026-10-22
+636|1031|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-22
+607|1001|core stability & hip mobility session; cleared|TRUE|2026-10-22
+629|1008|core stability & hip mobility session; cleared|TRUE|2026-10-22
+635|1070|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-22
+624|1020|core stability & hip mobility session; cleared|TRUE|2026-10-22
+625|1018|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-24
+636|1057|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-24
+617|1013|post-practice cryotherapy & recovery protocol|TRUE|2026-10-24
+612|1057|core stability & hip mobility session; cleared|TRUE|2026-10-24
+631|1029|core stability & hip mobility session; cleared|TRUE|2026-10-24
+627|1023|post-practice cryotherapy & recovery protocol|TRUE|2026-10-24
+630|1023|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-24
+638|1041|core stability & hip mobility session; cleared|TRUE|2026-10-24
+616|1056|core stability & hip mobility session; cleared|TRUE|2026-10-24
+610|1051|post-practice cryotherapy & recovery protocol|TRUE|2026-10-24
+632|1057|post-practice cryotherapy & recovery protocol|TRUE|2026-10-24
+621|1071|post-op immobilization & swelling control|FALSE|2026-10-24
+641|1069|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-24
+642|1002|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-24
+646|1039|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-24
+615|1053|post-practice cryotherapy & recovery protocol|TRUE|2026-10-24
+628|1031|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-24
+605|1028|post-practice cryotherapy & recovery protocol|TRUE|2026-10-24
+624|1017|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-24
+601|1072|early isometric range-of-motion progression|FALSE|2026-10-24
+649|1055|core stability & hip mobility session; cleared|TRUE|2026-10-26
+618|1053|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-26
+625|1039|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-26
+616|1075|post-op immobilization & swelling control|FALSE|2026-10-26
+611|1022|post-practice cryotherapy & recovery protocol|TRUE|2026-10-26
+606|1023|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-26
+608|1020|post-practice cryotherapy & recovery protocol|TRUE|2026-10-26
+643|1043|post-practice cryotherapy & recovery protocol|TRUE|2026-10-26
+642|1041|core stability & hip mobility session; cleared|TRUE|2026-10-26
+601|1049|core stability & hip mobility session; cleared|TRUE|2026-10-26
+629|1045|core stability & hip mobility session; cleared|TRUE|2026-10-26
+644|1017|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-26
+609|1059|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-26
+630|1064|post-practice cryotherapy & recovery protocol|TRUE|2026-10-26
+628|1044|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-26
+617|1016|post-practice cryotherapy & recovery protocol|TRUE|2026-10-26
+603|1050|post-practice cryotherapy & recovery protocol|TRUE|2026-10-26
+648|1035|early isometric range-of-motion progression|FALSE|2026-10-26
+621|1024|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-26
+614|1038|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-26
+634|1056|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-28
+645|1022|post-practice cryotherapy & recovery protocol|TRUE|2026-10-28
+622|1066|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-28
+643|1057|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-28
+626|1070|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-28
+617|1038|core stability & hip mobility session; cleared|TRUE|2026-10-28
+608|1019|core stability & hip mobility session; cleared|TRUE|2026-10-28
+605|1023|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-28
+640|1060|post-practice cryotherapy & recovery protocol|TRUE|2026-10-28
+623|1009|core stability & hip mobility session; cleared|TRUE|2026-10-28
+641|1044|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-28
+616|1059|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-28
+610|1020|post-practice cryotherapy & recovery protocol|TRUE|2026-10-28
+636|1056|post-practice cryotherapy & recovery protocol|TRUE|2026-10-28
+635|1002|core stability & hip mobility session; cleared|TRUE|2026-10-28
+630|1062|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-28
+648|1077|post-op immobilization & swelling control|FALSE|2026-10-28
+606|1075|non-weight-bearing aquatic gait therapy|FALSE|2026-10-28
+646|1009|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-28
+604|1055|core stability & hip mobility session; cleared|TRUE|2026-10-28
+605|1022|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-30
+645|1062|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-30
+619|1066|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-30
+640|1022|core stability & hip mobility session; cleared|TRUE|2026-10-30
+622|1068|core stability & hip mobility session; cleared|TRUE|2026-10-30
+632|1071|non-weight-bearing aquatic gait therapy|FALSE|2026-10-30
+643|1069|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-30
+642|1011|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-30
+609|1073|post-op immobilization & swelling control|FALSE|2026-10-30
+648|1015|post-practice cryotherapy & recovery protocol|TRUE|2026-10-30
+603|1053|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-30
+638|1009|core stability & hip mobility session; cleared|TRUE|2026-10-30
+606|1011|post-practice cryotherapy & recovery protocol|TRUE|2026-10-30
+644|1073|early isometric range-of-motion progression|FALSE|2026-10-30
+620|1041|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-30
+607|1055|core stability & hip mobility session; cleared|TRUE|2026-10-30
+630|1011|dynamic warm-up & ankle taping; full clearance|TRUE|2026-10-30
+601|1023|core stability & hip mobility session; cleared|TRUE|2026-10-30
+623|1023|soft-tissue myofascial release; cleared for practice|TRUE|2026-10-30
+604|1056|core stability & hip mobility session; cleared|TRUE|2026-10-30
+626|1074|early isometric range-of-motion progression|FALSE|2026-11-01
+640|1020|post-practice cryotherapy & recovery protocol|TRUE|2026-11-01
+645|1027|post-practice cryotherapy & recovery protocol|TRUE|2026-11-01
+639|1058|post-practice cryotherapy & recovery protocol|TRUE|2026-11-01
+613|1044|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-01
+638|1019|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-01
+615|1013|post-practice cryotherapy & recovery protocol|TRUE|2026-11-01
+603|1050|core stability & hip mobility session; cleared|TRUE|2026-11-01
+604|1017|core stability & hip mobility session; cleared|TRUE|2026-11-01
+628|1058|post-practice cryotherapy & recovery protocol|TRUE|2026-11-01
+620|1030|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-01
+617|1076|non-weight-bearing aquatic gait therapy|FALSE|2026-11-01
+646|1002|post-practice cryotherapy & recovery protocol|TRUE|2026-11-01
+642|1040|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-01
+611|1017|post-practice cryotherapy & recovery protocol|TRUE|2026-11-01
+612|1060|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-01
+634|1027|post-practice cryotherapy & recovery protocol|TRUE|2026-11-01
+602|1012|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-01
+636|1031|post-practice cryotherapy & recovery protocol|TRUE|2026-11-01
+606|1071|post-op immobilization & swelling control|FALSE|2026-11-01
+637|1054|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-03
+635|1064|core stability & hip mobility session; cleared|TRUE|2026-11-03
+601|1049|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-03
+644|1051|core stability & hip mobility session; cleared|TRUE|2026-11-03
+613|1035|early isometric range-of-motion progression|FALSE|2026-11-03
+605|1020|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-03
+603|1042|post-op immobilization & swelling control|FALSE|2026-11-03
+625|1053|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-03
+634|1026|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-03
+615|1061|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-03
+618|1030|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-03
+622|1030|post-practice cryotherapy & recovery protocol|TRUE|2026-11-03
+630|1018|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-03
+620|1078|early isometric range-of-motion progression|FALSE|2026-11-03
+612|1005|core stability & hip mobility session; cleared|TRUE|2026-11-03
+621|1031|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-03
+640|1053|core stability & hip mobility session; cleared|TRUE|2026-11-03
+638|1037|post-practice cryotherapy & recovery protocol|TRUE|2026-11-03
+631|1021|post-practice cryotherapy & recovery protocol|TRUE|2026-11-03
+639|1054|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-03
+621|1038|core stability & hip mobility session; cleared|TRUE|2026-11-05
+614|1066|post-practice cryotherapy & recovery protocol|TRUE|2026-11-05
+650|1007|early isometric range-of-motion progression|FALSE|2026-11-05
+607|1068|core stability & hip mobility session; cleared|TRUE|2026-11-05
+617|1012|core stability & hip mobility session; cleared|TRUE|2026-11-05
+627|1067|core stability & hip mobility session; cleared|TRUE|2026-11-05
+629|1058|core stability & hip mobility session; cleared|TRUE|2026-11-05
+620|1018|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-05
+626|1006|core stability & hip mobility session; cleared|TRUE|2026-11-05
+642|1015|core stability & hip mobility session; cleared|TRUE|2026-11-05
+612|1002|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-05
+616|1025|core stability & hip mobility session; cleared|TRUE|2026-11-05
+631|1046|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-05
+648|1068|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-05
+618|1066|core stability & hip mobility session; cleared|TRUE|2026-11-05
+636|1030|post-practice cryotherapy & recovery protocol|TRUE|2026-11-05
+645|1058|core stability & hip mobility session; cleared|TRUE|2026-11-05
+641|1071|early isometric range-of-motion progression|FALSE|2026-11-05
+604|1028|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-05
+601|1077|post-op immobilization & swelling control|FALSE|2026-11-05
+603|1029|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-07
+629|1071|post-op immobilization & swelling control|FALSE|2026-11-07
+644|1078|early isometric range-of-motion progression|FALSE|2026-11-07
+601|1042|early isometric range-of-motion progression|FALSE|2026-11-07
+633|1051|post-practice cryotherapy & recovery protocol|TRUE|2026-11-07
+621|1053|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-07
+632|1011|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-07
+612|1047|post-practice cryotherapy & recovery protocol|TRUE|2026-11-07
+607|1015|core stability & hip mobility session; cleared|TRUE|2026-11-07
+606|1018|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-07
+630|1007|early isometric range-of-motion progression|FALSE|2026-11-07
+640|1044|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-07
+610|1003|post-practice cryotherapy & recovery protocol|TRUE|2026-11-07
+608|1024|post-practice cryotherapy & recovery protocol|TRUE|2026-11-07
+637|1067|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-07
+631|1047|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-07
+609|1056|core stability & hip mobility session; cleared|TRUE|2026-11-07
+642|1013|core stability & hip mobility session; cleared|TRUE|2026-11-07
+650|1058|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-07
+622|1050|core stability & hip mobility session; cleared|TRUE|2026-11-07
+604|1026|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-09
+637|1001|post-practice cryotherapy & recovery protocol|TRUE|2026-11-09
+601|1027|core stability & hip mobility session; cleared|TRUE|2026-11-09
+616|1042|post-op immobilization & swelling control|FALSE|2026-11-09
+602|1022|core stability & hip mobility session; cleared|TRUE|2026-11-09
+629|1071|non-weight-bearing aquatic gait therapy|FALSE|2026-11-09
+617|1023|post-practice cryotherapy & recovery protocol|TRUE|2026-11-09
+626|1070|post-practice cryotherapy & recovery protocol|TRUE|2026-11-09
+612|1057|core stability & hip mobility session; cleared|TRUE|2026-11-09
+621|1046|core stability & hip mobility session; cleared|TRUE|2026-11-09
+638|1027|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-09
+636|1007|non-weight-bearing aquatic gait therapy|FALSE|2026-11-09
+622|1008|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-09
+646|1030|core stability & hip mobility session; cleared|TRUE|2026-11-09
+613|1032|post-practice cryotherapy & recovery protocol|TRUE|2026-11-09
+634|1011|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-09
+611|1044|core stability & hip mobility session; cleared|TRUE|2026-11-09
+608|1057|post-practice cryotherapy & recovery protocol|TRUE|2026-11-09
+623|1045|post-practice cryotherapy & recovery protocol|TRUE|2026-11-09
+648|1050|core stability & hip mobility session; cleared|TRUE|2026-11-09
+618|1018|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-11
+623|1048|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-11
+622|1007|early isometric range-of-motion progression|FALSE|2026-11-11
+646|1017|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-11
+601|1020|post-practice cryotherapy & recovery protocol|TRUE|2026-11-11
+637|1051|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-11
+611|1057|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-11
+643|1033|core stability & hip mobility session; cleared|TRUE|2026-11-11
+613|1040|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-11
+621|1050|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-11
+610|1068|post-practice cryotherapy & recovery protocol|TRUE|2026-11-11
+630|1024|core stability & hip mobility session; cleared|TRUE|2026-11-11
+609|1031|post-practice cryotherapy & recovery protocol|TRUE|2026-11-11
+649|1055|core stability & hip mobility session; cleared|TRUE|2026-11-11
+608|1042|post-op immobilization & swelling control|FALSE|2026-11-11
+612|1009|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-11
+626|1054|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-11
+648|1031|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-11
+606|1002|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-11
+625|1077|post-op immobilization & swelling control|FALSE|2026-11-11
+620|1022|core stability & hip mobility session; cleared|TRUE|2026-11-13
+626|1035|non-weight-bearing aquatic gait therapy|FALSE|2026-11-13
+644|1077|post-op immobilization & swelling control|FALSE|2026-11-13
+612|1009|core stability & hip mobility session; cleared|TRUE|2026-11-13
+613|1012|post-practice cryotherapy & recovery protocol|TRUE|2026-11-13
+616|1052|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-13
+618|1013|core stability & hip mobility session; cleared|TRUE|2026-11-13
+625|1009|post-practice cryotherapy & recovery protocol|TRUE|2026-11-13
+647|1004|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-13
+641|1057|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-13
+627|1012|post-practice cryotherapy & recovery protocol|TRUE|2026-11-13
+603|1022|post-practice cryotherapy & recovery protocol|TRUE|2026-11-13
+642|1059|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-13
+632|1020|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-13
+628|1063|post-practice cryotherapy & recovery protocol|TRUE|2026-11-13
+602|1050|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-13
+624|1049|post-practice cryotherapy & recovery protocol|TRUE|2026-11-13
+636|1068|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-13
+631|1062|core stability & hip mobility session; cleared|TRUE|2026-11-13
+619|1048|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-13
+633|1014|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-15
+647|1020|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-15
+611|1019|post-practice cryotherapy & recovery protocol|TRUE|2026-11-15
+624|1056|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-15
+604|1043|post-practice cryotherapy & recovery protocol|TRUE|2026-11-15
+603|1066|core stability & hip mobility session; cleared|TRUE|2026-11-15
+623|1078|post-op immobilization & swelling control|FALSE|2026-11-15
+636|1057|core stability & hip mobility session; cleared|TRUE|2026-11-15
+650|1051|core stability & hip mobility session; cleared|TRUE|2026-11-15
+637|1035|early isometric range-of-motion progression|FALSE|2026-11-15
+622|1008|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-15
+615|1040|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-15
+643|1072|non-weight-bearing aquatic gait therapy|FALSE|2026-11-15
+648|1025|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-15
+646|1009|post-practice cryotherapy & recovery protocol|TRUE|2026-11-15
+635|1037|core stability & hip mobility session; cleared|TRUE|2026-11-15
+632|1066|core stability & hip mobility session; cleared|TRUE|2026-11-15
+644|1042|non-weight-bearing aquatic gait therapy|FALSE|2026-11-15
+614|1022|post-practice cryotherapy & recovery protocol|TRUE|2026-11-15
+630|1078|early isometric range-of-motion progression|FALSE|2026-11-15
+613|1037|core stability & hip mobility session; cleared|TRUE|2026-11-17
+633|1071|early isometric range-of-motion progression|FALSE|2026-11-17
+627|1055|core stability & hip mobility session; cleared|TRUE|2026-11-17
+621|1057|post-practice cryotherapy & recovery protocol|TRUE|2026-11-17
+648|1060|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-17
+616|1008|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-17
+634|1005|core stability & hip mobility session; cleared|TRUE|2026-11-17
+646|1067|post-practice cryotherapy & recovery protocol|TRUE|2026-11-17
+638|1069|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-17
+622|1023|post-practice cryotherapy & recovery protocol|TRUE|2026-11-17
+614|1033|post-practice cryotherapy & recovery protocol|TRUE|2026-11-17
+617|1022|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-17
+603|1072|post-op immobilization & swelling control|FALSE|2026-11-17
+623|1036|early isometric range-of-motion progression|FALSE|2026-11-17
+611|1055|core stability & hip mobility session; cleared|TRUE|2026-11-17
+601|1033|core stability & hip mobility session; cleared|TRUE|2026-11-17
+632|1037|post-practice cryotherapy & recovery protocol|TRUE|2026-11-17
+640|1027|post-practice cryotherapy & recovery protocol|TRUE|2026-11-17
+650|1077|post-op immobilization & swelling control|FALSE|2026-11-17
+609|1043|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-17
+642|1004|post-practice cryotherapy & recovery protocol|TRUE|2026-11-19
+609|1026|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-19
+602|1025|core stability & hip mobility session; cleared|TRUE|2026-11-19
+633|1006|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-19
+648|1031|core stability & hip mobility session; cleared|TRUE|2026-11-19
+637|1011|post-practice cryotherapy & recovery protocol|TRUE|2026-11-19
+632|1003|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-19
+608|1046|post-practice cryotherapy & recovery protocol|TRUE|2026-11-19
+635|1045|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-19
+621|1014|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-19
+631|1040|core stability & hip mobility session; cleared|TRUE|2026-11-19
+619|1033|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-19
+645|1008|core stability & hip mobility session; cleared|TRUE|2026-11-19
+650|1034|core stability & hip mobility session; cleared|TRUE|2026-11-19
+614|1016|core stability & hip mobility session; cleared|TRUE|2026-11-19
+644|1076|early isometric range-of-motion progression|FALSE|2026-11-19
+624|1048|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-19
+613|1028|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-19
+634|1037|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-19
+647|1030|core stability & hip mobility session; cleared|TRUE|2026-11-19
+630|1040|post-practice cryotherapy & recovery protocol|TRUE|2026-11-21
+648|1061|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-21
+624|1028|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-21
+622|1077|post-op immobilization & swelling control|FALSE|2026-11-21
+603|1010|post-practice cryotherapy & recovery protocol|TRUE|2026-11-21
+649|1002|post-practice cryotherapy & recovery protocol|TRUE|2026-11-21
+615|1041|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-21
+627|1062|core stability & hip mobility session; cleared|TRUE|2026-11-21
+616|1010|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-21
+607|1008|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-21
+646|1042|post-op immobilization & swelling control|FALSE|2026-11-21
+645|1005|core stability & hip mobility session; cleared|TRUE|2026-11-21
+625|1007|early isometric range-of-motion progression|FALSE|2026-11-21
+612|1073|non-weight-bearing aquatic gait therapy|FALSE|2026-11-21
+629|1066|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-21
+609|1070|post-practice cryotherapy & recovery protocol|TRUE|2026-11-21
+614|1031|core stability & hip mobility session; cleared|TRUE|2026-11-21
+640|1045|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-21
+606|1001|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-21
+642|1023|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-21
+606|1063|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-23
+607|1055|post-practice cryotherapy & recovery protocol|TRUE|2026-11-23
+622|1020|core stability & hip mobility session; cleared|TRUE|2026-11-23
+645|1010|post-practice cryotherapy & recovery protocol|TRUE|2026-11-23
+625|1028|core stability & hip mobility session; cleared|TRUE|2026-11-23
+647|1036|non-weight-bearing aquatic gait therapy|FALSE|2026-11-23
+648|1041|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-23
+649|1044|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-23
+646|1015|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-23
+631|1056|core stability & hip mobility session; cleared|TRUE|2026-11-23
+619|1038|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-23
+602|1037|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-23
+603|1046|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-23
+633|1058|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-23
+615|1056|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-23
+638|1025|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-23
+639|1049|core stability & hip mobility session; cleared|TRUE|2026-11-23
+644|1004|post-practice cryotherapy & recovery protocol|TRUE|2026-11-23
+623|1065|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-23
+621|1043|post-practice cryotherapy & recovery protocol|TRUE|2026-11-23
+637|1075|early isometric range-of-motion progression|FALSE|2026-11-25
+646|1038|core stability & hip mobility session; cleared|TRUE|2026-11-25
+608|1017|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-25
+645|1063|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-25
+641|1036|early isometric range-of-motion progression|FALSE|2026-11-25
+632|1063|core stability & hip mobility session; cleared|TRUE|2026-11-25
+634|1011|post-practice cryotherapy & recovery protocol|TRUE|2026-11-25
+636|1061|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-25
+603|1064|post-practice cryotherapy & recovery protocol|TRUE|2026-11-25
+639|1069|core stability & hip mobility session; cleared|TRUE|2026-11-25
+605|1041|post-practice cryotherapy & recovery protocol|TRUE|2026-11-25
+609|1049|post-practice cryotherapy & recovery protocol|TRUE|2026-11-25
+617|1069|core stability & hip mobility session; cleared|TRUE|2026-11-25
+616|1005|core stability & hip mobility session; cleared|TRUE|2026-11-25
+644|1036|non-weight-bearing aquatic gait therapy|FALSE|2026-11-25
+611|1053|core stability & hip mobility session; cleared|TRUE|2026-11-25
+628|1040|post-practice cryotherapy & recovery protocol|TRUE|2026-11-25
+621|1071|non-weight-bearing aquatic gait therapy|FALSE|2026-11-25
+619|1003|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-25
+638|1055|core stability & hip mobility session; cleared|TRUE|2026-11-25
+615|1069|post-practice cryotherapy & recovery protocol|TRUE|2026-11-27
+641|1054|core stability & hip mobility session; cleared|TRUE|2026-11-27
+607|1019|core stability & hip mobility session; cleared|TRUE|2026-11-27
+612|1061|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-27
+632|1074|post-op immobilization & swelling control|FALSE|2026-11-27
+644|1008|core stability & hip mobility session; cleared|TRUE|2026-11-27
+637|1044|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-27
+646|1013|core stability & hip mobility session; cleared|TRUE|2026-11-27
+639|1002|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-27
+650|1048|post-practice cryotherapy & recovery protocol|TRUE|2026-11-27
+633|1036|post-op immobilization & swelling control|FALSE|2026-11-27
+625|1046|post-practice cryotherapy & recovery protocol|TRUE|2026-11-27
+621|1021|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-27
+616|1063|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-27
+629|1062|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-27
+620|1065|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-27
+631|1039|core stability & hip mobility session; cleared|TRUE|2026-11-27
+649|1074|early isometric range-of-motion progression|FALSE|2026-11-27
+627|1012|core stability & hip mobility session; cleared|TRUE|2026-11-27
+604|1044|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-27
+636|1023|core stability & hip mobility session; cleared|TRUE|2026-11-29
+642|1017|post-practice cryotherapy & recovery protocol|TRUE|2026-11-29
+634|1016|core stability & hip mobility session; cleared|TRUE|2026-11-29
+622|1061|core stability & hip mobility session; cleared|TRUE|2026-11-29
+627|1025|post-practice cryotherapy & recovery protocol|TRUE|2026-11-29
+630|1058|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-29
+609|1066|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-29
+632|1044|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-29
+617|1007|early isometric range-of-motion progression|FALSE|2026-11-29
+644|1016|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-29
+605|1051|core stability & hip mobility session; cleared|TRUE|2026-11-29
+640|1047|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-29
+639|1013|post-practice cryotherapy & recovery protocol|TRUE|2026-11-29
+625|1034|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-29
+638|1067|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-29
+619|1047|post-practice cryotherapy & recovery protocol|TRUE|2026-11-29
+610|1040|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-29
+649|1071|early isometric range-of-motion progression|FALSE|2026-11-29
+629|1070|dynamic warm-up & ankle taping; full clearance|TRUE|2026-11-29
+623|1061|soft-tissue myofascial release; cleared for practice|TRUE|2026-11-29
+639|1044|core stability & hip mobility session; cleared|TRUE|2026-12-01
+643|1060|core stability & hip mobility session; cleared|TRUE|2026-12-01
+636|1060|dynamic warm-up & ankle taping; full clearance|TRUE|2026-12-01
+635|1031|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-01
+612|1063|post-practice cryotherapy & recovery protocol|TRUE|2026-12-01
+615|1042|post-op immobilization & swelling control|FALSE|2026-12-01
+608|1020|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-01
+645|1041|dynamic warm-up & ankle taping; full clearance|TRUE|2026-12-01
+605|1075|non-weight-bearing aquatic gait therapy|FALSE|2026-12-01
+634|1025|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-01
+611|1062|core stability & hip mobility session; cleared|TRUE|2026-12-01
+628|1045|post-practice cryotherapy & recovery protocol|TRUE|2026-12-01
+627|1013|core stability & hip mobility session; cleared|TRUE|2026-12-01
+638|1034|post-practice cryotherapy & recovery protocol|TRUE|2026-12-01
+619|1068|core stability & hip mobility session; cleared|TRUE|2026-12-01
+637|1059|post-practice cryotherapy & recovery protocol|TRUE|2026-12-01
+647|1054|core stability & hip mobility session; cleared|TRUE|2026-12-01
+641|1046|dynamic warm-up & ankle taping; full clearance|TRUE|2026-12-01
+624|1075|early isometric range-of-motion progression|FALSE|2026-12-01
+629|1002|core stability & hip mobility session; cleared|TRUE|2026-12-01
+603|1009|post-practice cryotherapy & recovery protocol|TRUE|2026-12-03
+612|1006|post-practice cryotherapy & recovery protocol|TRUE|2026-12-03
+609|1044|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-03
+636|1052|dynamic warm-up & ankle taping; full clearance|TRUE|2026-12-03
+634|1020|post-practice cryotherapy & recovery protocol|TRUE|2026-12-03
+608|1064|post-practice cryotherapy & recovery protocol|TRUE|2026-12-03
+602|1006|core stability & hip mobility session; cleared|TRUE|2026-12-03
+637|1057|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-03
+628|1047|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-03
+638|1015|post-practice cryotherapy & recovery protocol|TRUE|2026-12-03
+622|1011|post-practice cryotherapy & recovery protocol|TRUE|2026-12-03
+618|1005|core stability & hip mobility session; cleared|TRUE|2026-12-03
+624|1007|non-weight-bearing aquatic gait therapy|FALSE|2026-12-03
+619|1017|dynamic warm-up & ankle taping; full clearance|TRUE|2026-12-03
+605|1065|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-03
+631|1040|dynamic warm-up & ankle taping; full clearance|TRUE|2026-12-03
+647|1050|dynamic warm-up & ankle taping; full clearance|TRUE|2026-12-03
+613|1057|core stability & hip mobility session; cleared|TRUE|2026-12-03
+641|1039|post-practice cryotherapy & recovery protocol|TRUE|2026-12-03
+644|1044|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-03
+632|1007|non-weight-bearing aquatic gait therapy|FALSE|2026-12-05
+645|1032|dynamic warm-up & ankle taping; full clearance|TRUE|2026-12-05
+629|1070|core stability & hip mobility session; cleared|TRUE|2026-12-05
+623|1046|post-practice cryotherapy & recovery protocol|TRUE|2026-12-05
+604|1014|dynamic warm-up & ankle taping; full clearance|TRUE|2026-12-05
+639|1047|dynamic warm-up & ankle taping; full clearance|TRUE|2026-12-05
+602|1069|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-05
+630|1003|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-05
+641|1073|early isometric range-of-motion progression|FALSE|2026-12-05
+638|1065|dynamic warm-up & ankle taping; full clearance|TRUE|2026-12-05
+624|1034|dynamic warm-up & ankle taping; full clearance|TRUE|2026-12-05
+608|1058|post-practice cryotherapy & recovery protocol|TRUE|2026-12-05
+615|1048|dynamic warm-up & ankle taping; full clearance|TRUE|2026-12-05
+634|1051|post-practice cryotherapy & recovery protocol|TRUE|2026-12-05
+611|1070|post-practice cryotherapy & recovery protocol|TRUE|2026-12-05
+603|1026|core stability & hip mobility session; cleared|TRUE|2026-12-05
+612|1068|post-practice cryotherapy & recovery protocol|TRUE|2026-12-05
+601|1020|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-05
+643|1060|post-practice cryotherapy & recovery protocol|TRUE|2026-12-05
+644|1029|dynamic warm-up & ankle taping; full clearance|TRUE|2026-12-05
+620|1060|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-07
+621|1071|early isometric range-of-motion progression|FALSE|2026-12-07
+642|1005|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-07
+618|1061|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-07
+623|1073|early isometric range-of-motion progression|FALSE|2026-12-07
+647|1041|post-practice cryotherapy & recovery protocol|TRUE|2026-12-07
+614|1026|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-07
+602|1030|post-practice cryotherapy & recovery protocol|TRUE|2026-12-07
+617|1050|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-07
+631|1024|core stability & hip mobility session; cleared|TRUE|2026-12-07
+637|1059|core stability & hip mobility session; cleared|TRUE|2026-12-07
+612|1044|post-practice cryotherapy & recovery protocol|TRUE|2026-12-07
+643|1009|core stability & hip mobility session; cleared|TRUE|2026-12-07
+636|1069|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-07
+606|1020|core stability & hip mobility session; cleared|TRUE|2026-12-07
+605|1002|post-practice cryotherapy & recovery protocol|TRUE|2026-12-07
+639|1031|dynamic warm-up & ankle taping; full clearance|TRUE|2026-12-07
+609|1076|early isometric range-of-motion progression|FALSE|2026-12-07
+644|1043|core stability & hip mobility session; cleared|TRUE|2026-12-07
+650|1025|dynamic warm-up & ankle taping; full clearance|TRUE|2026-12-07
+604|1040|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-09
+626|1009|core stability & hip mobility session; cleared|TRUE|2026-12-09
+625|1078|non-weight-bearing aquatic gait therapy|FALSE|2026-12-09
+610|1056|dynamic warm-up & ankle taping; full clearance|TRUE|2026-12-09
+636|1025|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-09
+641|1005|core stability & hip mobility session; cleared|TRUE|2026-12-09
+609|1038|dynamic warm-up & ankle taping; full clearance|TRUE|2026-12-09
+615|1011|post-practice cryotherapy & recovery protocol|TRUE|2026-12-09
+640|1012|dynamic warm-up & ankle taping; full clearance|TRUE|2026-12-09
+622|1015|core stability & hip mobility session; cleared|TRUE|2026-12-09
+617|1078|early isometric range-of-motion progression|FALSE|2026-12-09
+650|1004|core stability & hip mobility session; cleared|TRUE|2026-12-09
+620|1075|post-op immobilization & swelling control|FALSE|2026-12-09
+648|1064|post-practice cryotherapy & recovery protocol|TRUE|2026-12-09
+629|1071|non-weight-bearing aquatic gait therapy|FALSE|2026-12-09
+646|1022|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-09
+601|1038|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-09
+608|1043|post-practice cryotherapy & recovery protocol|TRUE|2026-12-09
+627|1001|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-09
+619|1074|early isometric range-of-motion progression|FALSE|2026-12-09
+630|1044|core stability & hip mobility session; cleared|TRUE|2026-12-11
+650|1044|core stability & hip mobility session; cleared|TRUE|2026-12-11
+606|1026|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-11
+643|1015|core stability & hip mobility session; cleared|TRUE|2026-12-11
+616|1011|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-11
+647|1003|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-11
+635|1067|post-practice cryotherapy & recovery protocol|TRUE|2026-12-11
+617|1054|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-11
+613|1060|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-11
+648|1053|core stability & hip mobility session; cleared|TRUE|2026-12-11
+641|1052|post-practice cryotherapy & recovery protocol|TRUE|2026-12-11
+629|1068|dynamic warm-up & ankle taping; full clearance|TRUE|2026-12-11
+633|1043|post-practice cryotherapy & recovery protocol|TRUE|2026-12-11
+644|1041|post-practice cryotherapy & recovery protocol|TRUE|2026-12-11
+646|1009|post-practice cryotherapy & recovery protocol|TRUE|2026-12-11
+636|1069|post-practice cryotherapy & recovery protocol|TRUE|2026-12-11
+610|1019|core stability & hip mobility session; cleared|TRUE|2026-12-11
+604|1011|soft-tissue myofascial release; cleared for practice|TRUE|2026-12-11
+609|1005|post-practice cryotherapy & recovery protocol|TRUE|2026-12-11
+634|1030|dynamic warm-up & ankle taping; full clearance|TRUE|2026-12-11
