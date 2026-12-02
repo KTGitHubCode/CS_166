@@ -1,7 +1,7 @@
 #!/bin/sh
 
 # Set the port to match startDB.sh and createDB.sh
-export PGPORT=1126
+export PGPORT=1326
 
 # Export classpath with the PostgreSQL driver
 export CLASSPATH=$CLASSPATH:$PWD/pg73jdbc3.jar

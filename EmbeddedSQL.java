@@ -975,6 +975,7 @@ public class EmbeddedSQL {
 
    private static void insertRegularStaff(Connection conn) throws SQLException, IOException {
       System.out.println("\n-- Insert into Regular_Staff (Press Enter to skip optional fields) --");
+      System.out.println("  [Note] Every Regular_Staff member must be assigned a supervising manager (Manages_reg_staff).");
       int jib = readInt("Staff ID (jib, required int): ", true, null, null);
       String fname = readRequiredString("First Name (required): ");
       String lname = readRequiredString("Last Name (required): ");
@@ -984,19 +985,43 @@ public class EmbeddedSQL {
       String jobTitle = readRequiredString("Job Title (required): ");
       String gender = readOptionalString("Gender (optional): ");
 
-      String sql = "INSERT INTO Regular_Staff (jib, fname, lname, salary, age, experience, job_title, gender) " +
-                   "VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
-      try (PreparedStatement ps = conn.prepareStatement(sql)) {
-         ps.setInt(1, jib);
-         ps.setString(2, fname);
-         ps.setString(3, lname);
-         setNullableDouble(ps, 4, salary);
-         setNullableInt(ps, 5, age);
-         setNullableInt(ps, 6, exp);
-         ps.setString(7, jobTitle);
-         setNullableString(ps, 8, gender);
-         ps.executeUpdate();
-         System.out.println("Success: Regular_Staff record inserted.");
+      // Mandatory supervising manager details to satisfy trg_require_regular_staff_manager
+      int mid = readInt("Supervising Manager ID (mid, required existing Manager ID): ", true, null, null);
+      Integer days = readInt("Days per week (optional, 1-7): ", false, 1, 7);
+      String[] schedule = readStringArray("Schedule (optional comma-separated, e.g., Mon 9-5, Wed 9-5): ");
+
+      String staffSql = "INSERT INTO Regular_Staff (jib, fname, lname, salary, age, experience, job_title, gender) " +
+                        "VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
+      String manageSql = "INSERT INTO Manages_reg_staff (mid, jib, days, schedule) VALUES (?, ?, ?, ?)";
+
+      boolean prevAutoCommit = conn.getAutoCommit();
+      conn.setAutoCommit(false);
+      try {
+         try (PreparedStatement ps = conn.prepareStatement(staffSql)) {
+            ps.setInt(1, jib);
+            ps.setString(2, fname);
+            ps.setString(3, lname);
+            setNullableDouble(ps, 4, salary);
+            setNullableInt(ps, 5, age);
+            setNullableInt(ps, 6, exp);
+            ps.setString(7, jobTitle);
+            setNullableString(ps, 8, gender);
+            ps.executeUpdate();
+         }
+         try (PreparedStatement ps2 = conn.prepareStatement(manageSql)) {
+            ps2.setInt(1, mid);
+            ps2.setInt(2, jib);
+            setNullableInt(ps2, 3, days);
+            setNullableStringArray(conn, ps2, 4, schedule, "varchar");
+            ps2.executeUpdate();
+         }
+         conn.commit();
+         System.out.println("Success: Regular_Staff record and Manages_reg_staff assignment inserted.");
+      } catch (SQLException e) {
+         conn.rollback();
+         throw e;
+      } finally {
+         conn.setAutoCommit(prevAutoCommit);
       }
    }
 
