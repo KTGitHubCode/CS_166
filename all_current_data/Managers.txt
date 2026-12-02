@@ -6,3 +6,75 @@
 6|Simone|Bauer|37|680000.00|Director of College Scouting|2022-05-18|10
 7|Gregory|holt|46|840000.00|Director of Salary Cap & Analytics|2021-02-08|16
 8|Valerie|Santos|40|520000.00|Director of Player Engagement|2023-03-22|12
+9|nathan|harper|37|477000.00|director of player personnel|2019-11-17|9
+10|justin|hale|40|610000.00|director of football analytics|2018-06-15|8
+11|walker|okafor|52|379000.00|senior scouting coordinator|2021-06-10|27
+12|kenneth|robertson|52|943000.00|director of team operations|2021-09-20|23
+13|daniela|palmer|59|538000.00|associate director of pro scouting|2022-06-17|29
+14|fletcher|berry|51|388000.00|director of player development|2023-10-04|24
+15|khalil|daniels|47|552000.00|director of stadium security|2021-07-09|6
+16|ethan|harrison|34|916000.00|facilities operations manager|2021-11-05|9
+17|julian|henderson|48|439000.00|event logistics director|2023-09-07|9
+18|montez|long|54|686000.00|director of sports science|2020-01-19|27
+19|titus|warren|38|556000.00|salary cap analyst manager|2025-05-05|16
+20|trenton|reynolds|60|836000.00|travel & logistics manager|2024-07-19|13
+21|malcolm|robertson|62|755000.00|equipment operations director|2018-07-15|15
+22|xavier|perry|36|820000.00|broadcast & media operations manager|2025-08-30|7
+23|felicia|knight|43|620000.00|hospitality & guest relations director|2019-03-07|12
+24|vincent|stevens|51|733000.00|turf & grounds director|2020-10-08|9
+25|tyler|gordon|51|496000.00|it & stadium systems manager|2025-12-05|20
+26|alicia|murray|40|385000.00|compliance & league affairs director|2020-01-05|10
+27|jasmine|hassan|36|303000.00|director of player personnel|2025-05-23|13
+28|evan|gibson|56|886000.00|director of football analytics|2019-01-11|8
+29|ulysses|butler|54|865000.00|senior scouting coordinator|2023-06-24|21
+30|andre|oconnor|52|522000.00|director of team operations|2019-02-05|11
+31|tyreek|walker|35|589000.00|associate director of pro scouting|2018-06-20|13
+32|sawyer|rice|62|729000.00|director of player development|2023-12-30|23
+33|valerie|hicks|34|477000.00|director of stadium security|2022-11-14|9
+34|hunter|surtain|57|660000.00|facilities operations manager|2020-10-28|18
+35|elena|hughes|59|642000.00|event logistics director|2021-04-25|10
+36|patrick|hogan|44|549000.00|director of sports science|2018-03-29|7
+37|sonia|bane|56|642000.00|salary cap analyst manager|2022-05-22|15
+38|greg|hall|59|545000.00|travel & logistics manager|2023-08-12|27
+39|derrick|pendelton|60|700000.00|equipment operations director|2019-03-20|12
+40|wesley|hunt|61|539000.00|broadcast & media operations manager|2023-05-30|16
+41|simone|graham|51|698000.00|hospitality & guest relations director|2023-01-20|14
+42|camila|hunt|51|757000.00|turf & grounds director|2022-10-26|18
+43|evelyn|wagner|37|294000.00|it & stadium systems manager|2019-04-21|7
+44|tanya|brooks|44|567000.00|compliance & league affairs director|2024-02-07|21
+45|quinnen|holmes|38|707000.00|director of player personnel|2023-04-06|14
+46|andre|hawkins|58|671000.00|director of football analytics|2020-09-26|29
+47|cedric|taylor|62|392000.00|senior scouting coordinator|2019-05-18|10
+48|zach|robertson|51|744000.00|director of team operations|2024-11-05|16
+49|marlon|hicks|48|829000.00|associate director of pro scouting|2020-03-14|22
+50|brianna|henderson|59|607000.00|director of player development|2024-01-26|10
+51|deandre|diaz|44|326000.00|director of stadium security|2022-02-19|6
+52|fiona|okafor|60|392000.00|facilities operations manager|2019-11-19|12
+53|brock|lin|35|598000.00|event logistics director|2021-06-05|9
+54|hunter|coleman|55|450000.00|director of sports science|2024-10-13|8
+55|clara|stone|57|440000.00|salary cap analyst manager|2024-06-15|15
+56|nicole|gomez|42|891000.00|travel & logistics manager|2018-09-28|6
+57|patrick|cole|34|612000.00|equipment operations director|2019-09-09|7
+58|calvin|russell|51|558000.00|broadcast & media operations manager|2025-01-09|13
+59|helena|ramos|55|902000.00|hospitality & guest relations director|2018-04-30|18
+60|christian|calloway|38|627000.00|turf & grounds director|2021-01-05|8
+61|daniela|vega|50|885000.00|it & stadium systems manager|2021-01-08|12
+62|arthur|alvarez|39|423000.00|compliance & league affairs director|2024-04-14|9
+63|kayla|payne|60|595000.00|director of player personnel|2020-12-13|18
+64|marcus|hicks|49|691000.00|director of football analytics|2021-08-25|27
+65|priya|patterson|52|738000.00|senior scouting coordinator|2023-01-15|19
+66|elena|armstrong|57|795000.00|director of team operations|2018-09-20|28
+67|blaine|jordan|45|933000.00|associate director of pro scouting|2021-01-03|20
+68|greg|hanson|48|900000.00|director of player development|2021-07-18|10
+69|liam|myers|60|466000.00|director of stadium security|2024-03-14|26
+70|rowan|morales|43|401000.00|facilities operations manager|2022-07-11|19
+71|kieran|mendez|36|296000.00|event logistics director|2022-03-12|9
+72|andre|booker|61|824000.00|director of sports science|2022-11-02|8
+73|camila|ortiz|47|499000.00|salary cap analyst manager|2024-06-04|22
+74|katherine|ferguson|37|412000.00|travel & logistics manager|2019-06-17|8
+75|maddox|bane|59|474000.00|equipment operations director|2020-03-20|24
+76|jasmine|lin|43|532000.00|broadcast & media operations manager|2025-09-14|9
+77|whitney|arnold|34|731000.00|hospitality & guest relations director|2020-01-31|10
+78|devon|nair|56|555000.00|turf & grounds director|2023-03-11|30
+79|taylor|harper|46|789000.00|it & stadium systems manager|2019-08-01|14
+80|lachlan|keller|36|926000.00|compliance & league affairs director|2018-04-01|13

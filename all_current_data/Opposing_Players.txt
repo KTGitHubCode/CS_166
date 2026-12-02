@@ -22,3 +22,1179 @@
 2022|Breece|Hall|73.0|220.0|25|4|New York Jets|RB
 2023|Quinnen|Williams|75.0|303.0|28|7|New York Jets|DT, DL
 2024|Sauce|gardner|75.0|200.0|25|4|New York Jets|CB, DB
+2025|dylan|grant|76.3|222.1|32|3|kansas city chiefs|qb
+2026|lamar|briggs|70.5|217.5|23|1|buffalo bills|rb
+2027|orion|holt|71.6|198.7|26|4|baltimore ravens|rb, kr
+2028|trent|price|72.9|200.0|25|4|denver broncos|wr
+2029|ryan|kailani|72.7|200.1|27|1|miami dolphins|wr, pr
+2030|griffin|armstrong|78.2|247.0|31|7|new york jets|te
+2031|tristan|hamilton|79.3|321.9|34|5|cincinnati bengals|ot, lt
+2032|ethan|wagner|75.8|305.8|31|2|cleveland browns|og, lg
+2033|jaden|hayes|75.5|306.2|23|2|pittsburgh steelers|c
+2034|malcolm|hunt|77.5|257.4|32|3|houston texans|de, edge
+2035|donovan|hawkins|74.1|310.1|32|10|indianapolis colts|dt, dl
+2036|rowan|ramos|72.7|230.7|34|9|jacksonville jaguars|ilb, lb
+2037|ulysses|silva|76.4|253.4|32|11|tennessee titans|olb, edge
+2038|spencer|cole|72.2|202.8|24|1|las vegas raiders|cb, db
+2039|ethan|spencer|72.9|199.9|28|2|los angeles chargers|fs, ss, db
+2040|tucker|porter|71.6|189.4|25|4|new england patriots|k, pk
+2041|walker|rose|73.9|209.8|29|8|dallas cowboys|p
+2042|kenneth|boone|73.0|234.8|30|4|philadelphia eagles|ls
+2043|malik|price|73.6|221.1|33|2|new york giants|qb
+2044|elliot|vance|71.0|208.9|22|1|washington commanders|rb
+2045|owen|sieler|69.4|219.0|26|2|detroit lions|rb, kr
+2046|stefon|owens|73.9|191.0|32|6|green bay packers|wr
+2047|marcus|reyes|71.9|186.7|31|8|minnesota vikings|wr, pr
+2048|noah|hunter|78.9|254.7|24|3|chicago bears|te
+2049|blaine|hanson|77.0|315.2|31|9|san francisco 49ers|ot, lt
+2050|ryan|matthews|76.5|312.7|28|6|seattle seahawks|og, lg
+2051|jasper|jordan|75.6|310.1|29|7|los angeles rams|c
+2052|elliot|armstrong|77.1|268.0|24|3|arizona cardinals|de, edge
+2053|roquan|bennett|74.9|306.0|35|6|tampa bay buccaneers|dt, dl
+2054|stefon|hogan|73.3|241.9|22|1|new orleans saints|ilb, lb
+2055|bennett|armstrong|76.3|243.5|24|2|atlanta falcons|olb, edge
+2056|lucas|dawson|73.4|191.2|23|2|carolina panthers|cb, db
+2057|fletcher|bryant|71.9|203.8|23|2|kansas city chiefs|fs, ss, db
+2058|bennett|simmons|72.5|189.0|31|5|buffalo bills|k, pk
+2059|malcolm|briggs|76.1|218.5|28|4|baltimore ravens|p
+2060|tucker|vance|74.7|237.3|31|4|denver broncos|ls
+2061|zach|griffin|76.4|220.8|28|4|miami dolphins|qb
+2062|dalton|kailani|69.6|215.0|28|2|new york jets|rb
+2063|quentin|surtain|70.3|205.6|35|3|cincinnati bengals|rb, kr
+2064|omar|simpson|72.0|197.9|31|7|cleveland browns|wr
+2065|jaden|oconnor|70.6|190.9|33|10|pittsburgh steelers|wr, pr
+2066|kenneth|hunter|75.5|245.8|23|1|houston texans|te
+2067|christian|holloway|80.0|308.5|22|1|indianapolis colts|ot, lt
+2068|bennett|arnold|77.1|310.3|34|2|jacksonville jaguars|og, lg
+2069|lamar|lin|76.8|315.9|30|6|tennessee titans|c
+2070|garrett|burns|78.2|266.2|29|7|las vegas raiders|de, edge
+2071|logan|wagner|76.3|311.5|30|5|los angeles chargers|dt, dl
+2072|kenneth|morales|73.4|235.4|34|8|new england patriots|ilb, lb
+2073|orion|simmons|75.8|252.3|22|1|dallas cowboys|olb, edge
+2074|nathan|khoury|72.6|206.8|33|1|philadelphia eagles|cb, db
+2075|trevor|nair|75.0|210.3|26|5|new york giants|fs, ss, db
+2076|xavier|dunn|71.2|196.0|29|5|washington commanders|k, pk
+2077|trent|flores|73.2|206.8|26|5|detroit lions|p
+2078|tyler|ortiz|75.2|246.8|33|1|green bay packers|ls
+2079|austin|perkins|74.4|232.0|28|1|minnesota vikings|qb
+2080|gregory|flores|71.3|214.2|23|1|chicago bears|rb
+2081|sawyer|okafor|72.4|213.7|29|8|san francisco 49ers|rb, kr
+2082|darius|holloway|71.7|192.7|29|5|seattle seahawks|wr
+2083|roquan|sieler|72.0|189.0|24|1|los angeles rams|wr, pr
+2084|joshua|mendez|76.2|245.1|32|6|arizona cardinals|te
+2085|garrett|mercer|77.2|321.2|22|1|tampa bay buccaneers|ot, lt
+2086|christian|shaw|78.2|303.6|28|4|new orleans saints|og, lg
+2087|jamal|robertson|75.7|299.0|34|5|atlanta falcons|c
+2088|trenton|gordon|76.5|267.6|23|2|carolina panthers|de, edge
+2089|greg|chen|76.4|303.3|23|2|kansas city chiefs|dt, dl
+2090|nolan|lin|74.4|240.0|31|4|buffalo bills|ilb, lb
+2091|kieran|russell|75.4|243.0|23|1|baltimore ravens|olb, edge
+2092|blaine|berry|71.8|190.2|28|7|denver broncos|cb, db
+2093|zander|woods|73.3|204.9|24|2|miami dolphins|fs, ss, db
+2094|darius|calloway|73.3|203.8|30|2|new york jets|k, pk
+2095|garrett|sterling|74.8|208.0|23|1|cincinnati bengals|p
+2096|isaac|mcallister|74.4|231.3|32|11|cleveland browns|ls
+2097|vincent|lin|74.9|231.4|29|4|pittsburgh steelers|qb
+2098|lucas|reynolds|69.7|214.6|29|6|houston texans|rb
+2099|kenneth|morales|69.6|203.0|22|1|indianapolis colts|rb, kr
+2100|trevor|cole|74.9|191.5|33|10|jacksonville jaguars|wr
+2101|tanner|ford|72.7|182.3|29|4|tennessee titans|wr, pr
+2102|spencer|thornton|77.4|242.4|32|5|las vegas raiders|te
+2103|colton|sullivan|80.0|325.7|27|1|los angeles chargers|ot, lt
+2104|deandre|henry|77.0|306.7|22|1|new england patriots|og, lg
+2105|dylan|dunn|75.8|298.6|24|3|dallas cowboys|c
+2106|stetson|henderson|76.8|273.4|24|3|philadelphia eagles|de, edge
+2107|cade|patterson|76.1|310.2|28|5|new york giants|dt, dl
+2108|patrick|robertson|72.6|249.1|27|3|washington commanders|ilb, lb
+2109|rowan|hawkins|76.3|243.9|32|4|detroit lions|olb, edge
+2110|brock|mcdonald|72.8|189.4|31|5|green bay packers|cb, db
+2111|nolan|alvarez|74.6|197.6|25|3|minnesota vikings|fs, ss, db
+2112|maddox|mensah|72.4|188.3|31|8|chicago bears|k, pk
+2113|carlos|mason|75.4|203.8|25|2|san francisco 49ers|p
+2114|omar|daniels|74.9|230.6|29|3|seattle seahawks|ls
+2115|kendrick|crawford|76.4|220.1|30|8|los angeles rams|qb
+2116|grant|bonitto|71.4|208.8|35|9|arizona cardinals|rb
+2117|cedric|williams|70.8|211.0|24|1|tampa bay buccaneers|rb, kr
+2118|kieran|marshall|73.4|196.0|32|7|new orleans saints|wr
+2119|austin|woods|70.7|192.7|26|2|atlanta falcons|wr, pr
+2120|garrett|washington|78.9|254.1|31|10|carolina panthers|te
+2121|kofi|reid|80.2|318.7|34|3|kansas city chiefs|ot, lt
+2122|stetson|holt|77.0|304.0|29|1|buffalo bills|og, lg
+2123|roquan|hunt|74.8|314.0|33|6|baltimore ravens|c
+2124|kendrick|hanson|75.3|262.9|23|1|denver broncos|de, edge
+2125|titus|bellamy|76.2|313.9|25|4|miami dolphins|dt, dl
+2126|justin|mercer|72.9|239.4|24|2|new york jets|ilb, lb
+2127|wyatt|sterling|75.2|258.3|29|5|cincinnati bengals|olb, edge
+2128|darius|hunter|72.5|196.0|34|11|cleveland browns|cb, db
+2129|isaiah|mcallister|71.6|217.9|27|3|pittsburgh steelers|fs, ss, db
+2130|nathan|mcallister|71.4|187.2|28|4|houston texans|k, pk
+2131|tucker|palmer|76.3|213.6|32|3|indianapolis colts|p
+2132|emmett|foster|74.8|231.3|31|5|jacksonville jaguars|ls
+2133|kofi|bell|75.2|232.3|29|6|tennessee titans|qb
+2134|tucker|cho|70.0|216.1|22|1|las vegas raiders|rb
+2135|owen|perry|69.9|215.2|31|4|los angeles chargers|rb, kr
+2136|jordan|cho|71.8|205.2|27|4|new england patriots|wr
+2137|gregory|morales|71.0|201.9|33|5|dallas cowboys|wr, pr
+2138|deandre|delgado|75.8|247.7|26|3|philadelphia eagles|te
+2139|kevin|wagner|78.3|311.4|26|1|new york giants|ot, lt
+2140|breece|henderson|75.4|322.1|22|1|washington commanders|og, lg
+2141|trent|hanson|76.9|311.7|27|6|detroit lions|c
+2142|jasper|robertson|77.1|263.8|35|8|green bay packers|de, edge
+2143|justin|berry|76.9|299.6|34|1|minnesota vikings|dt, dl
+2144|maddox|holmes|73.2|245.9|32|4|chicago bears|ilb, lb
+2145|brock|hudson|75.2|244.0|24|2|san francisco 49ers|olb, edge
+2146|gregory|boone|71.9|186.0|33|11|seattle seahawks|cb, db
+2147|kenneth|vega|72.0|197.5|27|1|los angeles rams|fs, ss, db
+2148|desmond|hicks|74.1|195.6|23|1|arizona cardinals|k, pk
+2149|terrence|hunter|73.4|213.1|25|2|tampa bay buccaneers|p
+2150|bennett|ramos|74.0|239.5|22|1|new orleans saints|ls
+2151|roquan|sieler|76.9|221.0|32|9|atlanta falcons|qb
+2152|brock|armstrong|70.4|213.7|25|2|carolina panthers|rb
+2153|landon|kailani|72.2|198.9|35|8|kansas city chiefs|rb, kr
+2154|devon|ferguson|73.6|199.1|26|3|buffalo bills|wr
+2155|victor|mcdonald|72.3|189.7|25|2|baltimore ravens|wr, pr
+2156|xavier|bryant|78.9|244.1|28|6|denver broncos|te
+2157|rowan|morales|78.4|326.5|30|9|miami dolphins|ot, lt
+2158|devon|sloan|77.9|312.1|22|1|new york jets|og, lg
+2159|greg|mcallister|77.4|305.6|31|4|cincinnati bengals|c
+2160|tyreek|bell|75.4|258.0|25|2|cleveland browns|de, edge
+2161|julian|khoury|74.3|314.6|32|5|pittsburgh steelers|dt, dl
+2162|jordan|hawkins|73.9|234.4|29|5|houston texans|ilb, lb
+2163|trenton|shaw|75.3|243.1|22|1|indianapolis colts|olb, edge
+2164|andre|stephens|72.9|205.7|23|2|jacksonville jaguars|cb, db
+2165|cade|cho|74.9|217.3|27|4|tennessee titans|fs, ss, db
+2166|desmond|matthews|73.2|186.7|34|7|las vegas raiders|k, pk
+2167|harlan|stevens|75.9|211.6|33|2|los angeles chargers|p
+2168|reid|gomez|72.7|230.7|22|1|new england patriots|ls
+2169|ryan|hudson|75.9|230.8|25|4|dallas cowboys|qb
+2170|isaiah|okafor|69.5|211.9|28|4|philadelphia eagles|rb
+2171|hunter|berry|70.9|212.7|30|3|new york giants|rb, kr
+2172|nolan|silva|72.9|203.2|29|7|washington commanders|wr
+2173|raymond|berry|70.7|202.9|27|4|detroit lions|wr, pr
+2174|montez|powell|78.2|250.1|27|6|green bay packers|te
+2175|brock|mills|78.6|311.9|30|3|minnesota vikings|ot, lt
+2176|tyreek|bauer|77.4|307.8|30|8|chicago bears|og, lg
+2177|sauce|alexander|74.0|296.4|25|2|san francisco 49ers|c
+2178|lucas|palmer|75.3|268.2|35|4|seattle seahawks|de, edge
+2179|joshua|mills|76.6|309.7|25|2|los angeles rams|dt, dl
+2180|isaac|mcdonald|73.2|233.4|23|2|arizona cardinals|ilb, lb
+2181|terrence|crawford|76.4|257.4|23|2|tampa bay buccaneers|olb, edge
+2182|tyler|mercer|71.3|198.1|25|3|new orleans saints|cb, db
+2183|trenton|williams|74.0|209.9|34|6|atlanta falcons|fs, ss, db
+2184|reid|holloway|71.8|187.7|33|7|carolina panthers|k, pk
+2185|damian|russell|74.1|223.3|34|1|kansas city chiefs|p
+2186|gabriel|sieler|74.3|249.1|31|9|buffalo bills|ls
+2187|isaiah|nichols|74.1|224.7|34|6|baltimore ravens|qb
+2188|raymond|pendelton|71.9|222.6|33|11|denver broncos|rb
+2189|bennett|sparks|71.2|218.0|28|2|miami dolphins|rb, kr
+2190|wesley|ramos|72.7|199.3|35|10|new york jets|wr
+2191|cole|patel|72.1|188.0|32|3|cincinnati bengals|wr, pr
+2192|liam|khoury|76.1|257.6|31|7|cleveland browns|te
+2193|ethan|silva|78.9|313.7|26|3|pittsburgh steelers|ot, lt
+2194|garrett|alvarez|78.1|317.6|31|5|houston texans|og, lg
+2195|greg|vega|75.7|307.3|23|2|indianapolis colts|c
+2196|fletcher|daniels|75.1|276.8|29|5|jacksonville jaguars|de, edge
+2197|quentin|holt|76.0|318.1|35|12|tennessee titans|dt, dl
+2198|trent|robertson|74.7|233.7|27|6|las vegas raiders|ilb, lb
+2199|kendrick|hamilton|76.4|251.8|25|1|los angeles chargers|olb, edge
+2200|aaron|vance|71.0|206.5|22|1|new england patriots|cb, db
+2201|greg|burns|71.9|215.5|26|3|dallas cowboys|fs, ss, db
+2202|carlos|tucker|71.4|187.8|30|7|philadelphia eagles|k, pk
+2203|blaine|bell|75.7|202.8|26|2|new york giants|p
+2204|arthur|ferguson|72.9|238.5|23|2|washington commanders|ls
+2205|khalil|holt|74.6|216.5|32|2|detroit lions|qb
+2206|gabriel|butler|71.9|219.1|22|1|green bay packers|rb
+2207|darius|patterson|71.3|214.3|34|6|minnesota vikings|rb, kr
+2208|quinnen|mendez|73.1|206.9|25|1|chicago bears|wr
+2209|rowan|bryant|70.3|203.8|25|2|san francisco 49ers|wr, pr
+2210|ulysses|cho|78.3|257.0|30|9|seattle seahawks|te
+2211|mason|gomez|77.3|317.7|28|6|los angeles rams|ot, lt
+2212|cade|sloan|77.2|307.4|22|1|arizona cardinals|og, lg
+2213|rowan|alvarez|77.2|307.6|32|7|tampa bay buccaneers|c
+2214|tariq|calloway|78.5|263.9|29|3|new orleans saints|de, edge
+2215|julian|bellamy|75.5|314.2|25|3|atlanta falcons|dt, dl
+2216|xavier|gardner|73.6|240.9|26|4|carolina panthers|ilb, lb
+2217|malcolm|bell|76.1|258.3|26|4|kansas city chiefs|olb, edge
+2218|gage|ortiz|73.7|195.2|31|7|buffalo bills|cb, db
+2219|spencer|hall|74.3|207.5|34|2|baltimore ravens|fs, ss, db
+2220|nolan|bryant|71.2|192.0|35|12|denver broncos|k, pk
+2221|ethan|salazar|75.1|204.4|32|9|miami dolphins|p
+2222|kendrick|harper|74.0|239.1|27|4|new york jets|ls
+2223|quinnen|holmes|73.9|227.9|33|3|cincinnati bengals|qb
+2224|zach|washington|70.4|210.4|28|3|cleveland browns|rb
+2225|sawyer|ferguson|69.4|199.1|32|1|pittsburgh steelers|rb, kr
+2226|fletcher|hogan|74.3|188.4|25|3|houston texans|wr
+2227|logan|kim|72.7|182.6|25|4|indianapolis colts|wr, pr
+2228|justin|hale|78.8|259.4|23|2|jacksonville jaguars|te
+2229|cade|graham|78.2|326.7|22|1|tennessee titans|ot, lt
+2230|julian|khoury|76.9|312.1|35|7|las vegas raiders|og, lg
+2231|wesley|stephens|74.5|305.8|24|2|los angeles chargers|c
+2232|nolan|dunn|77.1|263.7|24|3|new england patriots|de, edge
+2233|tyreek|kowalski|75.0|301.4|32|7|dallas cowboys|dt, dl
+2234|christian|taylor|73.6|237.0|25|2|philadelphia eagles|ilb, lb
+2235|nolan|kowalski|74.5|246.2|24|3|new york giants|olb, edge
+2236|kenneth|taylor|73.9|194.1|26|5|washington commanders|cb, db
+2237|tyler|finch|73.6|203.9|24|1|detroit lions|fs, ss, db
+2238|kofi|simpson|72.6|191.4|32|4|green bay packers|k, pk
+2239|elliot|arnold|76.3|219.4|25|3|minnesota vikings|p
+2240|dylan|arnold|73.3|235.3|23|1|chicago bears|ls
+2241|brock|rice|73.6|224.7|25|3|san francisco 49ers|qb
+2242|desmond|ramos|70.5|225.4|33|3|seattle seahawks|rb
+2243|desmond|black|71.1|209.4|23|2|los angeles rams|rb, kr
+2244|titus|spencer|73.2|207.0|29|3|arizona cardinals|wr
+2245|garrett|reyes|72.1|186.6|22|1|tampa bay buccaneers|wr, pr
+2246|jordan|surtain|76.1|253.1|33|1|new orleans saints|te
+2247|evan|mason|78.0|307.6|22|1|atlanta falcons|ot, lt
+2248|quentin|bryant|76.3|308.4|33|11|carolina panthers|og, lg
+2249|nik|mcallister|76.7|309.2|26|2|kansas city chiefs|c
+2250|tariq|webb|78.4|273.1|26|2|buffalo bills|de, edge
+2251|quentin|bane|75.2|302.3|26|3|baltimore ravens|dt, dl
+2252|gabriel|mercer|74.8|246.8|31|9|denver broncos|ilb, lb
+2253|isaiah|kim|75.6|259.6|27|1|miami dolphins|olb, edge
+2254|logan|holt|71.3|189.4|25|3|new york jets|cb, db
+2255|khalil|daniels|73.7|202.5|24|1|cincinnati bengals|fs, ss, db
+2256|greg|nichols|72.6|202.2|29|4|cleveland browns|k, pk
+2257|malcolm|bell|73.4|204.4|23|1|pittsburgh steelers|p
+2258|grant|ramos|73.7|231.5|23|1|houston texans|ls
+2259|ethan|rice|74.0|233.6|35|9|indianapolis colts|qb
+2260|nolan|bane|72.1|214.6|28|7|jacksonville jaguars|rb
+2261|rashad|alexander|71.5|204.3|26|3|tennessee titans|rb, kr
+2262|christian|mills|71.8|190.2|34|12|las vegas raiders|wr
+2263|wyatt|payne|72.9|185.7|22|1|los angeles chargers|wr, pr
+2264|caleb|murray|77.3|248.7|35|6|new england patriots|te
+2265|brock|reed|77.6|322.5|35|7|dallas cowboys|ot, lt
+2266|breece|tucker|75.8|313.8|24|1|philadelphia eagles|og, lg
+2267|roquan|brooks|76.5|300.6|22|1|new york giants|c
+2268|lamar|bane|77.0|264.9|23|2|washington commanders|de, edge
+2269|gabriel|griffin|74.6|312.8|22|1|detroit lions|dt, dl
+2270|ryan|perry|75.0|249.6|27|1|green bay packers|ilb, lb
+2271|tyler|nair|76.4|253.6|30|2|minnesota vikings|olb, edge
+2272|darius|morales|74.4|203.9|24|2|chicago bears|cb, db
+2273|sawyer|perkins|72.3|199.8|34|7|san francisco 49ers|fs, ss, db
+2274|sauce|cruz|74.1|196.7|29|5|seattle seahawks|k, pk
+2275|montez|taylor|76.3|210.8|25|1|los angeles rams|p
+2276|trent|hunter|74.3|246.7|29|8|arizona cardinals|ls
+2277|rashad|griffin|74.2|225.9|30|4|tampa bay buccaneers|qb
+2278|harlan|ramos|71.8|207.0|25|4|new orleans saints|rb
+2279|owen|armstrong|71.0|210.8|26|5|atlanta falcons|rb, kr
+2280|deandre|brooks|75.0|203.2|23|1|carolina panthers|wr
+2281|damian|nichols|71.2|194.3|25|2|kansas city chiefs|wr, pr
+2282|cade|hughes|78.9|260.0|24|2|buffalo bills|te
+2283|gage|perry|78.8|308.6|28|1|baltimore ravens|ot, lt
+2284|derrick|pendelton|77.4|322.9|23|2|denver broncos|og, lg
+2285|xavier|salazar|74.1|309.5|30|2|miami dolphins|c
+2286|wyatt|thornton|76.6|269.6|22|1|new york jets|de, edge
+2287|jalen|hassan|75.1|307.3|29|3|cincinnati bengals|dt, dl
+2288|jordan|kerr|72.2|241.4|33|1|cleveland browns|ilb, lb
+2289|griffin|cruz|76.2|257.9|29|5|pittsburgh steelers|olb, edge
+2290|preston|foster|73.3|188.1|23|1|houston texans|cb, db
+2291|walker|oconnor|72.8|204.1|26|4|indianapolis colts|fs, ss, db
+2292|xavier|gilmore|73.9|196.9|22|1|jacksonville jaguars|k, pk
+2293|trevon|mason|73.3|209.5|24|2|tennessee titans|p
+2294|ryan|booker|74.0|240.6|32|4|las vegas raiders|ls
+2295|andre|cross|76.3|229.5|32|5|los angeles chargers|qb
+2296|darius|holloway|72.3|208.8|35|1|new england patriots|rb
+2297|aaron|gordon|70.0|201.0|25|1|dallas cowboys|rb, kr
+2298|bennett|mcdonald|74.6|200.8|32|11|philadelphia eagles|wr
+2299|hunter|washington|72.0|192.1|28|1|new york giants|wr, pr
+2300|titus|cruz|77.4|248.5|33|3|washington commanders|te
+2301|cole|booker|79.9|317.0|35|12|detroit lions|ot, lt
+2302|trevon|bonitto|76.4|310.4|32|6|green bay packers|og, lg
+2303|dylan|surtain|75.9|296.8|22|1|minnesota vikings|c
+2304|jalen|diaz|76.2|273.5|24|3|chicago bears|de, edge
+2305|rashad|kim|76.7|302.4|23|1|san francisco 49ers|dt, dl
+2306|justin|pendelton|75.0|243.0|28|4|seattle seahawks|ilb, lb
+2307|ethan|silva|74.7|250.7|24|2|los angeles rams|olb, edge
+2308|malcolm|bryant|74.4|189.1|34|10|arizona cardinals|cb, db
+2309|kenneth|reyes|74.2|211.0|23|1|tampa bay buccaneers|fs, ss, db
+2310|javonte|palmer|71.7|186.7|34|5|new orleans saints|k, pk
+2311|garrett|surtain|73.5|222.5|31|5|atlanta falcons|p
+2312|quinnen|hall|74.1|230.6|32|9|carolina panthers|ls
+2313|calvin|hicks|73.8|226.3|32|4|kansas city chiefs|qb
+2314|malik|diaz|72.0|222.9|28|2|buffalo bills|rb
+2315|marcus|williams|71.4|198.3|26|3|baltimore ravens|rb, kr
+2316|ethan|hunter|73.8|204.6|29|1|denver broncos|wr
+2317|tristan|gardner|70.0|195.6|24|2|miami dolphins|wr, pr
+2318|tua|rose|77.0|250.7|22|1|new york jets|te
+2319|stefon|black|79.9|311.1|34|6|cincinnati bengals|ot, lt
+2320|christian|sterling|78.3|315.5|35|10|cleveland browns|og, lg
+2321|malcolm|surtain|76.0|309.6|27|1|pittsburgh steelers|c
+2322|lachlan|holt|77.6|272.3|34|10|houston texans|de, edge
+2323|tanner|hassan|75.9|316.2|26|1|indianapolis colts|dt, dl
+2324|parker|russell|72.4|240.0|28|2|jacksonville jaguars|ilb, lb
+2325|trevon|hayes|75.7|242.3|26|3|tennessee titans|olb, edge
+2326|caleb|mills|71.6|189.7|27|6|las vegas raiders|cb, db
+2327|donovan|hale|71.6|211.9|29|1|los angeles chargers|fs, ss, db
+2328|emmett|brooks|74.2|187.1|33|12|new england patriots|k, pk
+2329|brandon|tate|74.1|204.0|29|4|dallas cowboys|p
+2330|dorian|ford|75.2|240.6|23|1|philadelphia eagles|ls
+2331|austin|caldwell|76.6|219.5|35|12|new york giants|qb
+2332|arthur|long|71.4|211.0|33|3|washington commanders|rb
+2333|noah|reynolds|70.1|216.7|24|3|detroit lions|rb, kr
+2334|donovan|owens|72.7|208.5|30|2|green bay packers|wr
+2335|sebastian|nair|71.2|197.2|27|1|minnesota vikings|wr, pr
+2336|ulysses|ramos|78.3|252.7|26|2|chicago bears|te
+2337|brock|matthews|79.3|317.1|26|4|san francisco 49ers|ot, lt
+2338|marlon|crawford|77.1|321.5|23|1|seattle seahawks|og, lg
+2339|aaron|patterson|76.5|301.7|26|1|los angeles rams|c
+2340|justin|porter|77.0|273.5|34|4|arizona cardinals|de, edge
+2341|ethan|ferguson|76.1|311.4|35|14|tampa bay buccaneers|dt, dl
+2342|tua|delgado|72.4|233.0|27|2|new orleans saints|ilb, lb
+2343|cole|cole|73.9|245.1|25|1|atlanta falcons|olb, edge
+2344|grant|hawkins|73.9|190.9|25|2|carolina panthers|cb, db
+2345|cade|black|73.2|206.6|26|2|kansas city chiefs|fs, ss, db
+2346|brandon|lin|71.8|195.6|31|4|buffalo bills|k, pk
+2347|liam|ford|76.1|209.5|26|3|baltimore ravens|p
+2348|desmond|mensah|72.8|249.5|24|1|denver broncos|ls
+2349|khalil|silva|75.1|212.8|28|3|miami dolphins|qb
+2350|bennett|walker|71.0|222.5|27|2|new york jets|rb
+2351|stefon|long|71.0|199.6|33|5|cincinnati bengals|rb, kr
+2352|kenneth|spencer|73.0|209.0|30|2|cleveland browns|wr
+2353|miles|owens|71.4|197.7|22|1|pittsburgh steelers|wr, pr
+2354|walker|daniels|76.5|263.1|24|1|houston texans|te
+2355|dalton|ferguson|78.0|307.3|32|7|indianapolis colts|ot, lt
+2356|christian|lin|75.5|316.3|35|2|jacksonville jaguars|og, lg
+2357|gage|coleman|77.1|296.1|34|13|tennessee titans|c
+2358|wyatt|vance|78.3|260.0|31|9|las vegas raiders|de, edge
+2359|pierce|jordan|76.1|316.2|33|12|los angeles chargers|dt, dl
+2360|derrick|ruiz|74.1|243.4|25|2|new england patriots|ilb, lb
+2361|trent|chen|74.4|251.2|33|11|dallas cowboys|olb, edge
+2362|logan|hughes|71.4|199.6|30|5|philadelphia eagles|cb, db
+2363|hunter|oconnor|73.3|203.2|25|3|new york giants|fs, ss, db
+2364|marcus|thornton|72.7|184.2|22|1|washington commanders|k, pk
+2365|orion|rose|75.3|221.3|31|8|detroit lions|p
+2366|justin|briggs|74.0|235.5|27|5|green bay packers|ls
+2367|montez|bryant|76.9|228.8|30|5|minnesota vikings|qb
+2368|tyler|jordan|71.1|224.3|31|7|chicago bears|rb
+2369|raymond|mensah|72.4|198.5|27|2|san francisco 49ers|rb, kr
+2370|quinnen|reynolds|74.3|200.0|28|2|seattle seahawks|wr
+2371|bryce|sterling|70.4|202.8|26|2|los angeles rams|wr, pr
+2372|gregory|boyd|76.3|260.5|29|4|arizona cardinals|te
+2373|mason|cross|80.3|307.8|32|2|tampa bay buccaneers|ot, lt
+2374|desmond|cruz|75.2|318.7|23|1|new orleans saints|og, lg
+2375|cedric|nichols|76.6|299.7|30|3|atlanta falcons|c
+2376|xavier|woods|75.1|258.5|31|2|carolina panthers|de, edge
+2377|titus|kincaid|75.6|316.1|26|4|kansas city chiefs|dt, dl
+2378|jordan|dawson|72.5|229.3|23|2|buffalo bills|ilb, lb
+2379|jaden|gibson|74.6|256.3|26|1|baltimore ravens|olb, edge
+2380|evan|henry|73.6|206.0|28|5|denver broncos|cb, db
+2381|trenton|russell|72.7|218.0|32|4|miami dolphins|fs, ss, db
+2382|landon|hall|73.8|190.0|34|1|new york jets|k, pk
+2383|jordan|rice|74.6|203.0|23|1|cincinnati bengals|p
+2384|kofi|shaw|75.6|237.6|31|8|cleveland browns|ls
+2385|victor|lin|76.5|221.1|23|1|pittsburgh steelers|qb
+2386|trevon|woods|70.9|210.7|31|3|houston texans|rb
+2387|harlan|dixon|69.8|208.0|32|2|indianapolis colts|rb, kr
+2388|isaac|calloway|72.4|190.9|29|4|jacksonville jaguars|wr
+2389|hunter|warren|73.1|188.5|25|3|tennessee titans|wr, pr
+2390|deandre|hogan|78.9|262.7|29|2|las vegas raiders|te
+2391|logan|mills|80.1|318.4|23|1|los angeles chargers|ot, lt
+2392|tristan|palmer|76.7|320.2|28|2|new england patriots|og, lg
+2393|ryan|reyes|75.1|309.4|30|8|dallas cowboys|c
+2394|dorian|ramsey|77.4|274.9|24|3|philadelphia eagles|de, edge
+2395|carlos|griffin|77.1|302.2|23|2|new york giants|dt, dl
+2396|nik|reid|74.1|231.7|30|4|washington commanders|ilb, lb
+2397|trevon|vance|76.9|252.1|22|1|detroit lions|olb, edge
+2398|garrett|dawson|71.1|193.6|30|4|green bay packers|cb, db
+2399|owen|foster|73.7|196.7|24|2|minnesota vikings|fs, ss, db
+2400|tariq|mcdonald|74.1|203.2|24|3|chicago bears|k, pk
+2401|tucker|bell|73.5|208.3|30|5|san francisco 49ers|p
+2402|cameron|kailani|75.4|246.0|24|2|seattle seahawks|ls
+2403|vincent|long|75.1|220.2|34|5|los angeles rams|qb
+2404|tua|griffin|70.3|206.6|30|1|arizona cardinals|rb
+2405|rashad|spencer|70.2|200.8|22|1|tampa bay buccaneers|rb, kr
+2406|owen|cross|74.1|201.2|28|1|new orleans saints|wr
+2407|jasper|sparks|71.1|185.9|27|6|atlanta falcons|wr, pr
+2408|spencer|bellamy|77.5|263.5|28|2|carolina panthers|te
+2409|orion|bryant|77.4|307.4|30|3|kansas city chiefs|ot, lt
+2410|lachlan|williams|77.3|320.9|24|2|buffalo bills|og, lg
+2411|dorian|jordan|77.2|298.5|30|2|baltimore ravens|c
+2412|zander|black|76.9|260.0|23|1|denver broncos|de, edge
+2413|arthur|oconnor|74.1|312.4|31|1|miami dolphins|dt, dl
+2414|montez|dunn|75.0|234.1|33|4|new york jets|ilb, lb
+2415|spencer|dixon|76.2|248.8|29|6|cincinnati bengals|olb, edge
+2416|preston|bell|72.3|192.7|31|8|cleveland browns|cb, db
+2417|kieran|walker|73.9|211.5|24|3|pittsburgh steelers|fs, ss, db
+2418|calvin|wagner|72.5|201.4|26|2|houston texans|k, pk
+2419|isaac|pendelton|75.4|223.7|32|2|indianapolis colts|p
+2420|gregory|bryant|74.2|229.7|32|5|jacksonville jaguars|ls
+2421|malik|booker|75.4|231.5|23|1|tennessee titans|qb
+2422|austin|mendez|72.8|218.4|31|1|las vegas raiders|rb
+2423|wesley|woods|70.4|209.6|26|4|los angeles chargers|rb, kr
+2424|raymond|boyd|72.1|197.2|24|1|new england patriots|wr
+2425|lucas|mensah|73.3|186.5|31|1|dallas cowboys|wr, pr
+2426|tanner|myers|77.2|250.1|31|8|philadelphia eagles|te
+2427|logan|okafor|79.2|312.4|33|12|new york giants|ot, lt
+2428|roquan|ferguson|78.2|306.0|29|2|washington commanders|og, lg
+2429|andre|kim|74.3|308.0|32|3|detroit lions|c
+2430|liam|hale|77.7|269.4|29|5|green bay packers|de, edge
+2431|joshua|ruiz|77.0|312.6|34|10|minnesota vikings|dt, dl
+2432|dylan|arnold|75.0|237.8|22|1|chicago bears|ilb, lb
+2433|terrence|vaughn|76.7|255.5|29|8|san francisco 49ers|olb, edge
+2434|reid|surtain|74.3|207.8|27|3|seattle seahawks|cb, db
+2435|elliot|kerr|74.3|199.8|26|5|los angeles rams|fs, ss, db
+2436|sawyer|dunn|71.3|190.5|25|3|arizona cardinals|k, pk
+2437|quinnen|bellamy|74.5|220.2|26|4|tampa bay buccaneers|p
+2438|rowan|briggs|72.6|240.7|22|1|new orleans saints|ls
+2439|stefon|butler|76.7|230.1|30|1|atlanta falcons|qb
+2440|devon|mensah|72.2|212.9|31|8|carolina panthers|rb
+2441|grant|mercer|72.5|214.2|30|9|kansas city chiefs|rb, kr
+2442|bennett|tate|73.0|194.7|35|13|buffalo bills|wr
+2443|quinnen|spencer|71.3|199.7|26|1|baltimore ravens|wr, pr
+2444|cole|ford|77.4|258.8|31|8|denver broncos|te
+2445|malik|williams|78.1|313.6|25|4|miami dolphins|ot, lt
+2446|lachlan|abbott|76.2|320.1|31|1|new york jets|og, lg
+2447|christian|oconnor|75.5|302.2|22|1|cincinnati bengals|c
+2448|colton|brooks|75.9|273.0|24|1|cleveland browns|de, edge
+2449|tyreek|washington|75.5|298.6|26|2|pittsburgh steelers|dt, dl
+2450|nolan|price|72.7|248.1|22|1|houston texans|ilb, lb
+2451|blaine|reed|74.1|255.2|32|10|indianapolis colts|olb, edge
+2452|tyreek|grant|71.9|207.9|27|5|jacksonville jaguars|cb, db
+2453|nathan|vaughn|71.5|199.4|31|10|tennessee titans|fs, ss, db
+2454|ulysses|ford|72.5|194.5|22|1|las vegas raiders|k, pk
+2455|nathan|calloway|73.4|223.9|31|4|los angeles chargers|p
+2456|russell|knight|72.9|238.3|25|2|new england patriots|ls
+2457|jerome|dawson|75.1|229.7|25|3|dallas cowboys|qb
+2458|gregory|shaw|72.6|205.7|32|8|philadelphia eagles|rb
+2459|marlon|cole|70.3|200.4|32|10|new york giants|rb, kr
+2460|russell|flores|73.0|192.1|28|3|washington commanders|wr
+2461|mason|hogan|72.9|199.2|35|9|detroit lions|wr, pr
+2462|lachlan|vega|78.2|242.1|22|1|green bay packers|te
+2463|xavier|vaughn|80.0|326.1|28|1|minnesota vikings|ot, lt
+2464|malcolm|wells|76.5|313.6|34|11|chicago bears|og, lg
+2465|carlos|reid|74.5|299.8|24|1|san francisco 49ers|c
+2466|marcus|stone|77.9|268.1|26|3|seattle seahawks|de, edge
+2467|raymond|arnold|77.4|317.4|32|6|los angeles rams|dt, dl
+2468|julian|foster|72.5|240.0|27|3|arizona cardinals|ilb, lb
+2469|bryce|stephens|75.7|254.7|35|11|tampa bay buccaneers|olb, edge
+2470|tyreek|cole|72.9|186.1|35|11|new orleans saints|cb, db
+2471|garrett|stevens|73.9|216.0|27|3|atlanta falcons|fs, ss, db
+2472|ethan|hogan|71.3|193.5|34|12|carolina panthers|k, pk
+2473|preston|diaz|75.2|221.5|25|2|kansas city chiefs|p
+2474|griffin|cho|73.4|237.8|23|1|buffalo bills|ls
+2475|hunter|foster|76.1|223.9|25|3|baltimore ravens|qb
+2476|dalton|bauer|72.0|219.8|28|2|denver broncos|rb
+2477|spencer|hassan|70.9|206.7|24|1|miami dolphins|rb, kr
+2478|quentin|marshall|73.8|196.9|30|4|new york jets|wr
+2479|nathan|mendez|72.5|192.4|34|5|cincinnati bengals|wr, pr
+2480|javonte|bonitto|79.0|244.4|24|2|cleveland browns|te
+2481|zach|owens|77.8|311.2|23|1|pittsburgh steelers|ot, lt
+2482|cameron|jenkins|77.8|320.1|28|7|houston texans|og, lg
+2483|gregory|ruiz|75.6|295.9|24|1|indianapolis colts|c
+2484|marlon|price|75.7|257.7|23|2|jacksonville jaguars|de, edge
+2485|caleb|pendelton|74.7|305.1|22|1|tennessee titans|dt, dl
+2486|spencer|reed|72.4|236.5|29|4|las vegas raiders|ilb, lb
+2487|raymond|delgado|73.6|260.0|34|10|los angeles chargers|olb, edge
+2488|samuel|ramos|72.8|207.2|27|6|new england patriots|cb, db
+2489|lachlan|webb|71.8|198.3|27|1|dallas cowboys|fs, ss, db
+2490|nolan|thornton|72.9|191.5|24|1|philadelphia eagles|k, pk
+2491|vincent|owens|76.3|213.3|29|8|new york giants|p
+2492|wesley|booker|72.9|241.0|23|1|washington commanders|ls
+2493|colton|calloway|73.6|225.4|27|4|detroit lions|qb
+2494|owen|bane|72.4|210.9|35|12|green bay packers|rb
+2495|lachlan|ellis|70.9|205.0|31|2|minnesota vikings|rb, kr
+2496|owen|lin|74.7|206.5|29|2|chicago bears|wr
+2497|patrick|kincaid|71.7|200.8|34|5|san francisco 49ers|wr, pr
+2498|tyreek|woods|77.7|258.4|33|4|seattle seahawks|te
+2499|devon|stone|78.5|320.8|32|11|los angeles rams|ot, lt
+2500|stefon|woods|77.2|308.6|27|6|arizona cardinals|og, lg
+2501|grant|hudson|74.4|304.6|28|7|tampa bay buccaneers|c
+2502|garrett|mills|76.2|263.1|31|4|new orleans saints|de, edge
+2503|kenneth|dixon|76.1|298.9|27|4|atlanta falcons|dt, dl
+2504|emmett|butler|74.4|235.9|34|4|carolina panthers|ilb, lb
+2505|spencer|holt|74.6|259.2|29|6|kansas city chiefs|olb, edge
+2506|trent|tate|71.4|204.6|27|1|buffalo bills|cb, db
+2507|bennett|vance|74.4|210.7|26|5|baltimore ravens|fs, ss, db
+2508|evan|nair|74.1|183.9|25|3|denver broncos|k, pk
+2509|russell|delgado|76.0|214.2|32|2|miami dolphins|p
+2510|trevon|mason|74.5|243.5|31|1|new york jets|ls
+2511|kendrick|briggs|74.4|219.3|24|3|cincinnati bengals|qb
+2512|breece|hughes|71.2|205.8|24|3|cleveland browns|rb
+2513|cade|tucker|70.2|216.4|30|5|pittsburgh steelers|rb, kr
+2514|maddox|mercer|73.1|191.8|35|12|houston texans|wr
+2515|noah|bellamy|70.5|203.2|34|5|indianapolis colts|wr, pr
+2516|jalen|kailani|78.0|243.7|34|3|jacksonville jaguars|te
+2517|miles|foster|78.7|318.7|26|3|tennessee titans|ot, lt
+2518|zander|harrison|75.6|307.2|32|8|las vegas raiders|og, lg
+2519|zander|wells|75.7|307.6|31|6|los angeles chargers|c
+2520|harlan|vega|76.2|271.6|30|4|new england patriots|de, edge
+2521|jasper|henderson|74.3|301.0|27|5|dallas cowboys|dt, dl
+2522|xavier|cole|75.0|244.5|33|3|philadelphia eagles|ilb, lb
+2523|darius|hassan|74.9|253.8|33|7|new york giants|olb, edge
+2524|nathan|reed|74.2|196.3|32|1|washington commanders|cb, db
+2525|zander|kim|73.3|216.4|28|5|detroit lions|fs, ss, db
+2526|sauce|hale|74.0|198.7|29|6|green bay packers|k, pk
+2527|orion|flores|73.7|216.7|30|2|minnesota vikings|p
+2528|isaiah|ortiz|73.3|229.9|35|8|chicago bears|ls
+2529|carlos|ruiz|75.1|218.6|30|4|san francisco 49ers|qb
+2530|sawyer|bellamy|71.8|216.2|34|5|seattle seahawks|rb
+2531|fletcher|kowalski|69.4|201.4|23|2|los angeles rams|rb, kr
+2532|victor|diaz|73.7|201.4|22|1|arizona cardinals|wr
+2533|kofi|robertson|71.6|194.9|32|8|tampa bay buccaneers|wr, pr
+2534|blaine|hunter|77.3|251.8|28|3|new orleans saints|te
+2535|dorian|dunn|77.9|312.0|35|3|atlanta falcons|ot, lt
+2536|joshua|caldwell|77.1|303.4|22|1|carolina panthers|og, lg
+2537|garrett|mendez|75.1|296.8|22|1|kansas city chiefs|c
+2538|hector|black|75.6|268.4|29|5|buffalo bills|de, edge
+2539|brock|wagner|74.7|313.1|26|1|baltimore ravens|dt, dl
+2540|tucker|rose|75.2|229.0|30|6|denver broncos|ilb, lb
+2541|trenton|ramos|76.0|250.5|26|4|miami dolphins|olb, edge
+2542|dylan|marshall|71.1|205.3|28|1|new york jets|cb, db
+2543|ethan|freeman|72.8|201.0|32|1|cincinnati bengals|fs, ss, db
+2544|jalen|rice|74.2|186.9|26|3|cleveland browns|k, pk
+2545|victor|grant|73.7|204.9|29|3|pittsburgh steelers|p
+2546|zander|coleman|75.8|242.4|29|8|houston texans|ls
+2547|nolan|brooks|74.6|223.9|34|12|indianapolis colts|qb
+2548|derrick|long|72.5|208.4|29|8|jacksonville jaguars|rb
+2549|harlan|stone|69.8|214.2|35|4|tennessee titans|rb, kr
+2550|dalton|bryant|74.6|195.8|34|6|las vegas raiders|wr
+2551|kenneth|mcallister|71.1|187.7|34|6|los angeles chargers|wr, pr
+2552|xavier|ramsey|78.3|257.7|35|12|new england patriots|te
+2553|cole|abbott|77.8|316.4|25|4|dallas cowboys|ot, lt
+2554|caleb|hall|75.1|312.1|27|5|philadelphia eagles|og, lg
+2555|reid|woods|74.4|295.7|26|2|new york giants|c
+2556|malik|sieler|76.1|273.5|25|4|washington commanders|de, edge
+2557|gabriel|armstrong|74.6|305.6|30|4|detroit lions|dt, dl
+2558|trevor|bell|73.5|238.8|27|4|green bay packers|ilb, lb
+2559|sebastian|harper|75.2|256.8|23|2|minnesota vikings|olb, edge
+2560|tyler|wagner|73.0|204.5|24|1|chicago bears|cb, db
+2561|ethan|perkins|71.9|199.0|29|5|san francisco 49ers|fs, ss, db
+2562|zach|vega|73.2|182.2|28|3|seattle seahawks|k, pk
+2563|jamal|wells|73.7|217.9|22|1|los angeles rams|p
+2564|lamar|berry|74.7|229.3|24|1|arizona cardinals|ls
+2565|omar|armstrong|76.0|215.9|27|2|tampa bay buccaneers|qb
+2566|vincent|alvarez|73.0|205.5|24|2|new orleans saints|rb
+2567|samuel|ferguson|69.2|198.9|25|3|atlanta falcons|rb, kr
+2568|deandre|booker|73.8|192.2|23|2|carolina panthers|wr
+2569|blaine|palmer|73.2|190.0|32|8|kansas city chiefs|wr, pr
+2570|isaac|simmons|76.3|247.1|32|10|buffalo bills|te
+2571|blaine|wallace|77.3|311.5|29|7|baltimore ravens|ot, lt
+2572|tariq|holloway|76.9|316.0|26|1|denver broncos|og, lg
+2573|tariq|harper|76.2|301.4|23|2|miami dolphins|c
+2574|devon|finch|77.6|272.6|27|6|new york jets|de, edge
+2575|sebastian|stevens|76.2|316.6|32|8|cincinnati bengals|dt, dl
+2576|ulysses|chen|73.0|240.0|32|1|cleveland browns|ilb, lb
+2577|xavier|foster|74.5|244.3|30|2|pittsburgh steelers|olb, edge
+2578|nik|williams|71.7|207.5|29|4|houston texans|cb, db
+2579|jordan|cho|73.3|214.9|32|7|indianapolis colts|fs, ss, db
+2580|aaron|stevens|74.3|198.3|23|1|jacksonville jaguars|k, pk
+2581|blaine|kincaid|76.2|216.6|28|3|tennessee titans|p
+2582|brock|cruz|75.0|234.7|25|3|las vegas raiders|ls
+2583|montez|cruz|75.5|224.3|24|2|los angeles chargers|qb
+2584|cole|gibson|69.6|216.1|30|3|new england patriots|rb
+2585|roquan|boone|70.6|204.6|22|1|dallas cowboys|rb, kr
+2586|khalil|gibson|72.8|193.8|34|6|philadelphia eagles|wr
+2587|hunter|sterling|73.3|201.5|28|3|new york giants|wr, pr
+2588|jerome|vaughn|75.9|243.9|26|5|washington commanders|te
+2589|montez|mercer|77.8|322.2|23|1|detroit lions|ot, lt
+2590|cameron|kincaid|78.2|311.1|27|3|green bay packers|og, lg
+2591|pierce|arnold|75.7|313.5|31|3|minnesota vikings|c
+2592|julian|flores|78.1|256.3|25|4|chicago bears|de, edge
+2593|khalil|payne|76.0|299.8|28|4|san francisco 49ers|dt, dl
+2594|tua|crawford|74.0|245.0|23|1|seattle seahawks|ilb, lb
+2595|zander|vance|74.8|256.6|27|6|los angeles rams|olb, edge
+2596|dorian|dawson|72.1|193.6|26|2|arizona cardinals|cb, db
+2597|stetson|sloan|72.9|212.8|23|2|tampa bay buccaneers|fs, ss, db
+2598|tariq|armstrong|71.9|200.3|22|1|new orleans saints|k, pk
+2599|montez|kennedy|74.7|210.8|32|7|atlanta falcons|p
+2600|xavier|williams|74.6|236.5|28|1|carolina panthers|ls
+2601|aaron|holmes|77.0|215.3|25|3|kansas city chiefs|qb
+2602|harlan|hanson|70.7|206.2|34|1|buffalo bills|rb
+2603|julian|grant|70.9|212.3|25|3|baltimore ravens|rb, kr
+2604|tyreek|dixon|74.7|193.7|30|6|denver broncos|wr
+2605|breece|khoury|72.2|191.8|34|6|miami dolphins|wr, pr
+2606|russell|warren|78.1|242.1|23|2|new york jets|te
+2607|rashad|fisher|77.8|324.0|29|1|cincinnati bengals|ot, lt
+2608|quentin|hunter|77.6|316.6|35|4|cleveland browns|og, lg
+2609|ethan|patterson|75.5|309.0|24|3|pittsburgh steelers|c
+2610|roquan|harrison|75.9|257.2|30|3|houston texans|de, edge
+2611|isaac|gibson|74.4|315.0|34|5|indianapolis colts|dt, dl
+2612|tariq|bonitto|74.8|228.6|25|3|jacksonville jaguars|ilb, lb
+2613|deandre|porter|75.5|255.2|22|1|tennessee titans|olb, edge
+2614|cade|okafor|71.4|196.6|27|3|las vegas raiders|cb, db
+2615|isaac|hayes|72.4|202.5|33|3|los angeles chargers|fs, ss, db
+2616|dalton|ellis|71.4|192.7|22|1|new england patriots|k, pk
+2617|zander|harper|73.0|223.7|32|5|dallas cowboys|p
+2618|gage|williams|74.6|249.6|26|1|philadelphia eagles|ls
+2619|noah|cole|76.6|219.1|25|3|new york giants|qb
+2620|jasper|thornton|72.7|226.2|27|4|washington commanders|rb
+2621|tyler|hughes|70.9|217.8|24|3|detroit lions|rb, kr
+2622|fletcher|daniels|73.0|195.2|34|5|green bay packers|wr
+2623|sebastian|myers|72.4|186.9|23|1|minnesota vikings|wr, pr
+2624|gregory|kerr|77.3|262.9|27|1|chicago bears|te
+2625|marcus|price|80.4|305.8|33|12|san francisco 49ers|ot, lt
+2626|grant|booker|78.4|306.3|22|1|seattle seahawks|og, lg
+2627|calvin|russell|74.7|312.6|30|6|los angeles rams|c
+2628|greg|burns|77.5|262.0|22|1|arizona cardinals|de, edge
+2629|jalen|patel|75.4|309.3|29|5|tampa bay buccaneers|dt, dl
+2630|russell|sullivan|75.5|243.8|26|3|new orleans saints|ilb, lb
+2631|christian|calloway|74.8|255.2|31|10|atlanta falcons|olb, edge
+2632|liam|bell|71.2|187.5|30|3|carolina panthers|cb, db
+2633|quentin|nichols|73.5|205.6|25|3|kansas city chiefs|fs, ss, db
+2634|colton|powell|71.4|193.2|35|11|buffalo bills|k, pk
+2635|ulysses|morales|75.4|210.2|27|4|baltimore ravens|p
+2636|cole|sieler|74.8|235.5|29|4|denver broncos|ls
+2637|roquan|rose|75.1|220.4|34|7|miami dolphins|qb
+2638|zander|hayes|72.8|225.5|24|3|new york jets|rb
+2639|aaron|armstrong|72.4|218.6|27|4|cincinnati bengals|rb, kr
+2640|landon|knight|73.3|190.3|23|2|cleveland browns|wr
+2641|stefon|fisher|72.0|201.5|28|6|pittsburgh steelers|wr, pr
+2642|raymond|cho|78.0|260.8|26|2|houston texans|te
+2643|tyreek|bennett|79.2|306.1|26|4|indianapolis colts|ot, lt
+2644|kevin|tucker|78.1|311.0|23|1|jacksonville jaguars|og, lg
+2645|austin|hale|77.0|304.6|29|6|tennessee titans|c
+2646|victor|williams|76.4|264.4|22|1|las vegas raiders|de, edge
+2647|reid|gardner|77.5|315.1|34|8|los angeles chargers|dt, dl
+2648|devon|morales|74.7|246.9|23|1|new england patriots|ilb, lb
+2649|orion|mcdonald|75.5|246.9|29|2|dallas cowboys|olb, edge
+2650|xavier|reid|73.0|203.8|31|9|philadelphia eagles|cb, db
+2651|aaron|gardner|72.4|207.9|31|6|new york giants|fs, ss, db
+2652|kenneth|ortiz|73.0|199.6|29|5|washington commanders|k, pk
+2653|desmond|ellis|75.4|206.4|25|3|detroit lions|p
+2654|kofi|hunt|74.8|233.0|33|5|green bay packers|ls
+2655|deandre|surtain|75.6|230.8|30|2|minnesota vikings|qb
+2656|damian|mensah|70.0|226.2|31|8|chicago bears|rb
+2657|zander|mason|70.4|199.8|26|5|san francisco 49ers|rb, kr
+2658|kofi|perkins|74.5|189.3|32|9|seattle seahawks|wr
+2659|brandon|washington|70.1|203.5|33|8|los angeles rams|wr, pr
+2660|cade|pendelton|77.6|253.7|28|5|arizona cardinals|te
+2661|damian|sieler|80.0|320.9|28|4|tampa bay buccaneers|ot, lt
+2662|vincent|powell|75.8|313.2|29|5|new orleans saints|og, lg
+2663|caleb|sieler|76.4|310.2|27|5|atlanta falcons|c
+2664|victor|hicks|76.6|273.4|23|2|carolina panthers|de, edge
+2665|isaac|bonitto|77.3|316.3|22|1|kansas city chiefs|dt, dl
+2666|jordan|hunter|75.4|242.6|33|6|buffalo bills|ilb, lb
+2667|desmond|harper|74.0|239.5|31|1|baltimore ravens|olb, edge
+2668|kenneth|griffin|71.6|199.1|24|2|denver broncos|cb, db
+2669|xavier|oconnor|73.4|211.5|32|1|miami dolphins|fs, ss, db
+2670|tristan|dunn|72.8|201.7|33|9|new york jets|k, pk
+2671|nolan|mercer|74.5|211.4|26|3|cincinnati bengals|p
+2672|titus|knight|74.5|247.7|25|3|cleveland browns|ls
+2673|hunter|ramsey|76.6|230.5|31|9|pittsburgh steelers|qb
+2674|raymond|dawson|71.8|225.5|27|5|houston texans|rb
+2675|quinnen|hughes|72.0|214.8|31|5|indianapolis colts|rb, kr
+2676|marlon|delgado|72.6|206.0|26|5|jacksonville jaguars|wr
+2677|walker|simmons|70.1|203.1|28|5|tennessee titans|wr, pr
+2678|raymond|sparks|77.6|248.8|34|1|las vegas raiders|te
+2679|malik|hunter|77.5|325.6|24|1|los angeles chargers|ot, lt
+2680|liam|hunt|75.5|312.0|23|1|new england patriots|og, lg
+2681|trevor|stevens|76.7|310.1|35|6|dallas cowboys|c
+2682|gage|ruiz|78.1|264.4|27|1|philadelphia eagles|de, edge
+2683|lamar|palmer|74.5|307.0|25|4|new york giants|dt, dl
+2684|vincent|rice|72.6|234.5|35|3|washington commanders|ilb, lb
+2685|tyreek|hale|74.3|241.3|24|3|detroit lions|olb, edge
+2686|raymond|boyd|71.7|187.3|29|7|green bay packers|cb, db
+2687|victor|rice|74.9|201.2|35|14|minnesota vikings|fs, ss, db
+2688|noah|price|73.1|200.7|34|12|chicago bears|k, pk
+2689|elliot|myers|73.9|220.4|28|5|san francisco 49ers|p
+2690|carlos|ramos|74.0|232.1|25|1|seattle seahawks|ls
+2691|isaiah|hale|76.8|221.1|34|3|los angeles rams|qb
+2692|walker|hawkins|69.9|215.1|32|8|arizona cardinals|rb
+2693|emmett|morales|71.7|212.2|30|7|tampa bay buccaneers|rb, kr
+2694|aaron|perry|74.0|204.7|27|1|new orleans saints|wr
+2695|dalton|sullivan|70.3|199.1|26|5|atlanta falcons|wr, pr
+2696|evan|mensah|78.6|263.7|26|3|carolina panthers|te
+2697|jamal|gordon|79.9|324.9|34|4|kansas city chiefs|ot, lt
+2698|miles|stephens|78.0|308.5|31|3|buffalo bills|og, lg
+2699|cedric|briggs|76.7|297.7|33|10|baltimore ravens|c
+2700|tyreek|warren|75.7|261.6|24|3|denver broncos|de, edge
+2701|donovan|mendez|75.3|306.3|33|9|miami dolphins|dt, dl
+2702|bennett|ford|72.5|231.8|29|5|new york jets|ilb, lb
+2703|javonte|boyd|74.4|239.2|25|1|cincinnati bengals|olb, edge
+2704|gabriel|daniels|71.9|200.8|31|2|cleveland browns|cb, db
+2705|jaden|finch|72.7|197.7|35|8|pittsburgh steelers|fs, ss, db
+2706|tucker|henderson|72.3|196.0|23|1|houston texans|k, pk
+2707|garrett|bryant|75.2|223.8|30|5|indianapolis colts|p
+2708|grant|hamilton|74.9|239.3|27|4|jacksonville jaguars|ls
+2709|nathan|williams|75.2|229.5|25|4|tennessee titans|qb
+2710|javonte|hogan|70.4|207.7|34|12|las vegas raiders|rb
+2711|noah|cole|70.9|219.2|26|1|los angeles chargers|rb, kr
+2712|khalil|kowalski|72.1|198.1|28|1|new england patriots|wr
+2713|samuel|russell|70.9|200.9|29|7|dallas cowboys|wr, pr
+2714|trevor|matthews|78.0|248.9|22|1|philadelphia eagles|te
+2715|rashad|ramos|77.0|305.4|24|3|new york giants|ot, lt
+2716|kenneth|taylor|75.5|322.5|31|9|washington commanders|og, lg
+2717|breece|pendelton|75.7|300.1|25|1|detroit lions|c
+2718|zach|bennett|77.0|275.9|26|5|green bay packers|de, edge
+2719|mason|reynolds|77.3|317.5|30|6|minnesota vikings|dt, dl
+2720|derrick|hogan|74.5|230.9|32|6|chicago bears|ilb, lb
+2721|mason|perkins|74.7|241.8|35|2|san francisco 49ers|olb, edge
+2722|fletcher|santos|73.4|197.0|32|6|seattle seahawks|cb, db
+2723|jalen|okafor|73.2|208.4|35|8|los angeles rams|fs, ss, db
+2724|carlos|west|72.4|189.2|29|7|arizona cardinals|k, pk
+2725|spencer|boyd|75.7|203.0|28|3|tampa bay buccaneers|p
+2726|victor|nichols|72.6|238.7|30|1|new orleans saints|ls
+2727|austin|harrison|75.3|233.4|33|12|atlanta falcons|qb
+2728|wesley|simmons|72.8|224.7|30|4|carolina panthers|rb
+2729|evan|owens|70.5|204.2|33|4|kansas city chiefs|rb, kr
+2730|dorian|salazar|74.2|193.6|22|1|buffalo bills|wr
+2731|javonte|simmons|71.3|190.8|27|6|baltimore ravens|wr, pr
+2732|nathan|henry|76.3|258.5|25|2|denver broncos|te
+2733|lucas|robertson|80.1|321.4|26|4|miami dolphins|ot, lt
+2734|nik|myers|76.8|313.3|24|1|new york jets|og, lg
+2735|jaden|hale|75.4|302.1|29|6|cincinnati bengals|c
+2736|breece|gardner|75.2|260.5|30|4|cleveland browns|de, edge
+2737|hunter|graham|75.5|308.2|24|2|pittsburgh steelers|dt, dl
+2738|quinnen|robertson|73.4|249.0|25|3|houston texans|ilb, lb
+2739|donovan|holmes|74.7|255.3|28|3|indianapolis colts|olb, edge
+2740|nolan|arnold|73.6|203.7|30|3|jacksonville jaguars|cb, db
+2741|victor|simmons|72.5|203.2|23|2|tennessee titans|fs, ss, db
+2742|grant|hanson|72.6|193.4|30|8|las vegas raiders|k, pk
+2743|cade|henderson|74.3|211.7|33|8|los angeles chargers|p
+2744|reid|vaughn|72.7|246.0|22|1|new england patriots|ls
+2745|jordan|kennedy|73.7|230.3|24|3|dallas cowboys|qb
+2746|preston|hunter|71.9|206.1|28|3|philadelphia eagles|rb
+2747|cole|butler|71.1|205.4|22|1|new york giants|rb, kr
+2748|andre|butler|72.8|206.9|35|9|washington commanders|wr
+2749|logan|griffin|70.1|190.2|23|2|detroit lions|wr, pr
+2750|dorian|griffin|76.7|254.8|23|1|green bay packers|te
+2751|fletcher|sullivan|78.8|311.8|33|2|minnesota vikings|ot, lt
+2752|caleb|hayes|78.3|316.3|28|6|chicago bears|og, lg
+2753|jasper|salazar|75.5|311.5|33|11|san francisco 49ers|c
+2754|marcus|booker|77.4|274.8|32|2|seattle seahawks|de, edge
+2755|russell|foster|75.5|314.6|34|8|los angeles rams|dt, dl
+2756|griffin|simmons|72.0|240.6|33|1|arizona cardinals|ilb, lb
+2757|gabriel|gilmore|75.1|251.1|31|8|tampa bay buccaneers|olb, edge
+2758|stefon|rose|74.4|201.6|31|4|new orleans saints|cb, db
+2759|lucas|cho|74.5|204.7|31|5|atlanta falcons|fs, ss, db
+2760|cameron|thornton|71.2|201.9|26|5|carolina panthers|k, pk
+2761|marlon|freeman|74.6|219.0|30|2|kansas city chiefs|p
+2762|tanner|rostova|75.7|241.3|33|8|buffalo bills|ls
+2763|nik|hunt|75.9|221.2|25|3|baltimore ravens|qb
+2764|dylan|alexander|72.3|220.5|32|7|denver broncos|rb
+2765|darius|boyd|70.2|205.0|29|4|miami dolphins|rb, kr
+2766|khalil|harper|72.4|207.3|22|1|new york jets|wr
+2767|brock|mercer|71.0|193.4|32|2|cincinnati bengals|wr, pr
+2768|mason|nichols|76.7|243.2|29|1|cleveland browns|te
+2769|rashad|walker|77.1|310.0|24|3|pittsburgh steelers|ot, lt
+2770|quentin|pendelton|77.6|322.0|22|1|houston texans|og, lg
+2771|lamar|harper|76.6|304.1|28|3|indianapolis colts|c
+2772|jerome|hale|77.9|276.5|30|9|jacksonville jaguars|de, edge
+2773|cade|powell|75.7|312.2|35|14|tennessee titans|dt, dl
+2774|liam|ruiz|75.2|231.0|24|3|las vegas raiders|ilb, lb
+2775|harlan|stone|75.1|258.1|33|2|los angeles chargers|olb, edge
+2776|nolan|sieler|72.6|206.3|31|7|new england patriots|cb, db
+2777|fletcher|abbott|71.8|201.8|24|3|dallas cowboys|fs, ss, db
+2778|gage|diaz|74.3|186.0|24|2|philadelphia eagles|k, pk
+2779|rowan|briggs|74.7|218.8|29|4|new york giants|p
+2780|malik|jenkins|74.9|239.5|33|1|washington commanders|ls
+2781|kieran|warren|75.6|232.0|29|6|detroit lions|qb
+2782|garrett|payne|72.6|216.5|35|3|green bay packers|rb
+2783|orion|alexander|69.5|219.6|25|4|minnesota vikings|rb, kr
+2784|trevon|hogan|73.0|204.8|24|2|chicago bears|wr
+2785|grant|gomez|73.2|191.1|29|5|san francisco 49ers|wr, pr
+2786|fletcher|rostova|77.7|244.0|28|3|seattle seahawks|te
+2787|tyler|simmons|79.8|326.1|25|4|los angeles rams|ot, lt
+2788|pierce|sieler|75.7|318.8|26|1|arizona cardinals|og, lg
+2789|dylan|hamilton|74.0|310.8|30|5|tampa bay buccaneers|c
+2790|damian|ramos|76.3|275.9|22|1|new orleans saints|de, edge
+2791|jalen|henry|77.1|314.1|29|5|atlanta falcons|dt, dl
+2792|quentin|mendez|72.5|234.7|30|8|carolina panthers|ilb, lb
+2793|darius|stone|73.6|256.3|28|2|kansas city chiefs|olb, edge
+2794|javonte|murray|73.9|192.7|34|11|buffalo bills|cb, db
+2795|cedric|morales|71.8|203.2|30|6|baltimore ravens|fs, ss, db
+2796|pierce|simmons|73.3|189.5|22|1|denver broncos|k, pk
+2797|devon|spencer|75.6|214.0|35|4|miami dolphins|p
+2798|isaac|vaughn|74.9|239.5|25|4|new york jets|ls
+2799|kofi|simpson|76.8|232.0|32|2|cincinnati bengals|qb
+2800|breece|fisher|71.1|213.0|35|14|cleveland browns|rb
+2801|brock|hamilton|69.2|208.1|24|3|pittsburgh steelers|rb, kr
+2802|derrick|reid|72.4|198.8|29|7|houston texans|wr
+2803|derrick|mills|72.9|201.1|28|6|indianapolis colts|wr, pr
+2804|sebastian|coleman|75.9|256.1|35|13|jacksonville jaguars|te
+2805|cameron|briggs|80.0|315.7|33|2|tennessee titans|ot, lt
+2806|zach|calloway|75.1|308.8|35|13|las vegas raiders|og, lg
+2807|jordan|grant|77.1|296.5|22|1|los angeles chargers|c
+2808|spencer|griffin|78.2|273.5|30|7|new england patriots|de, edge
+2809|bennett|abbott|76.8|318.0|26|5|dallas cowboys|dt, dl
+2810|patrick|stevens|72.0|245.3|30|3|philadelphia eagles|ilb, lb
+2811|owen|shaw|73.7|239.8|25|4|new york giants|olb, edge
+2812|elliot|kennedy|72.5|190.9|26|4|washington commanders|cb, db
+2813|cole|kailani|71.8|200.8|29|5|detroit lions|fs, ss, db
+2814|emmett|bauer|73.0|195.0|25|2|green bay packers|k, pk
+2815|patrick|grant|74.6|218.0|23|2|minnesota vikings|p
+2816|breece|washington|73.2|245.5|31|8|chicago bears|ls
+2817|tua|bellamy|75.7|227.6|29|8|san francisco 49ers|qb
+2818|preston|spencer|71.7|223.9|32|11|seattle seahawks|rb
+2819|calvin|sparks|69.4|199.7|28|1|los angeles rams|rb, kr
+2820|samuel|burns|71.8|209.0|24|3|arizona cardinals|wr
+2821|dalton|khoury|70.7|190.2|34|8|tampa bay buccaneers|wr, pr
+2822|joshua|woods|75.6|242.6|32|9|new orleans saints|te
+2823|hector|gibson|79.3|325.5|30|1|atlanta falcons|ot, lt
+2824|sauce|butler|76.1|323.3|24|1|carolina panthers|og, lg
+2825|blaine|payne|74.8|299.3|35|2|kansas city chiefs|c
+2826|darius|mills|75.8|272.5|26|5|buffalo bills|de, edge
+2827|orion|abbott|76.0|309.0|25|1|baltimore ravens|dt, dl
+2828|lucas|patel|72.4|234.1|27|3|denver broncos|ilb, lb
+2829|evan|calloway|76.9|253.4|25|3|miami dolphins|olb, edge
+2830|reid|owens|73.3|188.9|32|9|new york jets|cb, db
+2831|kieran|ruiz|72.9|206.6|31|2|cincinnati bengals|fs, ss, db
+2832|trevor|reyes|71.3|199.4|31|8|cleveland browns|k, pk
+2833|bryce|hogan|75.7|211.5|32|7|pittsburgh steelers|p
+2834|raymond|kerr|73.4|245.2|27|3|houston texans|ls
+2835|ethan|perry|74.7|224.7|35|4|indianapolis colts|qb
+2836|bennett|mcdonald|73.0|218.2|32|8|jacksonville jaguars|rb
+2837|fletcher|warren|70.2|208.3|35|3|tennessee titans|rb, kr
+2838|malik|mills|72.9|199.7|31|1|las vegas raiders|wr
+2839|hector|powell|71.2|202.2|33|9|los angeles chargers|wr, pr
+2840|desmond|lin|78.5|249.4|26|2|new england patriots|te
+2841|cameron|hassan|79.4|306.4|23|2|dallas cowboys|ot, lt
+2842|wyatt|hogan|75.3|304.1|28|4|philadelphia eagles|og, lg
+2843|brandon|brooks|77.3|301.2|29|7|new york giants|c
+2844|aaron|finch|78.1|258.5|35|13|washington commanders|de, edge
+2845|justin|lin|75.8|313.6|35|3|detroit lions|dt, dl
+2846|quinnen|hanson|74.5|242.4|35|3|green bay packers|ilb, lb
+2847|liam|mercer|74.0|257.7|33|9|minnesota vikings|olb, edge
+2848|calvin|jordan|73.1|205.4|27|3|chicago bears|cb, db
+2849|desmond|cole|74.7|201.9|34|7|san francisco 49ers|fs, ss, db
+2850|noah|nair|71.7|191.4|32|9|seattle seahawks|k, pk
+2851|nik|reyes|75.8|205.1|35|8|los angeles rams|p
+2852|tanner|lin|74.2|242.3|30|4|arizona cardinals|ls
+2853|fletcher|kailani|76.7|223.1|23|2|tampa bay buccaneers|qb
+2854|cole|graham|70.4|219.4|22|1|new orleans saints|rb
+2855|brock|coleman|71.3|211.9|25|1|atlanta falcons|rb, kr
+2856|devon|reed|72.4|193.2|22|1|carolina panthers|wr
+2857|hunter|lin|73.2|188.6|29|6|kansas city chiefs|wr, pr
+2858|griffin|freeman|76.3|250.7|26|5|buffalo bills|te
+2859|isaac|price|79.0|324.7|34|3|baltimore ravens|ot, lt
+2860|arthur|griffin|78.3|320.4|26|5|denver broncos|og, lg
+2861|jasper|mercer|74.3|295.7|30|4|miami dolphins|c
+2862|gage|okafor|78.3|257.0|34|12|new york jets|de, edge
+2863|stefon|dunn|74.8|318.3|32|4|cincinnati bengals|dt, dl
+2864|gabriel|mercer|72.3|230.1|27|5|cleveland browns|ilb, lb
+2865|cole|stone|75.7|255.6|33|1|pittsburgh steelers|olb, edge
+2866|jalen|kennedy|72.3|186.7|31|5|houston texans|cb, db
+2867|lamar|salazar|72.2|207.5|32|5|indianapolis colts|fs, ss, db
+2868|hunter|berry|73.7|204.0|31|10|jacksonville jaguars|k, pk
+2869|vincent|hamilton|74.2|214.7|35|4|tennessee titans|p
+2870|derrick|murray|73.4|239.1|35|12|las vegas raiders|ls
+2871|dalton|chen|74.0|226.1|27|2|los angeles chargers|qb
+2872|tyreek|tucker|71.6|225.6|29|3|new england patriots|rb
+2873|lamar|diaz|69.3|207.0|28|6|dallas cowboys|rb, kr
+2874|reid|ramos|74.0|203.4|25|4|philadelphia eagles|wr
+2875|carlos|mendez|70.1|192.2|22|1|new york giants|wr, pr
+2876|gage|dixon|76.6|263.8|34|3|washington commanders|te
+2877|lachlan|stevens|77.6|313.6|24|1|detroit lions|ot, lt
+2878|zach|wallace|76.1|302.5|35|7|green bay packers|og, lg
+2879|devon|berry|74.1|305.7|25|3|minnesota vikings|c
+2880|ethan|reid|76.0|269.4|23|2|chicago bears|de, edge
+2881|griffin|nichols|74.6|308.2|34|7|san francisco 49ers|dt, dl
+2882|tyler|sloan|72.7|242.3|35|7|seattle seahawks|ilb, lb
+2883|stefon|hale|74.3|244.8|32|8|los angeles rams|olb, edge
+2884|brock|holloway|71.8|202.0|33|8|arizona cardinals|cb, db
+2885|deandre|boyd|71.6|208.7|33|11|tampa bay buccaneers|fs, ss, db
+2886|xavier|palmer|72.7|193.8|34|7|new orleans saints|k, pk
+2887|bryce|mensah|73.1|210.7|25|2|atlanta falcons|p
+2888|hunter|russell|73.4|237.0|24|2|carolina panthers|ls
+2889|tariq|payne|74.4|213.0|29|7|kansas city chiefs|qb
+2890|patrick|mercer|70.5|221.5|22|1|buffalo bills|rb
+2891|miles|butler|72.0|214.4|35|8|baltimore ravens|rb, kr
+2892|marlon|kerr|72.2|207.8|33|1|denver broncos|wr
+2893|xavier|crawford|72.9|187.5|22|1|miami dolphins|wr, pr
+2894|emmett|hayes|76.2|243.1|32|3|new york jets|te
+2895|zach|williams|79.0|323.4|27|6|cincinnati bengals|ot, lt
+2896|tua|hunter|76.6|308.3|33|11|cleveland browns|og, lg
+2897|tucker|grant|77.2|305.4|30|2|pittsburgh steelers|c
+2898|malcolm|butler|76.9|274.1|27|4|houston texans|de, edge
+2899|spencer|arnold|75.1|299.5|24|3|indianapolis colts|dt, dl
+2900|trevor|armstrong|75.0|239.5|27|2|jacksonville jaguars|ilb, lb
+2901|mason|wells|75.6|244.6|30|6|tennessee titans|olb, edge
+2902|donovan|ellis|73.4|189.9|28|2|las vegas raiders|cb, db
+2903|garrett|nichols|71.9|199.3|35|10|los angeles chargers|fs, ss, db
+2904|tyler|crawford|73.4|192.4|35|4|new england patriots|k, pk
+2905|jalen|mcallister|75.9|210.4|28|6|dallas cowboys|p
+2906|jerome|diaz|74.0|247.1|30|8|philadelphia eagles|ls
+2907|austin|cole|74.6|213.5|25|4|new york giants|qb
+2908|tanner|griffin|71.0|219.2|25|3|washington commanders|rb
+2909|desmond|foster|72.1|216.5|34|9|detroit lions|rb, kr
+2910|isaac|dawson|72.2|193.8|35|1|green bay packers|wr
+2911|harlan|vance|72.7|187.8|31|8|minnesota vikings|wr, pr
+2912|jamal|boone|76.9|260.1|31|7|chicago bears|te
+2913|trevon|booker|77.1|324.9|34|7|san francisco 49ers|ot, lt
+2914|justin|ellis|78.0|302.5|26|1|seattle seahawks|og, lg
+2915|trevon|west|74.6|304.7|26|4|los angeles rams|c
+2916|donovan|marshall|78.2|272.4|24|1|arizona cardinals|de, edge
+2917|montez|ferguson|76.0|316.9|23|2|tampa bay buccaneers|dt, dl
+2918|greg|hamilton|73.5|228.7|23|2|new orleans saints|ilb, lb
+2919|kevin|hamilton|75.7|247.6|24|3|atlanta falcons|olb, edge
+2920|wyatt|porter|71.8|191.6|26|1|carolina panthers|cb, db
+2921|ryan|oconnor|74.0|199.6|30|6|kansas city chiefs|fs, ss, db
+2922|reid|gomez|74.3|200.3|26|1|buffalo bills|k, pk
+2923|mason|bryant|76.2|203.6|31|1|baltimore ravens|p
+2924|emmett|kowalski|74.2|230.6|28|2|denver broncos|ls
+2925|lachlan|harper|75.1|232.0|33|11|miami dolphins|qb
+2926|terrence|surtain|72.7|216.6|28|2|new york jets|rb
+2927|malik|harrison|71.2|216.4|28|4|cincinnati bengals|rb, kr
+2928|garrett|cross|74.1|204.7|31|4|cleveland browns|wr
+2929|logan|kerr|70.3|184.0|35|14|pittsburgh steelers|wr, pr
+2930|nik|rose|77.5|242.0|31|9|houston texans|te
+2931|xavier|santos|78.7|326.3|25|1|indianapolis colts|ot, lt
+2932|walker|armstrong|77.0|312.8|28|7|jacksonville jaguars|og, lg
+2933|isaac|kerr|75.9|294.4|32|3|tennessee titans|c
+2934|ethan|bellamy|76.4|261.3|24|1|las vegas raiders|de, edge
+2935|rowan|powell|76.2|309.4|31|3|los angeles chargers|dt, dl
+2936|logan|wells|74.8|246.8|27|6|new england patriots|ilb, lb
+2937|jerome|surtain|75.1|246.0|28|6|dallas cowboys|olb, edge
+2938|reid|kennedy|72.8|197.4|26|1|philadelphia eagles|cb, db
+2939|marcus|armstrong|71.5|212.8|35|12|new york giants|fs, ss, db
+2940|tariq|sullivan|74.2|187.4|32|8|washington commanders|k, pk
+2941|tua|myers|75.9|219.6|26|3|detroit lions|p
+2942|elliot|kennedy|74.0|245.6|28|2|green bay packers|ls
+2943|blaine|nair|75.6|232.6|24|2|minnesota vikings|qb
+2944|kendrick|reyes|72.4|226.6|32|3|chicago bears|rb
+2945|tanner|gilmore|72.0|217.8|31|4|san francisco 49ers|rb, kr
+2946|grant|porter|73.5|191.3|35|4|seattle seahawks|wr
+2947|stetson|burns|73.5|197.2|27|2|los angeles rams|wr, pr
+2948|arthur|nichols|78.3|251.2|29|3|arizona cardinals|te
+2949|rowan|morales|78.7|316.4|26|4|tampa bay buccaneers|ot, lt
+2950|victor|bell|76.7|322.6|34|13|new orleans saints|og, lg
+2951|dorian|sieler|74.5|298.5|33|5|atlanta falcons|c
+2952|greg|price|76.2|267.6|30|4|carolina panthers|de, edge
+2953|christian|fisher|74.6|307.1|33|8|kansas city chiefs|dt, dl
+2954|fletcher|mason|74.0|232.4|25|3|buffalo bills|ilb, lb
+2955|devon|alvarez|74.4|250.5|33|7|baltimore ravens|olb, edge
+2956|owen|graham|74.4|195.8|28|4|denver broncos|cb, db
+2957|marlon|hassan|72.8|199.6|26|2|miami dolphins|fs, ss, db
+2958|pierce|arnold|74.2|201.3|23|1|new york jets|k, pk
+2959|walker|bane|74.7|203.6|28|1|cincinnati bengals|p
+2960|gregory|hayes|75.8|229.4|23|1|cleveland browns|ls
+2961|gabriel|owens|75.6|223.2|32|9|pittsburgh steelers|qb
+2962|emmett|vance|69.9|220.0|29|8|houston texans|rb
+2963|pierce|webb|72.4|216.7|26|3|indianapolis colts|rb, kr
+2964|vincent|powell|72.4|200.1|29|1|jacksonville jaguars|wr
+2965|emmett|reyes|71.1|199.8|24|3|tennessee titans|wr, pr
+2966|javonte|west|78.7|254.0|34|7|las vegas raiders|te
+2967|victor|rostova|78.4|323.1|26|1|los angeles chargers|ot, lt
+2968|lucas|rose|77.7|314.9|32|3|new england patriots|og, lg
+2969|brock|mcdonald|75.0|313.1|35|14|dallas cowboys|c
+2970|ethan|kincaid|78.3|260.6|23|2|philadelphia eagles|de, edge
+2971|brock|mercer|76.8|312.1|35|6|new york giants|dt, dl
+2972|jasper|oconnor|72.6|240.0|35|13|washington commanders|ilb, lb
+2973|kevin|surtain|73.9|244.8|35|11|detroit lions|olb, edge
+2974|arthur|abbott|71.8|199.4|30|2|green bay packers|cb, db
+2975|zander|vaughn|74.0|196.5|26|2|minnesota vikings|fs, ss, db
+2976|nolan|hudson|72.3|188.4|33|6|chicago bears|k, pk
+2977|donovan|ellis|75.5|213.8|30|3|san francisco 49ers|p
+2978|brock|stevens|74.0|231.8|26|2|seattle seahawks|ls
+2979|trent|boyd|75.0|214.7|22|1|los angeles rams|qb
+2980|mason|hudson|71.6|222.1|27|1|arizona cardinals|rb
+2981|trent|ford|69.0|211.4|34|4|tampa bay buccaneers|rb, kr
+2982|christian|walker|74.1|188.8|31|7|new orleans saints|wr
+2983|hector|reed|72.5|195.1|34|5|atlanta falcons|wr, pr
+2984|terrence|silva|77.6|256.2|22|1|carolina panthers|te
+2985|devon|arnold|77.6|307.4|24|1|kansas city chiefs|ot, lt
+2986|lamar|knight|76.0|303.9|32|1|buffalo bills|og, lg
+2987|griffin|santos|74.6|305.6|22|1|baltimore ravens|c
+2988|harlan|hudson|75.9|272.2|32|11|denver broncos|de, edge
+2989|derrick|morales|76.8|304.4|25|3|miami dolphins|dt, dl
+2990|fletcher|morales|73.1|239.4|34|6|new york jets|ilb, lb
+2991|lachlan|spencer|76.6|246.8|23|2|cincinnati bengals|olb, edge
+2992|quentin|holmes|74.4|200.4|35|1|cleveland browns|cb, db
+2993|garrett|reyes|74.0|210.7|29|8|pittsburgh steelers|fs, ss, db
+2994|garrett|mcdonald|71.9|190.8|22|1|houston texans|k, pk
+2995|lucas|sloan|73.5|223.8|28|7|indianapolis colts|p
+2996|khalil|owens|73.1|234.3|32|7|jacksonville jaguars|ls
+2997|cedric|washington|76.9|230.6|22|1|tennessee titans|qb
+2998|bennett|holt|71.2|216.6|30|6|las vegas raiders|rb
+2999|brandon|jordan|70.9|199.7|26|4|los angeles chargers|rb, kr
+3000|sauce|lin|73.8|208.7|25|2|new england patriots|wr
+3001|reid|boone|73.3|184.3|23|1|dallas cowboys|wr, pr
+3002|christian|holmes|76.3|256.1|33|9|philadelphia eagles|te
+3003|tyler|ortiz|79.9|308.0|35|7|new york giants|ot, lt
+3004|nik|stevens|75.3|309.8|27|2|washington commanders|og, lg
+3005|ethan|reynolds|74.5|302.6|34|7|detroit lions|c
+3006|jordan|graham|78.0|275.5|30|7|green bay packers|de, edge
+3007|javonte|nair|75.1|300.0|29|6|minnesota vikings|dt, dl
+3008|stetson|hall|73.8|233.2|25|2|chicago bears|ilb, lb
+3009|lucas|cho|75.4|258.7|23|2|san francisco 49ers|olb, edge
+3010|carlos|bennett|73.4|187.7|26|2|seattle seahawks|cb, db
+3011|sauce|hawkins|72.3|198.2|24|2|los angeles rams|fs, ss, db
+3012|jordan|briggs|73.6|185.3|35|13|arizona cardinals|k, pk
+3013|wyatt|sloan|74.6|210.5|29|2|tampa bay buccaneers|p
+3014|isaac|butler|73.8|228.9|22|1|new orleans saints|ls
+3015|jamal|webb|73.9|216.6|35|2|atlanta falcons|qb
+3016|devon|boyd|70.5|210.2|28|5|carolina panthers|rb
+3017|orion|hunt|72.1|208.9|28|1|kansas city chiefs|rb, kr
+3018|damian|washington|73.5|198.7|22|1|buffalo bills|wr
+3019|caleb|calloway|72.0|188.3|25|1|baltimore ravens|wr, pr
+3020|zach|cole|76.8|262.1|32|6|denver broncos|te
+3021|vincent|hunter|77.5|318.4|30|7|miami dolphins|ot, lt
+3022|zach|holmes|75.5|307.3|28|5|new york jets|og, lg
+3023|liam|price|74.3|314.9|30|9|cincinnati bengals|c
+3024|zander|chen|76.3|276.6|23|2|cleveland browns|de, edge
+3025|donovan|mensah|76.2|312.0|25|3|pittsburgh steelers|dt, dl
+3026|austin|gibson|74.9|247.2|26|3|houston texans|ilb, lb
+3027|joshua|hudson|76.0|251.6|32|9|indianapolis colts|olb, edge
+3028|aaron|mcallister|72.5|189.2|35|10|jacksonville jaguars|cb, db
+3029|dalton|calloway|73.6|208.6|29|4|tennessee titans|fs, ss, db
+3030|breece|wells|73.1|185.4|32|11|las vegas raiders|k, pk
+3031|dylan|foster|75.3|210.8|33|6|los angeles chargers|p
+3032|stetson|hall|75.8|247.2|24|3|new england patriots|ls
+3033|tyreek|russell|74.8|213.4|34|9|dallas cowboys|qb
+3034|darius|matthews|70.2|226.4|34|4|philadelphia eagles|rb
+3035|mason|hayes|72.0|215.4|34|8|new york giants|rb, kr
+3036|russell|bauer|71.8|193.5|31|4|washington commanders|wr
+3037|emmett|myers|71.5|197.4|26|4|detroit lions|wr, pr
+3038|omar|shaw|77.6|253.7|28|6|green bay packers|te
+3039|zander|daniels|77.9|311.8|27|5|minnesota vikings|ot, lt
+3040|kevin|vaughn|76.0|310.8|34|4|chicago bears|og, lg
+3041|jamal|butler|75.0|296.5|35|12|san francisco 49ers|c
+3042|bryce|gardner|77.4|263.0|25|2|seattle seahawks|de, edge
+3043|tucker|bell|77.3|312.8|31|4|los angeles rams|dt, dl
+3044|quinnen|morales|72.2|238.2|32|3|arizona cardinals|ilb, lb
+3045|jerome|finch|76.0|242.9|23|1|tampa bay buccaneers|olb, edge
+3046|deandre|freeman|73.1|200.9|32|3|new orleans saints|cb, db
+3047|brock|dunn|73.9|212.6|32|4|atlanta falcons|fs, ss, db
+3048|fletcher|walker|72.1|199.5|28|5|carolina panthers|k, pk
+3049|elliot|dunn|74.5|213.1|24|1|kansas city chiefs|p
+3050|desmond|wells|74.9|241.1|22|1|buffalo bills|ls
+3051|jasper|nair|74.8|221.3|24|2|baltimore ravens|qb
+3052|orion|hanson|71.7|219.2|29|8|denver broncos|rb
+3053|titus|rose|72.0|210.0|31|6|miami dolphins|rb, kr
+3054|raymond|west|72.4|200.2|22|1|new york jets|wr
+3055|trenton|ruiz|72.9|193.1|27|1|cincinnati bengals|wr, pr
+3056|breece|mills|78.6|262.0|34|13|cleveland browns|te
+3057|landon|bryant|79.7|318.8|35|9|pittsburgh steelers|ot, lt
+3058|trevor|foster|75.8|321.5|29|7|houston texans|og, lg
+3059|damian|sullivan|74.5|307.6|29|3|indianapolis colts|c
+3060|tyreek|cho|78.0|275.2|34|8|jacksonville jaguars|de, edge
+3061|wyatt|kincaid|74.7|303.7|31|9|tennessee titans|dt, dl
+3062|jerome|henderson|74.8|241.0|33|8|las vegas raiders|ilb, lb
+3063|pierce|myers|75.5|253.2|24|3|los angeles chargers|olb, edge
+3064|emmett|lin|72.5|190.7|33|12|new england patriots|cb, db
+3065|logan|butler|71.9|198.4|29|7|dallas cowboys|fs, ss, db
+3066|marcus|morales|73.5|196.5|32|11|philadelphia eagles|k, pk
+3067|ethan|wells|75.6|207.7|33|4|new york giants|p
+3068|trenton|burns|74.0|235.6|31|6|washington commanders|ls
+3069|quentin|tate|74.8|231.8|24|1|detroit lions|qb
+3070|cameron|abbott|69.8|209.0|27|4|green bay packers|rb
+3071|derrick|wells|69.6|216.3|22|1|minnesota vikings|rb, kr
+3072|lachlan|powell|74.0|200.5|22|1|chicago bears|wr
+3073|caleb|dixon|72.0|196.8|35|13|san francisco 49ers|wr, pr
+3074|lachlan|flores|78.2|247.9|32|8|seattle seahawks|te
+3075|bennett|mendez|77.6|325.8|27|6|los angeles rams|ot, lt
+3076|tyler|palmer|77.6|307.5|33|12|arizona cardinals|og, lg
+3077|kendrick|butler|75.2|304.5|26|5|tampa bay buccaneers|c
+3078|xavier|hughes|77.4|265.3|31|3|new orleans saints|de, edge
+3079|tyreek|woods|76.2|306.2|26|1|atlanta falcons|dt, dl
+3080|hunter|woods|73.2|240.7|31|6|carolina panthers|ilb, lb
+3081|miles|foster|73.6|259.6|22|1|kansas city chiefs|olb, edge
+3082|devon|kim|71.9|200.1|27|3|buffalo bills|cb, db
+3083|greg|owens|72.1|216.8|34|12|baltimore ravens|fs, ss, db
+3084|zander|berry|73.6|183.8|30|5|denver broncos|k, pk
+3085|justin|hassan|75.9|222.0|30|9|miami dolphins|p
+3086|russell|nair|74.6|235.1|24|1|new york jets|ls
+3087|jordan|brooks|74.4|218.4|31|4|cincinnati bengals|qb
+3088|vincent|price|71.0|225.9|23|1|cleveland browns|rb
+3089|maddox|rostova|71.0|201.1|34|3|pittsburgh steelers|rb, kr
+3090|kofi|bell|71.6|192.6|27|1|houston texans|wr
+3091|zach|powell|72.4|195.9|32|6|indianapolis colts|wr, pr
+3092|miles|knight|77.3|259.5|31|9|jacksonville jaguars|te
+3093|julian|holt|80.4|318.3|29|7|tennessee titans|ot, lt
+3094|khalil|stone|76.7|307.9|28|1|las vegas raiders|og, lg
+3095|grant|reid|74.2|306.1|25|3|los angeles chargers|c
+3096|gregory|cho|78.0|265.4|24|1|new england patriots|de, edge
+3097|fletcher|porter|75.4|311.2|22|1|dallas cowboys|dt, dl
+3098|justin|mills|72.0|239.9|27|5|philadelphia eagles|ilb, lb
+3099|evan|spencer|76.9|242.7|33|5|new york giants|olb, edge
+3100|orion|webb|73.3|188.2|29|2|washington commanders|cb, db
+3101|landon|holt|73.1|210.9|35|9|detroit lions|fs, ss, db
+3102|pierce|robertson|72.9|187.8|24|2|green bay packers|k, pk
+3103|lachlan|holloway|74.3|220.4|30|2|minnesota vikings|p
+3104|brock|holloway|74.0|249.7|24|1|chicago bears|ls
+3105|desmond|fisher|74.6|234.0|27|1|san francisco 49ers|qb
+3106|wyatt|bane|70.4|221.3|23|2|seattle seahawks|rb
+3107|orion|kerr|71.6|201.0|34|4|los angeles rams|rb, kr
+3108|justin|hanson|71.8|200.1|23|2|arizona cardinals|wr
+3109|ulysses|sloan|72.4|197.1|23|1|tampa bay buccaneers|wr, pr
+3110|ethan|cole|76.6|257.3|23|1|new orleans saints|te
+3111|andre|caldwell|79.7|312.1|33|10|atlanta falcons|ot, lt
+3112|orion|hassan|77.0|316.2|33|10|carolina panthers|og, lg
+3113|kenneth|mcdonald|75.1|311.7|30|3|kansas city chiefs|c
+3114|kofi|morales|75.9|266.0|28|6|buffalo bills|de, edge
+3115|evan|nichols|75.3|319.3|25|4|baltimore ravens|dt, dl
+3116|vincent|okafor|74.4|242.5|34|8|denver broncos|ilb, lb
+3117|reid|hall|76.4|258.4|24|3|miami dolphins|olb, edge
+3118|calvin|jenkins|74.4|189.6|34|4|new york jets|cb, db
+3119|nolan|sieler|71.9|214.0|30|6|cincinnati bengals|fs, ss, db
+3120|cameron|west|72.6|199.5|28|6|cleveland browns|k, pk
+3121|preston|armstrong|73.8|208.8|33|9|pittsburgh steelers|p
+3122|reid|reyes|75.8|239.8|27|2|houston texans|ls
+3123|kevin|caldwell|76.7|213.0|25|3|indianapolis colts|qb
+3124|breece|perkins|72.2|223.6|28|3|jacksonville jaguars|rb
+3125|isaiah|wagner|72.3|213.2|35|9|tennessee titans|rb, kr
+3126|pierce|kim|74.9|207.3|33|2|las vegas raiders|wr
+3127|ulysses|bryant|70.6|198.2|22|1|los angeles chargers|wr, pr
+3128|roquan|abbott|77.0|262.5|25|1|new england patriots|te
+3129|joshua|abbott|79.0|319.0|33|7|dallas cowboys|ot, lt
+3130|andre|daniels|77.0|318.3|25|4|philadelphia eagles|og, lg
+3131|montez|matthews|76.1|304.4|23|2|new york giants|c
+3132|stefon|bell|76.1|274.3|33|1|washington commanders|de, edge
+3133|evan|marshall|74.9|310.1|33|4|detroit lions|dt, dl
+3134|calvin|myers|73.0|237.2|28|5|green bay packers|ilb, lb
+3135|jalen|gibson|76.6|255.7|32|3|minnesota vikings|olb, edge
+3136|quentin|reed|74.3|191.9|22|1|chicago bears|cb, db
+3137|joshua|wells|72.5|215.2|33|2|san francisco 49ers|fs, ss, db
+3138|darius|bellamy|73.2|182.8|31|5|seattle seahawks|k, pk
+3139|cedric|reid|73.4|220.1|23|2|los angeles rams|p
+3140|ulysses|daniels|72.9|240.8|35|5|arizona cardinals|ls
+3141|cameron|mason|75.4|220.5|27|4|tampa bay buccaneers|qb
+3142|titus|vega|69.9|221.8|23|2|new orleans saints|rb
+3143|wyatt|briggs|69.6|201.0|22|1|atlanta falcons|rb, kr
+3144|tucker|perkins|72.1|191.7|33|12|carolina panthers|wr
+3145|preston|black|71.2|194.4|33|11|kansas city chiefs|wr, pr
+3146|tua|murray|78.1|246.4|25|2|buffalo bills|te
+3147|vincent|mendez|79.4|321.5|22|1|baltimore ravens|ot, lt
+3148|arthur|hanson|75.6|313.1|26|5|denver broncos|og, lg
+3149|zach|rostova|75.7|305.7|27|1|miami dolphins|c
+3150|justin|stevens|78.1|258.9|32|9|new york jets|de, edge
+3151|garrett|stone|75.3|317.5|34|4|cincinnati bengals|dt, dl
+3152|trenton|lin|74.6|245.2|31|5|cleveland browns|ilb, lb
+3153|evan|hogan|75.3|259.3|27|4|pittsburgh steelers|olb, edge
+3154|marlon|gibson|72.9|205.4|33|5|houston texans|cb, db
+3155|calvin|delgado|73.0|216.0|25|3|indianapolis colts|fs, ss, db
+3156|tyler|sterling|72.5|200.3|33|10|jacksonville jaguars|k, pk
+3157|wesley|lin|73.9|221.3|22|1|tennessee titans|p
+3158|nathan|woods|74.5|245.4|25|1|las vegas raiders|ls
+3159|dorian|ruiz|76.2|224.0|33|1|los angeles chargers|qb
+3160|hector|stephens|69.8|214.5|35|3|new england patriots|rb
+3161|cedric|vaughn|69.5|207.3|34|9|dallas cowboys|rb, kr
+3162|dylan|long|73.3|207.7|33|12|philadelphia eagles|wr
+3163|lamar|pendelton|71.1|203.9|25|1|new york giants|wr, pr
+3164|carlos|ortiz|76.5|254.8|23|1|washington commanders|te
+3165|greg|matthews|78.5|310.9|34|10|detroit lions|ot, lt
+3166|pierce|surtain|77.3|302.2|29|6|green bay packers|og, lg
+3167|kofi|sloan|76.6|308.6|30|5|minnesota vikings|c
+3168|kofi|hudson|76.5|258.7|31|4|chicago bears|de, edge
+3169|cole|tate|77.2|301.6|23|2|san francisco 49ers|dt, dl
+3170|lamar|knight|73.3|245.9|25|2|seattle seahawks|ilb, lb
+3171|brandon|bennett|76.8|246.1|29|5|los angeles rams|olb, edge
+3172|brock|reynolds|72.2|207.1|22|1|arizona cardinals|cb, db
+3173|joshua|porter|74.4|210.7|34|13|tampa bay buccaneers|fs, ss, db
+3174|hector|sterling|72.9|201.0|25|4|new orleans saints|k, pk
+3175|deandre|price|73.9|214.6|31|1|atlanta falcons|p
+3176|tyreek|reyes|73.6|249.9|27|6|carolina panthers|ls
+3177|liam|flores|74.9|225.5|35|2|kansas city chiefs|qb
+3178|colton|matthews|72.1|211.0|22|1|buffalo bills|rb
+3179|lucas|khoury|71.3|212.0|30|6|baltimore ravens|rb, kr
+3180|carlos|sullivan|74.1|197.8|25|4|denver broncos|wr
+3181|raymond|simmons|72.6|190.6|34|2|miami dolphins|wr, pr
+3182|parker|vega|76.2|255.4|35|3|new york jets|te
+3183|desmond|vance|80.3|314.4|25|3|cincinnati bengals|ot, lt
+3184|trent|patterson|76.2|317.6|34|3|cleveland browns|og, lg
+3185|dalton|tucker|77.0|315.3|25|3|pittsburgh steelers|c
+3186|malik|perkins|77.6|265.0|35|12|houston texans|de, edge
+3187|maddox|mills|74.5|312.2|22|1|indianapolis colts|dt, dl
+3188|carlos|nair|72.9|243.7|22|1|jacksonville jaguars|ilb, lb
+3189|trevon|kerr|74.9|252.6|23|2|tennessee titans|olb, edge
+3190|russell|rostova|72.7|206.6|24|1|las vegas raiders|cb, db
+3191|lucas|vaughn|71.5|209.9|32|9|los angeles chargers|fs, ss, db
+3192|evan|palmer|72.0|196.4|30|2|new england patriots|k, pk
+3193|marlon|kennedy|74.3|213.8|26|2|dallas cowboys|p
+3194|russell|taylor|75.0|248.1|26|1|philadelphia eagles|ls
+3195|damian|bennett|76.9|217.7|23|2|new york giants|qb
+3196|jaden|mercer|72.8|213.5|23|1|washington commanders|rb
+3197|logan|myers|69.4|200.1|25|2|detroit lions|rb, kr
+3198|emmett|mills|72.5|191.2|30|3|green bay packers|wr
+3199|kenneth|thornton|72.7|194.5|31|9|minnesota vikings|wr, pr
+3200|quinnen|pendelton|78.6|262.3|34|3|chicago bears|te

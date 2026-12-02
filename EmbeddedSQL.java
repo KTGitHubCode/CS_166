@@ -66,6 +66,113 @@ public class EmbeddedSQL {
       return rowCount;
    }
 
+   // Maximum safe character width for standard VS Code integrated terminal panes
+   private static final int MAX_TERMINAL_WIDTH = 100;
+
+   // Wraps long strings cleanly at word/delimiter boundaries so lines never overflow in VS Code terminal
+   private static List<String> wrapText(String text, int maxWidth) {
+      List<String> lines = new ArrayList<>();
+      if (text == null) {
+         lines.add("NULL");
+         return lines;
+      }
+      if (maxWidth < 10) maxWidth = 10;
+      String remaining = text.trim();
+      if (remaining.isEmpty()) {
+         lines.add("");
+         return lines;
+      }
+      while (remaining.length() > maxWidth) {
+         int breakIdx = -1;
+         for (int i = maxWidth; i > maxWidth / 3; i--) {
+            char c = remaining.charAt(i);
+            if (c == ' ' || c == ',' || c == ';' || c == '|' || c == '/') {
+               breakIdx = (c == ' ') ? i : i + 1;
+               break;
+            }
+         }
+         if (breakIdx <= 0) {
+            breakIdx = maxWidth;
+         }
+         lines.add(remaining.substring(0, breakIdx).trim());
+         remaining = remaining.substring(breakIdx).trim();
+      }
+      if (!remaining.isEmpty()) {
+         lines.add(remaining);
+      }
+      return lines;
+   }
+
+   // Renders records vertically as clean key-value cards with wrapped values so wide tables never wrap awkwardly
+   private static void printVerticalCardList(String[] headers, List<String[]> rows) {
+      if (rows.isEmpty()) {
+         System.out.println("(No records found)");
+         return;
+      }
+      int maxLabelWidth = 0;
+      for (String h : headers) {
+         if (h.length() > maxLabelWidth) {
+            maxLabelWidth = h.length();
+         }
+      }
+      int valueWidth = Math.max(30, MAX_TERMINAL_WIDTH - maxLabelWidth - 6);
+      int totalRows = rows.size();
+      final int chunkSize = 20;
+      boolean isPaginated = totalRows > chunkSize;
+
+      for (int start = 0; start < totalRows; start += chunkSize) {
+         int end = Math.min(start + chunkSize, totalRows);
+         for (int idx = start; idx < end; idx++) {
+            String[] row = rows.get(idx);
+            System.out.println("================================================================================");
+            System.out.println(" RECORD #" + (idx + 1) + (isPaginated ? " of " + totalRows : ""));
+            System.out.println("================================================================================");
+            for (int c = 0; c < headers.length; c++) {
+               String val = (row[c] == null) ? "NULL" : row[c];
+               List<String> wrapped = wrapText(val, valueWidth);
+               System.out.printf("  %-" + maxLabelWidth + "s : %s%n", headers[c], wrapped.get(0));
+               for (int w = 1; w < wrapped.size(); w++) {
+                  System.out.printf("  %-" + maxLabelWidth + "s   %s%n", "", wrapped.get(w));
+               }
+            }
+            System.out.println();
+         }
+
+         if (end < totalRows) {
+            int nextEnd = Math.min(end + chunkSize, totalRows);
+            System.out.println("--- Showing Records " + (start + 1) + " to " + end + " of " + totalRows + " ---");
+            boolean shouldContinue = false;
+            while (true) {
+               System.out.print("Enter 1 to continue (Records " + (end + 1) + " to " + nextEnd + "), or 0 to stop: ");
+               try {
+                  String line = in.readLine();
+                  if (line == null) {
+                     shouldContinue = false;
+                     break;
+                  }
+                  int nav = Integer.parseInt(line.trim());
+                  if (nav == 1) {
+                     System.out.println();
+                     shouldContinue = true;
+                     break;
+                  } else if (nav == 0) {
+                     System.out.println("(Stopped displaying remaining records)");
+                     shouldContinue = false;
+                     break;
+                  } else {
+                     System.out.println("Invalid input! Please enter 1 to continue or 0 to stop.");
+                  }
+               } catch (Exception e) {
+                  System.out.println("Invalid input! Please enter 1 to continue or 0 to stop.");
+               }
+            }
+            if (!shouldContinue) {
+               break;
+            }
+         }
+      }
+   }
+
    public static int printResultSet(ResultSet rs) throws SQLException {
       ResultSetMetaData rsmd = rs.getMetaData();
       int numCol = rsmd.getColumnCount();
@@ -98,6 +205,16 @@ public class EmbeddedSQL {
       if (rows.isEmpty()) {
          System.out.println("(No records found)");
          return 0;
+      }
+
+      // Calculate total rendered ASCII table width; switch to vertical cards if it exceeds terminal width
+      int totalTableWidth = 1;
+      for (int w : colWidths) {
+         totalTableWidth += w + 3;
+      }
+      if (totalTableWidth > MAX_TERMINAL_WIDTH) {
+         printVerticalCardList(headers, rows);
+         return rows.size();
       }
 
       // Build horizontal border line (e.g., +-----+--------+-----------+)
@@ -151,6 +268,17 @@ public class EmbeddedSQL {
          System.out.println("(No records found)");
          return;
       }
+
+      // Automatically switch to vertical card layout if table width exceeds VS Code terminal width
+      int totalTableWidth = 1;
+      for (int w : colWidths) {
+         totalTableWidth += w + 3;
+      }
+      if (totalTableWidth > MAX_TERMINAL_WIDTH) {
+         printVerticalCardList(headers, rows);
+         return;
+      }
+
       StringBuilder border = new StringBuilder("+");
       for (int w : colWidths) {
          for (int j = 0; j < w + 2; j++) {
@@ -241,9 +369,14 @@ public class EmbeddedSQL {
                   }
                }
             }
-            // 3. Standard single-line attributes
+            // 3. Standard single-line attributes (wrapped cleanly if long so VS Code terminal never wraps mid-word)
             else {
-               sb.append(String.format("  %-" + maxLabelWidth + "s : %s%n", label, val));
+               int valueWidth = Math.max(30, MAX_TERMINAL_WIDTH - maxLabelWidth - 6);
+               List<String> wrapped = wrapText(val, valueWidth);
+               sb.append(String.format("  %-" + maxLabelWidth + "s : %s%n", label, wrapped.get(0)));
+               for (int w = 1; w < wrapped.size(); w++) {
+                  sb.append(String.format("  %-" + maxLabelWidth + "s   %s%n", "", wrapped.get(w)));
+               }
             }
          }
          formattedRecords.add(sb.toString());
@@ -307,9 +440,9 @@ public class EmbeddedSQL {
 
    private static boolean hasListOrLongColumns(ResultSetMetaData rsmd) throws SQLException {
       int numCol = rsmd.getColumnCount();
-      // Wide tables (more than 10 columns, such as Team_Players, Coaches, or cumulative stats)
+      // Wide tables (more than 6 columns, such as Team_Players, Coaches, or cumulative stats)
       // overflow standard terminal widths and wrap awkwardly, so render them vertically.
-      if (numCol > 10) {
+      if (numCol > 6) {
          return true;
       }
       for (int i = 1; i <= numCol; i++) {
@@ -374,36 +507,20 @@ public class EmbeddedSQL {
             System.out.println("1.  Search and Retrieve Records Across Any Table");
             System.out.println("2.  Update Existing Records in Any Table (Before & After View)");
             System.out.println("3.  Delete Records from Any Table (Constraint & Rule Checks)");
-            System.out.println("4.  Medical Report: Injured Players, Team Doctors & Trainers");
-            System.out.println("5.  Practice Unexcused Absences Report (Aggregates & Breakdown)");
-            System.out.println("6.  Stadium Operations Staffing Breakdown (Roles & Shift Coverage)");
-            System.out.println("7.  Positional Yardage Leaders Report (Above-Average Producers)");
-            System.out.println("8.  NFL Compliance Audit Report (Roster, Cap & Eligibility Rules)");
-            System.out.println("9.  Franchise Hierarchy Report (Mentorship & Coaching Chain)");
-            System.out.println("10. Special Teams Kicking & Return Summary (Home Players)");
-            System.out.println("11. Opponent & Team Scouting Coverage (Analysts Focus Audit)");
-            System.out.println("12. Game-Day Eligibility & Clearance Audit (Universal Check)");
-            System.out.println("13. Roster Value & Performance Ranking by Unit (Cap Audit)");
-            System.out.println("14. Complete Team Players & Cumulative Stats Report (All Units)");
-            System.out.println("99. Exit");
+            System.out.println("4.  Player Performance & Roster Reports");
+            System.out.println("5.  Compliance, Health & Eligibility Audits");
+            System.out.println("6.  Operations, Attendance & Franchise Hierarchy");
+            System.out.println("9.  Exit");
 
             switch (readChoice()){
                case 0: QueryExample(esql); break;
                case 1: Query1(esql); break;
                case 2: Query2(esql); break;
                case 3: Query3(esql); break;
-               case 4: Query4(esql); break;
-               case 5: Query5(esql); break;
-               case 6: Query6(esql); break;
-               case 7: Query7(esql); break;
-               case 8: Query8(esql); break;
-               case 9: Query9(esql); break;
-               case 10: Query10(esql); break;
-               case 11: Query11(esql); break;
-               case 12: Query12(esql); break;
-               case 13: Query13(esql); break;
-               case 14: Query14(esql); break;
-               case 99: keepon = false; break;
+               case 4: playerPerformanceSubmenu(esql); break;
+               case 5: complianceHealthSubmenu(esql); break;
+               case 6: operationsHierarchySubmenu(esql); break;
+               case 9: keepon = false; break;
                default : System.out.println("Unrecognized choice!"); break;
             }
          }
@@ -422,6 +539,71 @@ public class EmbeddedSQL {
       }
    }
    
+
+   private static void playerPerformanceSubmenu(EmbeddedSQL esql) {
+      boolean inSubmenu = true;
+      while (inSubmenu) {
+         System.out.println("\nPLAYER PERFORMANCE & ROSTER REPORTS");
+         System.out.println("-----------------------------------");
+         System.out.println("1. Positional Yardage Leaders Report (Above-Average Producers)");
+         System.out.println("2. Special Teams Kicking & Return Summary (Home Players)");
+         System.out.println("3. Roster Value & Performance Ranking by Unit (Cap Audit)");
+         System.out.println("4. Complete Team Players & Cumulative Stats Report (All Units)");
+         System.out.println("0. Return to Main Menu");
+
+         switch (readChoice()) {
+            case 1: Query7(esql); break;
+            case 2: Query10(esql); break;
+            case 3: Query13(esql); break;
+            case 4: Query14(esql); break;
+            case 0: inSubmenu = false; break;
+            default: System.out.println("Unrecognized choice!"); break;
+         }
+      }
+   }
+
+   private static void complianceHealthSubmenu(EmbeddedSQL esql) {
+      boolean inSubmenu = true;
+      while (inSubmenu) {
+         System.out.println("\nCOMPLIANCE, HEALTH & ELIGIBILITY AUDITS");
+         System.out.println("---------------------------------------");
+         System.out.println("1. Medical Report: Injured Players, Team Doctors & Trainers");
+         System.out.println("2. NFL Compliance Audit Report (Roster, Cap & Eligibility Rules)");
+         System.out.println("3. Game-Day Eligibility & Clearance Audit (Universal Check)");
+         System.out.println("0. Return to Main Menu");
+
+         switch (readChoice()) {
+            case 1: Query4(esql); break;
+            case 2: Query8(esql); break;
+            case 3: Query12(esql); break;
+            case 0: inSubmenu = false; break;
+            default: System.out.println("Unrecognized choice!"); break;
+         }
+      }
+   }
+
+   private static void operationsHierarchySubmenu(EmbeddedSQL esql) {
+      boolean inSubmenu = true;
+      while (inSubmenu) {
+         System.out.println("\nOPERATIONS, ATTENDANCE & FRANCHISE HIERARCHY");
+         System.out.println("--------------------------------------------");
+         System.out.println("1. Practice Unexcused Absences Report (Aggregates & Breakdown)");
+         System.out.println("2. Stadium Operations Staffing Breakdown (Roles & Shift Coverage)");
+         System.out.println("3. Franchise Hierarchy Report (Mentorship & Coaching Chain)");
+         System.out.println("4. Opponent & Team Scouting Coverage (Analysts Focus Audit)");
+         System.out.println("0. Return to Main Menu");
+
+         switch (readChoice()) {
+            case 1: Query5(esql); break;
+            case 2: Query6(esql); break;
+            case 3: Query9(esql); break;
+            case 4: Query11(esql); break;
+            case 0: inSubmenu = false; break;
+            default: System.out.println("Unrecognized choice!"); break;
+         }
+      }
+   }
+
    public static void Greeting(){
       System.out.println(
          "\n\n*******************************************************\n" +
@@ -486,17 +668,23 @@ public class EmbeddedSQL {
    private static String readOptionalString(String prompt) throws IOException {
       System.out.print(prompt);
       String val = in.readLine();
-      if (val == null || val.trim().isEmpty()) {
+      if (isNullSentinel(val)) {
          return null;
       }
       return val.trim().toLowerCase();
+   }
+
+   private static boolean isNullSentinel(String val) {
+      if (val == null) return true;
+      String t = val.trim().toLowerCase();
+      return t.isEmpty() || t.equals("na") || t.equals("n/a") || t.equals("null") || t.equals("none");
    }
 
    private static Integer readInt(String prompt, boolean required, Integer min, Integer max) throws IOException {
       while (true) {
          System.out.print(prompt);
          String val = in.readLine();
-         if (val == null || val.trim().isEmpty()) {
+         if (isNullSentinel(val)) {
             if (!required) return null;
             System.out.println("  [Error] Integer value is required.");
             continue;
@@ -527,7 +715,7 @@ public class EmbeddedSQL {
       while (true) {
          System.out.print(prompt);
          String val = in.readLine();
-         if (val == null || val.trim().isEmpty()) {
+         if (isNullSentinel(val)) {
             if (!required) return null;
             System.out.println("  [Error] Numeric value is required.");
             continue;
@@ -559,7 +747,7 @@ public class EmbeddedSQL {
       while (true) {
          System.out.print(prompt);
          String val = in.readLine();
-         if (val == null || val.trim().isEmpty()) {
+         if (isNullSentinel(val)) {
             if (!required) return null;
             System.out.println("  [Error] Boolean value is required (true/false or yes/no).");
             continue;
@@ -579,7 +767,7 @@ public class EmbeddedSQL {
       while (true) {
          System.out.print(prompt);
          String val = in.readLine();
-         if (val == null || val.trim().isEmpty()) {
+         if (isNullSentinel(val)) {
             if (!required) return null;
             System.out.println("  [Error] Date is required (YYYY-MM-DD).");
             continue;
@@ -596,7 +784,7 @@ public class EmbeddedSQL {
       while (true) {
          System.out.print(prompt);
          String val = in.readLine();
-         if (val == null || val.trim().isEmpty()) {
+         if (isNullSentinel(val)) {
             if (!required) return null;
             System.out.println("  [Error] Selection is required. Allowed: " + allowedValues);
             continue;
@@ -789,7 +977,7 @@ public class EmbeddedSQL {
       Integer jersey = readInt("Jersey Number (optional, 0-99): ", false, 0, 99);
       String positions = readRequiredString("Positions (required, e.g., 'QB' or 'WR, KR'): ").toLowerCase();
       int mid = readInt("Manager ID (mid, required existing Manager ID): ", true, null, null);
-      Integer mentorPid = readInt("Mentor Player ID (optional existing pid, != pid): ", false, null, null);
+      Integer mentorPid = readInt("Mentor Player ID (optional existing pid, != pid, or 'na' for none): ", false, null, null);
 
       if (mentorPid != null && mentorPid == pid) {
          System.out.println("  [Error] Validation failed: A player cannot mentor themselves (mentor_pid == pid).");
@@ -2031,7 +2219,7 @@ public class EmbeddedSQL {
       System.out.print(prompt);
       String val = in.readLine();
       if (isBackCommand(val)) throw new BackNavigationException();
-      if (val == null || val.trim().isEmpty()) {
+      if (isNullSentinel(val)) {
          return null;
       }
       return val.trim().toLowerCase();
@@ -2042,7 +2230,7 @@ public class EmbeddedSQL {
          System.out.print(prompt);
          String val = in.readLine();
          if (isBackCommand(val)) throw new BackNavigationException();
-         if (val == null || val.trim().isEmpty()) {
+         if (isNullSentinel(val)) {
             if (!required) return null;
             System.out.println("  [Error] Integer value is required (or type 'backward' to go back).");
             continue;
@@ -3349,59 +3537,79 @@ public class EmbeddedSQL {
          if (shiftRows.isEmpty()) {
             System.out.println("(No shift records found)");
          } else {
-            // Compute unified column widths across all days so every day's table aligns cleanly
-            String[] shiftHeaders = new String[] {"Time Window", "Staff", "Job Roles Covered", "Supervising Manager(s)", "Shift Status"};
-            int numCol = shiftHeaders.length;
-            int[] colWidths = new int[numCol];
-            for (int i = 0; i < numCol; i++) {
-               colWidths[i] = shiftHeaders[i].length();
-            }
-            for (String[] r : shiftRows) {
-               // r[0]=day_abbrev, r[1]=time_window, r[2]=headcount, r[3]=roles, r[4]=managers, r[5]=status
-               for (int i = 0; i < numCol; i++) {
-                  String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
-                  if (val.length() > colWidths[i]) {
-                     colWidths[i] = val.length();
-                  }
-               }
-            }
-
-            StringBuilder border = new StringBuilder("+");
-            for (int w : colWidths) {
-               for (int j = 0; j < w + 2; j++) border.append("-");
-               border.append("+");
-            }
-            String borderLine = border.toString();
-
-            System.out.println(borderLine);
-            System.out.print("|");
-            for (int i = 0; i < numCol; i++) {
-               System.out.printf(" %-" + colWidths[i] + "s |", shiftHeaders[i]);
-            }
-            System.out.println();
-            System.out.println(borderLine);
-
             String currentDay = "";
-            for (String[] r : shiftRows) {
-               String day = r[0];
-               if (!day.equals(currentDay)) {
-                  if (!currentDay.isEmpty()) {
-                     System.out.println(borderLine);
+            int totalShifts = shiftRows.size();
+            final int shiftChunkSize = 10;
+            boolean isPaginated = totalShifts > shiftChunkSize;
+            int valueWidth = Math.max(30, MAX_TERMINAL_WIDTH - 28);
+
+            for (int start = 0; start < totalShifts; start += shiftChunkSize) {
+               int end = Math.min(start + shiftChunkSize, totalShifts);
+               for (int idx = start; idx < end; idx++) {
+                  String[] r = shiftRows.get(idx);
+                  // r[0]=day_abbrev, r[1]=time_window, r[2]=headcount, r[3]=roles, r[4]=managers, r[5]=status
+                  String day = r[0];
+                  if (!day.equals(currentDay)) {
+                     currentDay = day;
+                     System.out.println("\n================================================================================");
+                     System.out.println(" >> " + expandDayName(day));
+                     System.out.println("================================================================================");
                   }
-                  currentDay = day;
-                  String dayBanner = ">> " + expandDayName(day);
-                  int innerWidth = borderLine.length() - 4;
-                  System.out.printf("| %-" + innerWidth + "s |%n", dayBanner);
-                  System.out.println(borderLine);
+                  int shiftNum = idx + 1;
+                  System.out.println("--------------------------------------------------------------------------------");
+                  System.out.println(" SHIFT #" + shiftNum + (isPaginated ? " of " + totalShifts : "") + "  |  " + r[1] + "  |  " + r[5]);
+                  System.out.println("--------------------------------------------------------------------------------");
+                  System.out.printf("  %-22s : %s%n", "Time Window", r[1]);
+                  System.out.printf("  %-22s : %s%n", "Assigned Staff", r[2]);
+                  System.out.printf("  %-22s : %s%n", "Shift Status", r[5]);
+
+                  List<String> wrappedRoles = wrapText(r[3], valueWidth);
+                  System.out.printf("  %-22s : %s%n", "Job Roles Covered", wrappedRoles.get(0));
+                  for (int w = 1; w < wrappedRoles.size(); w++) {
+                     System.out.printf("  %-22s   %s%n", "", wrappedRoles.get(w));
+                  }
+
+                  List<String> wrappedMgrs = wrapText(r[4], valueWidth);
+                  System.out.printf("  %-22s : %s%n", "Supervising Manager(s)", wrappedMgrs.get(0));
+                  for (int w = 1; w < wrappedMgrs.size(); w++) {
+                     System.out.printf("  %-22s   %s%n", "", wrappedMgrs.get(w));
+                  }
+                  System.out.println();
                }
-               System.out.print("|");
-               for (int i = 0; i < numCol; i++) {
-                  String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
-                  System.out.printf(" %-" + colWidths[i] + "s |", val);
+
+               if (end < totalShifts) {
+                  int nextEnd = Math.min(end + shiftChunkSize, totalShifts);
+                  System.out.println("--- Showing Shifts " + (start + 1) + " to " + end + " of " + totalShifts + " ---");
+                  boolean shouldContinue = false;
+                  while (true) {
+                     System.out.print("Enter 1 to continue (Shifts " + (end + 1) + " to " + nextEnd + "), or 0 to stop: ");
+                     try {
+                        String line = in.readLine();
+                        if (line == null) {
+                           shouldContinue = false;
+                           break;
+                        }
+                        int nav = Integer.parseInt(line.trim());
+                        if (nav == 1) {
+                           System.out.println();
+                           shouldContinue = true;
+                           break;
+                        } else if (nav == 0) {
+                           System.out.println("(Stopped displaying remaining shifts)");
+                           shouldContinue = false;
+                           break;
+                        } else {
+                           System.out.println("Invalid input! Please enter 1 to continue or 0 to stop.");
+                        }
+                     } catch (Exception e) {
+                        System.out.println("Invalid input! Please enter 1 to continue or 0 to stop.");
+                     }
+                  }
+                  if (!shouldContinue) {
+                     break;
+                  }
                }
-               System.out.println();
             }
-            System.out.println(borderLine);
          }
          System.out.println("Summary: " + shiftRows.size() + " distinct shifts | " + understaffedShifts + " understaffed shift(s)");
       }catch(Exception e){
@@ -3478,6 +3686,17 @@ public class EmbeddedSQL {
    // QUERY 8: NFL COMPLIANCE AUDIT
    // =========================================================================
 
+   private static void printWrappedComplianceDetails(String label, String pipeDelimitedItems) {
+      if (pipeDelimitedItems == null || pipeDelimitedItems.trim().isEmpty()) {
+         return;
+      }
+      String[] items = pipeDelimitedItems.split("\\s*\\|\\s*");
+      System.out.println("  * " + label + " (" + items.length + "):");
+      for (int i = 0; i < items.length; i++) {
+         System.out.println("      " + (i + 1) + ". " + items[i].trim());
+      }
+   }
+
    public static void Query8(EmbeddedSQL esql){
       try{
          System.out.println("\n==========================================================================================================");
@@ -3485,15 +3704,20 @@ public class EmbeddedSQL {
          System.out.println("==========================================================================================================\n");
 
          // Unified SQL audit query covering:
-         //   1) Active vs. Practice Squad Limit Audit (53-man active limit, 16/17-man practice squad limit)
+         //   1) Active vs. Practice Squad Limit Audit (53-man active limit, 16/17-man practice squad limit,
+         //      excluding Injured Reserve 'ir' players per fn_enforce_roster_caps)
          //   2) Duplicate Active Jersey Number Check (no two active/regular players share a jersey_number)
          //   3) Head Coach Cardinality Check (at most 1 Head Coach in Coaches)
-         //   4) Total Franchise Payroll by Department (UNION ALL across all 7 employee tables)
+         //   4) Mentorship Experience Rule Check (mentor.experience > mentee.experience per fn_validate_mentorship)
+         //   5) Regular Staff Manager Assignment Check (Manages_reg_staff coverage)
+         //   6) Total Franchise Payroll by Department (UNION ALL across all 7 employee tables)
          String query =
             "WITH RosterCounts AS ( " +
             "   SELECT " +
-            "      COUNT(*) FILTER (WHERE LOWER(regular_practice_squad) = 'regular') AS active_count, " +
-            "      COUNT(*) FILTER (WHERE LOWER(regular_practice_squad) = 'practice squad') AS ps_count " +
+            "      COUNT(*) FILTER (WHERE LOWER(regular_practice_squad) = 'regular' AND LOWER(health_status) <> 'ir') AS active_count, " +
+            "      COUNT(*) FILTER (WHERE LOWER(regular_practice_squad) = 'regular' AND LOWER(health_status) = 'ir') AS active_ir_count, " +
+            "      COUNT(*) FILTER (WHERE LOWER(regular_practice_squad) = 'practice squad' AND LOWER(health_status) <> 'ir') AS ps_count, " +
+            "      COUNT(*) FILTER (WHERE LOWER(regular_practice_squad) = 'practice squad' AND LOWER(health_status) = 'ir') AS ps_ir_count " +
             "   FROM Team_Players " +
             "), " +
             "DuplicateJerseys AS ( " +
@@ -3514,6 +3738,24 @@ public class EmbeddedSQL {
             "   FROM Coaches " +
             "   WHERE LOWER(position) = 'head coach' " +
             "), " +
+            "MentorshipViolations AS ( " +
+            "   SELECT " +
+            "      mentee.pid AS mentee_pid, " +
+            "      INITCAP(mentee.fname || ' ' || mentee.lname) || ' (pid=' || mentee.pid || ', ' || UPPER(mentee.positions) || ', exp=' || COALESCE(CAST(mentee.experience AS VARCHAR), 'NULL') || ')' || " +
+            "      ' -> Mentor: ' || INITCAP(mentor.fname || ' ' || mentor.lname) || ' (pid=' || mentor.pid || ', ' || UPPER(mentor.positions) || ', exp=' || COALESCE(CAST(mentor.experience AS VARCHAR), 'NULL') || ')' AS detail " +
+            "   FROM Team_Players mentee " +
+            "   JOIN Team_Players mentor ON mentee.mentor_pid = mentor.pid " +
+            "   WHERE mentor.experience IS NOT NULL " +
+            "     AND mentee.experience IS NOT NULL " +
+            "     AND mentor.experience <= mentee.experience " +
+            "), " +
+            "UnassignedStaff AS ( " +
+            "   SELECT " +
+            "      rs.jib, " +
+            "      INITCAP(rs.fname || ' ' || rs.lname) || ' (jib=' || rs.jib || ')' AS detail " +
+            "   FROM Regular_Staff rs " +
+            "   WHERE NOT EXISTS (SELECT 1 FROM Manages_reg_staff mrs WHERE mrs.jib = rs.jib) " +
+            "), " +
             "PayrollByDept AS ( " +
             "   SELECT 1 AS dept_order, 'Team Players' AS department, COUNT(*) AS headcount, COALESCE(SUM(salary), 0)::numeric(14,2) AS total_salary, COALESCE(ROUND(AVG(salary)::numeric, 2), 0.00) AS avg_salary FROM Team_Players " +
             "   UNION ALL " +
@@ -3533,40 +3775,62 @@ public class EmbeddedSQL {
             "   1 AS section_order, " +
             "   1 AS row_order, " +
             "   'Active Roster Limit (53-Man Max)' AS col1, " +
-            "   CAST(active_count AS VARCHAR) || ' / 53' AS col2, " +
-            "   'Max 53 active (Regular) players' AS col3, " +
-            "   CASE WHEN active_count <= 53 THEN 'PASS (Within Limit)' ELSE 'FAIL (Exceeds 53-Man Limit by ' || (active_count - 53) || ')' END AS col4 " +
+            "   CAST(active_count AS VARCHAR) || ' / 53 (IR: ' || active_ir_count || ')' AS col2, " +
+            "   'Excludes ' || active_ir_count || ' IR player(s) (' || (active_count + active_ir_count) || ' total Regular)' AS col3, " +
+            "   CASE WHEN active_count <= 53 THEN 'PASS' ELSE 'FAIL (+' || (active_count - 53) || ' over)' END AS col4, " +
+            "   '' AS col5 " +
             "FROM RosterCounts " +
             "UNION ALL " +
             "SELECT " +
             "   1 AS section_order, " +
             "   2 AS row_order, " +
-            "   'Practice Squad Limit (16/17-Man Max)' AS col1, " +
-            "   CAST(ps_count AS VARCHAR) || ' / 16 (17 w/ Intl)' AS col2, " +
-            "   'Max 16 standard (or 17 w/ International pathway)' AS col3, " +
+            "   'Practice Squad Limit (17-Man Max)' AS col1, " +
+            "   CAST(ps_count AS VARCHAR) || ' / 17 (IR: ' || ps_ir_count || ')' AS col2, " +
+            "   'Excludes ' || ps_ir_count || ' IR player(s) (' || (ps_count + ps_ir_count) || ' total PS)' AS col3, " +
             "   CASE " +
-            "      WHEN ps_count <= 16 THEN 'PASS (Within 16-Man Limit)' " +
-            "      WHEN ps_count = 17 THEN 'PASS (17-Man Intl Pathway Limit)' " +
-            "      ELSE 'FAIL (Exceeds 17-Man Limit by ' || (ps_count - 17) || ')' " +
-            "   END AS col4 " +
+            "      WHEN ps_count <= 16 THEN 'PASS (Std 16-Man)' " +
+            "      WHEN ps_count = 17 THEN 'PASS (Intl 17-Man)' " +
+            "      ELSE 'FAIL (+' || (ps_count - 17) || ' over)' " +
+            "   END AS col4, " +
+            "   '' AS col5 " +
             "FROM RosterCounts " +
             "UNION ALL " +
             "SELECT " +
             "   1 AS section_order, " +
             "   3 AS row_order, " +
-            "   'Active Jersey Number Uniqueness' AS col1, " +
-            "   CAST((SELECT COUNT(*) FROM DuplicateJerseys) AS VARCHAR) || ' duplicate number(s)' AS col2, " +
-            "   COALESCE((SELECT STRING_AGG(players, ' | ' ORDER BY jersey_number) FROM DuplicateJerseys), 'No duplicate active jersey numbers') AS col3, " +
-            "   CASE WHEN (SELECT COUNT(*) FROM DuplicateJerseys) = 0 THEN 'PASS (All Active Jerseys Unique)' ELSE 'FAIL (Duplicate Active Jerseys Found)' END AS col4 " +
+            "   'Active Jersey Uniqueness' AS col1, " +
+            "   CAST((SELECT COUNT(*) FROM DuplicateJerseys) AS VARCHAR) || ' duplicate(s)' AS col2, " +
+            "   CASE WHEN (SELECT COUNT(*) FROM DuplicateJerseys) = 0 THEN 'All active jerseys unique' ELSE 'See violation breakdown below' END AS col3, " +
+            "   CASE WHEN (SELECT COUNT(*) FROM DuplicateJerseys) = 0 THEN 'PASS' ELSE 'FAIL' END AS col4, " +
+            "   COALESCE((SELECT STRING_AGG(players, ' | ' ORDER BY jersey_number) FROM DuplicateJerseys), '') AS col5 " +
             "UNION ALL " +
             "SELECT " +
             "   1 AS section_order, " +
             "   4 AS row_order, " +
-            "   'Head Coach Cardinality (At Most 1)' AS col1, " +
-            "   CAST(hc_count AS VARCHAR) || ' Head Coach(es)' AS col2, " +
+            "   'Head Coach Cardinality (Max 1)' AS col1, " +
+            "   CAST(hc_count AS VARCHAR) || ' Head Coach' AS col2, " +
             "   head_coaches AS col3, " +
-            "   CASE WHEN hc_count <= 1 THEN 'PASS (At Most 1 Head Coach)' ELSE 'FAIL (Multiple Head Coaches Employed)' END AS col4 " +
+            "   CASE WHEN hc_count <= 1 THEN 'PASS' ELSE 'FAIL' END AS col4, " +
+            "   CASE WHEN hc_count > 1 THEN head_coaches ELSE '' END AS col5 " +
             "FROM HeadCoachCount " +
+            "UNION ALL " +
+            "SELECT " +
+            "   1 AS section_order, " +
+            "   5 AS row_order, " +
+            "   'Mentorship Rule (Mentor > Mentee)' AS col1, " +
+            "   CAST((SELECT COUNT(*) FROM MentorshipViolations) AS VARCHAR) || ' violation(s)' AS col2, " +
+            "   CASE WHEN (SELECT COUNT(*) FROM MentorshipViolations) = 0 THEN 'All mentors exceed mentee exp' ELSE 'See violation breakdown below' END AS col3, " +
+            "   CASE WHEN (SELECT COUNT(*) FROM MentorshipViolations) = 0 THEN 'PASS' ELSE 'FAIL' END AS col4, " +
+            "   COALESCE((SELECT STRING_AGG(detail, ' | ' ORDER BY mentee_pid) FROM MentorshipViolations), '') AS col5 " +
+            "UNION ALL " +
+            "SELECT " +
+            "   1 AS section_order, " +
+            "   6 AS row_order, " +
+            "   'Regular Staff Supervision' AS col1, " +
+            "   CAST((SELECT COUNT(*) FROM UnassignedStaff) AS VARCHAR) || ' unassigned' AS col2, " +
+            "   CASE WHEN (SELECT COUNT(*) FROM UnassignedStaff) = 0 THEN 'All staff assigned to >= 1 mgr' ELSE 'See violation breakdown below' END AS col3, " +
+            "   CASE WHEN (SELECT COUNT(*) FROM UnassignedStaff) = 0 THEN 'PASS' ELSE 'FAIL' END AS col4, " +
+            "   COALESCE((SELECT STRING_AGG(detail, ' | ' ORDER BY jib) FROM UnassignedStaff), '') AS col5 " +
             "UNION ALL " +
             "SELECT " +
             "   2 AS section_order, " +
@@ -3574,7 +3838,8 @@ public class EmbeddedSQL {
             "   department AS col1, " +
             "   CAST(headcount AS VARCHAR) AS col2, " +
             "   '$' || TO_CHAR(total_salary, 'FM999,999,990.00') AS col3, " +
-            "   '$' || TO_CHAR(avg_salary, 'FM999,999,990.00') AS col4 " +
+            "   '$' || TO_CHAR(avg_salary, 'FM999,999,990.00') AS col4, " +
+            "   '' AS col5 " +
             "FROM PayrollByDept " +
             "UNION ALL " +
             "SELECT " +
@@ -3583,11 +3848,13 @@ public class EmbeddedSQL {
             "   'TOTAL FRANCHISE PAYROLL' AS col1, " +
             "   CAST(SUM(headcount) AS VARCHAR) AS col2, " +
             "   '$' || TO_CHAR(SUM(total_salary), 'FM999,999,990.00') AS col3, " +
-            "   '$' || TO_CHAR(COALESCE(ROUND(SUM(total_salary) / NULLIF(SUM(headcount), 0), 2), 0.00), 'FM999,999,990.00') AS col4 " +
+            "   '$' || TO_CHAR(COALESCE(ROUND(SUM(total_salary) / NULLIF(SUM(headcount), 0), 2), 0.00), 'FM999,999,990.00') AS col4, " +
+            "   '' AS col5 " +
             "FROM PayrollByDept " +
             "ORDER BY section_order ASC, row_order ASC;";
 
          List<String[]> complianceRows = new ArrayList<>();
+         List<String[]> violationDetails = new ArrayList<>();
          List<String[]> payrollRows = new ArrayList<>();
          int failedChecks = 0;
 
@@ -3596,10 +3863,17 @@ public class EmbeddedSQL {
             while (rs.next()) {
                int section = rs.getInt("section_order");
                if (section == 1) {
+                  String rule = rs.getString("col1");
                   String status = rs.getString("col4");
-                  if (status != null && status.startsWith("FAIL")) failedChecks++;
+                  String extraDetail = rs.getString("col5");
+                  if (status != null && status.startsWith("FAIL")) {
+                     failedChecks++;
+                     if (extraDetail != null && !extraDetail.trim().isEmpty()) {
+                        violationDetails.add(new String[] { rule, extraDetail });
+                     }
+                  }
                   complianceRows.add(new String[] {
-                     rs.getString("col1"),
+                     rule,
                      rs.getString("col2"),
                      rs.getString("col3"),
                      status
@@ -3615,12 +3889,22 @@ public class EmbeddedSQL {
             }
          }
 
-         System.out.println("[1] ROSTER, JERSEY & COACHING COMPLIANCE CHECKS");
+         System.out.println("[1] ROSTER, JERSEY, HIERARCHY & STAFFING COMPLIANCE CHECKS");
          printFormattedAsciiTable(
-            new String[] {"Compliance Rule", "Observed Value", "Audit Details", "Audit Status"},
+            new String[] {"Compliance Rule", "Observed", "Rule Summary", "Status"},
             complianceRows
          );
-         System.out.println("Compliance Summary: " + (complianceRows.size() - failedChecks) + " / " + complianceRows.size() + " checks passed | " + failedChecks + " violation(s)\n");
+         System.out.println("Compliance Summary: " + (complianceRows.size() - failedChecks) + " / " + complianceRows.size() + " checks passed | " + failedChecks + " check(s) failed");
+
+         if (!violationDetails.isEmpty()) {
+            System.out.println("\n[1B] COMPLIANCE VIOLATION BREAKDOWN");
+            System.out.println("----------------------------------------------------------------------------------------------------------");
+            for (String[] vd : violationDetails) {
+               printWrappedComplianceDetails(vd[0], vd[1]);
+            }
+            System.out.println("----------------------------------------------------------------------------------------------------------");
+         }
+         System.out.println();
 
          System.out.println("[2] TOTAL FRANCHISE PAYROLL BY DEPARTMENT (ALL 7 EMPLOYEE ENTITIES)");
          printFormattedAsciiTable(
@@ -3665,38 +3949,78 @@ public class EmbeddedSQL {
             "   FROM Team_Players mentee " +
             "   JOIN Team_Players mentor ON mentee.mentor_pid = mentor.pid " +
             "), " +
-            "CoachingChain AS ( " +
+            "CoachingTree AS ( " +
+            "   WITH RECURSIVE Hierarchy AS ( " +
+            "      SELECT " +
+            "         c.cid, " +
+            "         c.fname, " +
+            "         c.lname, " +
+            "         c.position, " +
+            "         c.defensive_offensive, " +
+            "         c.mid, " +
+            "         c.reports_to_cid, " +
+            "         0 AS depth, " +
+            "         CASE " +
+            "            WHEN LOWER(c.position) = 'head coach' THEN 1 " +
+            "            WHEN LOWER(c.defensive_offensive) = 'offensive' THEN 2 " +
+            "            WHEN LOWER(c.defensive_offensive) = 'defensive' THEN 3 " +
+            "            WHEN LOWER(c.defensive_offensive) = 'special teams' THEN 4 " +
+            "            ELSE 5 " +
+            "         END AS unit_order, " +
+            "         ARRAY[0, c.cid] AS sort_path " +
+            "      FROM Coaches c " +
+            "      WHERE c.reports_to_cid IS NULL " +
+            "      UNION ALL " +
+            "      SELECT " +
+            "         sub.cid, " +
+            "         sub.fname, " +
+            "         sub.lname, " +
+            "         sub.position, " +
+            "         sub.defensive_offensive, " +
+            "         sub.mid, " +
+            "         sub.reports_to_cid, " +
+            "         h.depth + 1 AS depth, " +
+            "         CASE " +
+            "            WHEN h.depth = 0 THEN " +
+            "               CASE " +
+            "                  WHEN LOWER(sub.defensive_offensive) = 'offensive' THEN 2 " +
+            "                  WHEN LOWER(sub.defensive_offensive) = 'defensive' THEN 3 " +
+            "                  WHEN LOWER(sub.defensive_offensive) = 'special teams' THEN 4 " +
+            "                  ELSE 5 " +
+            "               END " +
+            "            ELSE h.unit_order " +
+            "         END AS unit_order, " +
+            "         h.sort_path || ARRAY[ " +
+            "            CASE " +
+            "               WHEN LOWER(sub.position) LIKE '%coordinator%' AND LOWER(sub.position) NOT LIKE '%pass game%' AND LOWER(sub.position) NOT LIKE '%run game%' THEN 1 " +
+            "               WHEN LOWER(sub.position) LIKE '%coordinator%' THEN 2 " +
+            "               WHEN LOWER(sub.position) NOT LIKE 'assistant%' AND LOWER(sub.position) NOT LIKE '%quality control%' THEN 3 " +
+            "               ELSE 4 " +
+            "            END, " +
+            "            sub.cid " +
+            "         ] AS sort_path " +
+            "      FROM Coaches sub " +
+            "      JOIN Hierarchy h ON sub.reports_to_cid = h.cid " +
+            "   ) " +
             "   SELECT " +
-            "      sub.cid AS coach_cid, " +
-            "      CASE " +
-            "         WHEN LOWER(sub.position) = 'head coach' THEN 1 " +
-            "         WHEN LOWER(sub.defensive_offensive) = 'offensive' THEN 2 " +
-            "         WHEN LOWER(sub.defensive_offensive) = 'defensive' THEN 3 " +
-            "         WHEN LOWER(sub.defensive_offensive) = 'special teams' THEN 4 " +
-            "         ELSE 5 " +
-            "      END AS unit_order, " +
-            "      CASE " +
-            "         WHEN LOWER(sub.position) = 'head coach' THEN 1 " +
-            "         WHEN LOWER(sub.position) LIKE '%coordinator%' THEN 2 " +
-            "         WHEN LOWER(sub.position) NOT LIKE 'assistant%' AND LOWER(sub.position) NOT LIKE '%quality control%' THEN 3 " +
-            "         ELSE 4 " +
-            "      END AS tier_order, " +
-            "      CASE " +
-            "         WHEN LOWER(sub.position) = 'head coach' THEN 'HEAD COACH' " +
-            "         WHEN LOWER(sub.defensive_offensive) = 'offensive' THEN 'OFFENSIVE STAFF' " +
-            "         WHEN LOWER(sub.defensive_offensive) = 'defensive' THEN 'DEFENSIVE STAFF' " +
-            "         WHEN LOWER(sub.defensive_offensive) = 'special teams' THEN 'SPECIAL TEAMS STAFF' " +
+            "      h.cid AS coach_cid, " +
+            "      h.unit_order, " +
+            "      h.sort_path, " +
+            "      CASE h.unit_order " +
+            "         WHEN 1 THEN 'HEAD COACH' " +
+            "         WHEN 2 THEN 'OFFENSIVE STAFF' " +
+            "         WHEN 3 THEN 'DEFENSIVE STAFF' " +
+            "         WHEN 4 THEN 'SPECIAL TEAMS STAFF' " +
             "         ELSE 'GENERAL STAFF' " +
             "      END AS unit_banner, " +
             "      CASE " +
-            "         WHEN LOWER(sub.position) = 'head coach' THEN '' " +
-            "         WHEN LOWER(sub.position) LIKE '%coordinator%' THEN '|-- ' " +
-            "         WHEN LOWER(sub.position) NOT LIKE 'assistant%' AND LOWER(sub.position) NOT LIKE '%quality control%' THEN '    |-- ' " +
-            "         ELSE '        |-- ' " +
-            "      END || INITCAP(sub.fname || ' ' || sub.lname) || ' (#' || sub.cid || ')' AS tree_coach, " +
-            "      INITCAP(sub.position) AS role_title, " +
+            "         WHEN h.depth = 0 THEN '' " +
+            "         ELSE REPEAT('    ', h.depth - 1) || '|-- ' " +
+            "      END || INITCAP(h.fname || ' ' || h.lname) || ' (#' || h.cid || ')' AS tree_coach, " +
+            "      REPLACE(REPLACE(REPLACE(INITCAP(h.position), ' Iii', ' III'), ' Ii', ' II'), ' Iv', ' IV') AS role_title, " +
             "      COALESCE( " +
-            "         INITCAP(sup.fname || ' ' || sup.lname) || ' (' || INITCAP(sup.position) || ')', " +
+            "         INITCAP(sup.fname || ' ' || sup.lname) || ' (' || " +
+            "         REPLACE(REPLACE(REPLACE(INITCAP(sup.position), ' Iii', ' III'), ' Ii', ' II'), ' Iv', ' IV') || ')', " +
             "         '— (Top of Hierarchy)' " +
             "      ) AS supervisor_info, " +
             "      INITCAP(m.fname || ' ' || m.lname) || ' (' || " +
@@ -3705,15 +4029,14 @@ public class EmbeddedSQL {
             "            WHEN LOWER(m.rank) LIKE '%vp%' THEN 'VP Ops' " +
             "            ELSE COALESCE(INITCAP(m.rank), 'Mgr') " +
             "         END || ', #' || m.mid || ')' AS hiring_manager " +
-            "   FROM Coaches sub " +
-            "   LEFT JOIN Coaches sup ON sub.reports_to_cid = sup.cid " +
-            "   JOIN Managers m ON sub.mid = m.mid " +
+            "   FROM Hierarchy h " +
+            "   LEFT JOIN Coaches sup ON h.reports_to_cid = sup.cid " +
+            "   JOIN Managers m ON h.mid = m.mid " +
             ") " +
             "SELECT " +
             "   1 AS section_order, " +
             "   sort_gap AS sort_primary, " +
-            "   mentee_pid AS sort_secondary, " +
-            "   0 AS sort_tertiary, " +
+            "   ARRAY[mentee_pid] AS sort_path, " +
             "   mentee_info AS col1, " +
             "   mentee_exp AS col2, " +
             "   mentor_info AS col3, " +
@@ -3724,15 +4047,14 @@ public class EmbeddedSQL {
             "SELECT " +
             "   2 AS section_order, " +
             "   unit_order AS sort_primary, " +
-            "   tier_order AS sort_secondary, " +
-            "   coach_cid AS sort_tertiary, " +
+            "   sort_path, " +
             "   unit_banner AS col1, " +
             "   tree_coach AS col2, " +
             "   role_title AS col3, " +
             "   supervisor_info AS col4, " +
             "   hiring_manager AS col5 " +
-            "FROM CoachingChain " +
-            "ORDER BY section_order ASC, sort_primary ASC, sort_secondary ASC, sort_tertiary ASC;";
+            "FROM CoachingTree " +
+            "ORDER BY section_order ASC, sort_primary ASC, sort_path ASC;";
 
          List<String[]> mentorshipRows = new ArrayList<>();
          List<String[]> coachingRows = new ArrayList<>();
@@ -3787,42 +4109,63 @@ public class EmbeddedSQL {
                }
             }
 
-            StringBuilder border = new StringBuilder("+");
-            for (int w : colWidths) {
-               for (int j = 0; j < w + 2; j++) border.append("-");
-               border.append("+");
-            }
-            String borderLine = border.toString();
+            int totalWidth = 1;
+            for (int w : colWidths) totalWidth += w + 3;
 
-            System.out.println(borderLine);
-            System.out.print("|");
-            for (int i = 0; i < numCol; i++) {
-               System.out.printf(" %-" + colWidths[i] + "s |", coachHeaders[i]);
-            }
-            System.out.println();
-            System.out.println(borderLine);
-
-            String currentUnit = "";
-            for (String[] r : coachingRows) {
-               String unit = r[0];
-               if (!unit.equals(currentUnit)) {
-                  if (!currentUnit.isEmpty()) {
-                     System.out.println(borderLine);
+            if (totalWidth > MAX_TERMINAL_WIDTH) {
+               String currentUnit = "";
+               for (String[] r : coachingRows) {
+                  String unit = r[0];
+                  if (!unit.equals(currentUnit)) {
+                     currentUnit = unit;
+                     System.out.println("\n================================================================================");
+                     System.out.println(" >> " + unit);
+                     System.out.println("================================================================================");
                   }
-                  currentUnit = unit;
-                  String bannerText = ">> " + unit;
-                  int innerWidth = borderLine.length() - 4;
-                  System.out.printf("| %-" + innerWidth + "s |%n", bannerText);
-                  System.out.println(borderLine);
+                  String coachDisplay = (r[1] == null) ? "NULL" : r[1].trim();
+                  System.out.println("  * " + coachDisplay);
+                  System.out.printf("      %-13s : %s%n", "Role / Title", r[2]);
+                  System.out.printf("      %-13s : %s%n", "Reports To", r[3]);
+                  System.out.printf("      %-13s : %s%n", "Hired By", r[4]);
                }
+            } else {
+               StringBuilder border = new StringBuilder("+");
+               for (int w : colWidths) {
+                  for (int j = 0; j < w + 2; j++) border.append("-");
+                  border.append("+");
+               }
+               String borderLine = border.toString();
+
+               System.out.println(borderLine);
                System.out.print("|");
                for (int i = 0; i < numCol; i++) {
-                  String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
-                  System.out.printf(" %-" + colWidths[i] + "s |", val);
+                  System.out.printf(" %-" + colWidths[i] + "s |", coachHeaders[i]);
                }
                System.out.println();
+               System.out.println(borderLine);
+
+               String currentUnit = "";
+               for (String[] r : coachingRows) {
+                  String unit = r[0];
+                  if (!unit.equals(currentUnit)) {
+                     if (!currentUnit.isEmpty()) {
+                        System.out.println(borderLine);
+                     }
+                     currentUnit = unit;
+                     String bannerText = ">> " + unit;
+                     int innerWidth = borderLine.length() - 4;
+                     System.out.printf("| %-" + innerWidth + "s |%n", bannerText);
+                     System.out.println(borderLine);
+                  }
+                  System.out.print("|");
+                  for (int i = 0; i < numCol; i++) {
+                     String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
+                     System.out.printf(" %-" + colWidths[i] + "s |", val);
+                  }
+                  System.out.println();
+               }
+               System.out.println(borderLine);
             }
-            System.out.println(borderLine);
          }
          System.out.println("Total coach(es) evaluated: " + coachingRows.size());
       }catch(Exception e){
@@ -4207,10 +4550,22 @@ public class EmbeddedSQL {
          );
          System.out.println();
 
-         System.out.println("[3] DETAILED SCOUTING ASSIGNMENTS (GROUPED BY ANALYST)");
+         System.out.println("[3] DETAILED SCOUTING ASSIGNMENTS (GROUPED BY ANALYST — 4 ANALYSTS PER PAGE)");
          if (detailRows.isEmpty()) {
             System.out.println("(No scouting assignments found)");
          } else {
+            // Group detailRows by analyst (preserving SQL order) so we paginate cleanly 4 analysts at a time
+            List<String> analystOrder = new ArrayList<>();
+            List<List<String[]>> analystGroups = new ArrayList<>();
+            for (String[] r : detailRows) {
+               String analystBanner = r[0];
+               if (analystOrder.isEmpty() || !analystOrder.get(analystOrder.size() - 1).equals(analystBanner)) {
+                  analystOrder.add(analystBanner);
+                  analystGroups.add(new ArrayList<>());
+               }
+               analystGroups.get(analystGroups.size() - 1).add(r);
+            }
+
             String[] detailHeaders = new String[] {"Side", "Team", "Player", "Position (Unit)", "Date", "Focus Check"};
             int numCol = detailHeaders.length;
             int[] colWidths = new int[numCol];
@@ -4218,7 +4573,6 @@ public class EmbeddedSQL {
                colWidths[i] = detailHeaders[i].length();
             }
             for (String[] r : detailRows) {
-               // r[0] = Analyst (Focus), r[1..6] = Side, Team, Player, Position (Unit), Date, Focus Check
                for (int i = 0; i < numCol; i++) {
                   String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
                   if (val.length() > colWidths[i]) {
@@ -4227,6 +4581,10 @@ public class EmbeddedSQL {
                }
             }
 
+            int totalWidth = 1;
+            for (int w : colWidths) totalWidth += w + 3;
+            boolean useVerticalLayout = totalWidth > MAX_TERMINAL_WIDTH;
+
             StringBuilder border = new StringBuilder("+");
             for (int w : colWidths) {
                for (int j = 0; j < w + 2; j++) border.append("-");
@@ -4234,34 +4592,90 @@ public class EmbeddedSQL {
             }
             String borderLine = border.toString();
 
-            System.out.println(borderLine);
-            System.out.print("|");
-            for (int i = 0; i < numCol; i++) {
-               System.out.printf(" %-" + colWidths[i] + "s |", detailHeaders[i]);
-            }
-            System.out.println();
-            System.out.println(borderLine);
+            int totalAnalysts = analystOrder.size();
+            final int analystChunkSize = 4;
+            int reportNum = 0;
 
-            String currentAnalyst = "";
-            for (String[] r : detailRows) {
-               String analystBanner = r[0];
-               if (!analystBanner.equals(currentAnalyst)) {
-                  if (!currentAnalyst.isEmpty()) {
-                     System.out.println(borderLine);
+            for (int start = 0; start < totalAnalysts; start += analystChunkSize) {
+               int end = Math.min(start + analystChunkSize, totalAnalysts);
+
+               if (!useVerticalLayout) {
+                  System.out.println(borderLine);
+                  System.out.print("|");
+                  for (int i = 0; i < numCol; i++) {
+                     System.out.printf(" %-" + colWidths[i] + "s |", detailHeaders[i]);
                   }
-                  currentAnalyst = analystBanner;
-                  int innerWidth = borderLine.length() - 4;
-                  System.out.printf("| %-" + innerWidth + "s |%n", ">> ANALYST: " + analystBanner);
+                  System.out.println();
+               }
+
+               for (int aIdx = start; aIdx < end; aIdx++) {
+                  String analystBanner = analystOrder.get(aIdx);
+                  List<String[]> groupRows = analystGroups.get(aIdx);
+                  int analystNum = aIdx + 1;
+
+                  if (useVerticalLayout) {
+                     System.out.println("\n================================================================================");
+                     System.out.println(" >> ANALYST " + analystNum + " of " + totalAnalysts + ": " + analystBanner + " (" + groupRows.size() + " reports)");
+                     System.out.println("================================================================================");
+                     for (String[] r : groupRows) {
+                        reportNum++;
+                        System.out.println("  * Report #" + reportNum + " (" + r[5] + ") — " + r[6]);
+                        System.out.printf("      %-17s : %s (%s)%n", "Player", r[3], r[4]);
+                        System.out.printf("      %-17s : %s (%s)%n", "Team / Side", r[2], r[1]);
+                     }
+                  } else {
+                     System.out.println(borderLine);
+                     int innerWidth = borderLine.length() - 4;
+                     System.out.printf("| %-" + innerWidth + "s |%n", ">> ANALYST " + analystNum + " of " + totalAnalysts + ": " + analystBanner + " (" + groupRows.size() + " reports)");
+                     System.out.println(borderLine);
+                     for (String[] r : groupRows) {
+                        System.out.print("|");
+                        for (int i = 0; i < numCol; i++) {
+                           String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
+                           System.out.printf(" %-" + colWidths[i] + "s |", val);
+                        }
+                        System.out.println();
+                     }
+                  }
+               }
+
+               if (!useVerticalLayout) {
                   System.out.println(borderLine);
                }
-               System.out.print("|");
-               for (int i = 0; i < numCol; i++) {
-                  String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
-                  System.out.printf(" %-" + colWidths[i] + "s |", val);
+
+               if (end < totalAnalysts) {
+                  int nextEnd = Math.min(end + analystChunkSize, totalAnalysts);
+                  System.out.println("\n--- Showing Analysts " + (start + 1) + " to " + end + " of " + totalAnalysts + " ---");
+                  boolean shouldContinue = false;
+                  while (true) {
+                     System.out.print("Enter 1 to continue (Analysts " + (end + 1) + " to " + nextEnd + "), or 0 to go back: ");
+                     try {
+                        String line = in.readLine();
+                        if (line == null) {
+                           shouldContinue = false;
+                           break;
+                        }
+                        int nav = Integer.parseInt(line.trim());
+                        if (nav == 1) {
+                           System.out.println();
+                           shouldContinue = true;
+                           break;
+                        } else if (nav == 0) {
+                           System.out.println("(Returning to Operations submenu...)");
+                           shouldContinue = false;
+                           break;
+                        } else {
+                           System.out.println("Invalid input! Please enter 1 to continue or 0 to go back.");
+                        }
+                     } catch (Exception e) {
+                        System.out.println("Invalid input! Please enter 1 to continue or 0 to go back.");
+                     }
+                  }
+                  if (!shouldContinue) {
+                     break;
+                  }
                }
-               System.out.println();
             }
-            System.out.println(borderLine);
          }
          System.out.println("Total scouting report(s) audited: " + detailRows.size());
       }catch(Exception e){
@@ -4451,41 +4865,61 @@ public class EmbeddedSQL {
                }
             }
 
-            StringBuilder border = new StringBuilder("+");
-            for (int w : colWidths) {
-               for (int j = 0; j < w + 2; j++) border.append("-");
-               border.append("+");
-            }
-            String borderLine = border.toString();
+            int totalWidth = 1;
+            for (int w : colWidths) totalWidth += w + 3;
 
-            System.out.println(borderLine);
-            System.out.print("|");
-            for (int i = 0; i < numCol; i++) {
-               System.out.printf(" %-" + colWidths[i] + "s |", headers[i]);
-            }
-            System.out.println();
-            System.out.println(borderLine);
-
-            String currentTier = "";
-            for (String[] r : flaggedRows) {
-               String tier = r[0];
-               if (!tier.equals(currentTier)) {
-                  if (!currentTier.isEmpty()) {
-                     System.out.println(borderLine);
+            if (totalWidth > MAX_TERMINAL_WIDTH) {
+               String currentTier = "";
+               for (String[] r : flaggedRows) {
+                  String tier = r[0];
+                  if (!tier.equals(currentTier)) {
+                     currentTier = tier;
+                     System.out.println("\n================================================================================");
+                     System.out.println(" >> " + tier);
+                     System.out.println("================================================================================");
                   }
-                  currentTier = tier;
-                  int innerWidth = borderLine.length() - 4;
-                  System.out.printf("| %-" + innerWidth + "s |%n", ">> " + tier);
-                  System.out.println(borderLine);
+                  System.out.println("  * " + r[1] + " (" + r[2] + ") — Health: " + r[3]);
+                  System.out.printf("      %-19s : %s%n", "Practices", r[4]);
+                  System.out.printf("      %-19s : %s%n", "Trainer Evals", r[5]);
+                  System.out.printf("      %-19s : %s%n", "Holdout Trigger(s)", r[6]);
                }
+            } else {
+               StringBuilder border = new StringBuilder("+");
+               for (int w : colWidths) {
+                  for (int j = 0; j < w + 2; j++) border.append("-");
+                  border.append("+");
+               }
+               String borderLine = border.toString();
+
+               System.out.println(borderLine);
                System.out.print("|");
                for (int i = 0; i < numCol; i++) {
-                  String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
-                  System.out.printf(" %-" + colWidths[i] + "s |", val);
+                  System.out.printf(" %-" + colWidths[i] + "s |", headers[i]);
                }
                System.out.println();
+               System.out.println(borderLine);
+
+               String currentTier = "";
+               for (String[] r : flaggedRows) {
+                  String tier = r[0];
+                  if (!tier.equals(currentTier)) {
+                     if (!currentTier.isEmpty()) {
+                        System.out.println(borderLine);
+                     }
+                     currentTier = tier;
+                     int innerWidth = borderLine.length() - 4;
+                     System.out.printf("| %-" + innerWidth + "s |%n", ">> " + tier);
+                     System.out.println(borderLine);
+                  }
+                  System.out.print("|");
+                  for (int i = 0; i < numCol; i++) {
+                     String val = (r[i + 1] == null) ? "NULL" : r[i + 1];
+                     System.out.printf(" %-" + colWidths[i] + "s |", val);
+                  }
+                  System.out.println();
+               }
+               System.out.println(borderLine);
             }
-            System.out.println(borderLine);
          }
       }catch(Exception e){
          System.err.println(e.getMessage());
@@ -4496,14 +4930,15 @@ public class EmbeddedSQL {
    // QUERY 13: ROSTER VALUE & PERFORMANCE RANKING BY UNIT (TOP & BOTTOM TIERS)
    // =========================================================================
 
-   private static void printUnitLeaderboardCardList(String unitTitle, List<String[]> rows) {
+   private static boolean printUnitLeaderboardCardList(String unitTitle, List<String[]> rows, int[] globalDisplayed, int totalAllUnits) {
       System.out.println("--------------------------------------------------------------------------------");
       System.out.println(" " + unitTitle + " (" + rows.size() + " PLAYERS)");
       System.out.println("--------------------------------------------------------------------------------");
       if (rows.isEmpty()) {
          System.out.println("(No records found)\n");
-         return;
+         return true;
       }
+      final int chunkSize = 8;
       for (int i = 0; i < rows.size(); i++) {
          String[] r = rows.get(i);
          System.out.println("================================================================================");
@@ -4518,7 +4953,43 @@ public class EmbeddedSQL {
          System.out.printf("  %-18s : %s%n", "pts_per_million", r[6]);
          System.out.printf("  %-18s : %s%n", "key_stats", r[7]);
          System.out.printf("  %-18s : %s%n%n", "evaluation_tier", r[8]);
+
+         globalDisplayed[0]++;
+         if (globalDisplayed[0] % chunkSize == 0 && globalDisplayed[0] < totalAllUnits) {
+            int nextStart = globalDisplayed[0] + 1;
+            int nextEnd = Math.min(globalDisplayed[0] + chunkSize, totalAllUnits);
+            System.out.println("--- Showing Records " + (globalDisplayed[0] - chunkSize + 1) + " to " + globalDisplayed[0] + " of " + totalAllUnits + " ---");
+            boolean shouldContinue = false;
+            while (true) {
+               System.out.print("Enter 1 to continue (Records " + nextStart + " to " + nextEnd + "), or 0 to stop: ");
+               try {
+                  String line = in.readLine();
+                  if (line == null) {
+                     shouldContinue = false;
+                     break;
+                  }
+                  int nav = Integer.parseInt(line.trim());
+                  if (nav == 1) {
+                     System.out.println();
+                     shouldContinue = true;
+                     break;
+                  } else if (nav == 0) {
+                     System.out.println("(Stopped displaying remaining records)");
+                     shouldContinue = false;
+                     break;
+                  } else {
+                     System.out.println("Invalid input! Please enter 1 to continue or 0 to stop.");
+                  }
+               } catch (Exception e) {
+                  System.out.println("Invalid input! Please enter 1 to continue or 0 to stop.");
+               }
+            }
+            if (!shouldContinue) {
+               return false;
+            }
+         }
       }
+      return true;
    }
 
    public static void Query13(EmbeddedSQL esql){
@@ -4701,11 +5172,13 @@ public class EmbeddedSQL {
          );
          System.out.println();
 
-         printUnitLeaderboardCardList("[2A] OFFENSE LEADERBOARD & CAP EFFICIENCY RANKING", offRows);
-         printUnitLeaderboardCardList("[2B] DEFENSE LEADERBOARD & CAP EFFICIENCY RANKING", defRows);
-         printUnitLeaderboardCardList("[2C] SPECIAL TEAMS LEADERBOARD & CAP EFFICIENCY RANKING", stRows);
-
          int totalEvaluations = offRows.size() + defRows.size() + stRows.size();
+         int[] globalDisplayed = new int[] { 0 };
+         if (printUnitLeaderboardCardList("[2A] OFFENSE LEADERBOARD & CAP EFFICIENCY RANKING", offRows, globalDisplayed, totalEvaluations)) {
+            if (printUnitLeaderboardCardList("[2B] DEFENSE LEADERBOARD & CAP EFFICIENCY RANKING", defRows, globalDisplayed, totalEvaluations)) {
+               printUnitLeaderboardCardList("[2C] SPECIAL TEAMS LEADERBOARD & CAP EFFICIENCY RANKING", stRows, globalDisplayed, totalEvaluations);
+            }
+         }
          System.out.println("Total unit stat evaluations: " + totalEvaluations +
                             " (Offense: " + offRows.size() + ", Defense: " + defRows.size() + ", Special Teams: " + stRows.size() + ")");
       }catch(Exception e){

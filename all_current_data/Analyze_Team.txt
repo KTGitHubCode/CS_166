@@ -1,3 +1,675 @@
 401|1001|76.5% completion rate against Cover-2; hold ball 0.2s less on 3rd-and-long.|2026-11-09
 402|1028|21% pass-rush win rate from wide-9 alignment.|2026-11-09
 403|1004|Averaging 4.1 yards after contact on zone runs.|2026-11-09
+439|1012|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-05
+426|1056|4.4 yards after contact on inside zone concepts over last 4 games.|2026-08-05
+416|1064|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-05
+431|1050|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-05
+437|1020|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-05
+415|1042|88% tackle efficiency in open-field screen coverage.|2026-08-05
+424|1059|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-05
+417|1024|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-05
+422|1065|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-05
+436|1042|88% tackle efficiency in open-field screen coverage.|2026-08-05
+419|1064|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-05
+435|1045|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-05
+401|1029|88% tackle efficiency in open-field screen coverage.|2026-08-05
+432|1073|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-05
+412|1039|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-05
+413|1035|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-05
+436|1076|88% tackle efficiency in open-field screen coverage.|2026-08-08
+425|1028|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-08
+428|1063|88% tackle efficiency in open-field screen coverage.|2026-08-08
+434|1006|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-08
+431|1049|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-08
+427|1048|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-08
+413|1038|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-08
+402|1029|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-08
+421|1013|88% tackle efficiency in open-field screen coverage.|2026-08-08
+429|1035|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-08
+435|1015|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-08
+426|1036|88% tackle efficiency in open-field screen coverage.|2026-08-08
+422|1018|4.4 yards after contact on inside zone concepts over last 4 games.|2026-08-08
+406|1056|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-08
+414|1028|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-08
+433|1039|88% tackle efficiency in open-field screen coverage.|2026-08-08
+414|1005|88% tackle efficiency in open-field screen coverage.|2026-08-11
+418|1031|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-11
+419|1065|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-11
+404|1007|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-11
+405|1015|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-11
+407|1002|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-11
+426|1008|88% tackle efficiency in open-field screen coverage.|2026-08-11
+421|1073|88% tackle efficiency in open-field screen coverage.|2026-08-11
+423|1023|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-11
+437|1064|88% tackle efficiency in open-field screen coverage.|2026-08-11
+422|1074|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-11
+416|1029|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-11
+420|1074|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-11
+415|1031|4.4 yards after contact on inside zone concepts over last 4 games.|2026-08-11
+428|1001|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-11
+413|1036|4.4 yards after contact on inside zone concepts over last 4 games.|2026-08-11
+414|1009|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-14
+416|1001|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-14
+428|1022|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-14
+433|1038|88% tackle efficiency in open-field screen coverage.|2026-08-14
+403|1009|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-14
+418|1003|4.4 yards after contact on inside zone concepts over last 4 games.|2026-08-14
+430|1008|88% tackle efficiency in open-field screen coverage.|2026-08-14
+415|1016|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-14
+413|1050|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-14
+410|1018|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-14
+420|1018|4.4 yards after contact on inside zone concepts over last 4 games.|2026-08-14
+437|1016|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-14
+406|1051|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-14
+405|1069|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-14
+411|1066|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-14
+404|1024|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-14
+401|1072|88% tackle efficiency in open-field screen coverage.|2026-08-17
+431|1027|88% tackle efficiency in open-field screen coverage.|2026-08-17
+426|1068|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-17
+409|1026|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-17
+408|1054|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-17
+425|1074|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-17
+422|1044|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-17
+433|1071|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-17
+420|1030|4.4 yards after contact on inside zone concepts over last 4 games.|2026-08-17
+419|1003|4.4 yards after contact on inside zone concepts over last 4 games.|2026-08-17
+403|1033|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-17
+427|1031|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-17
+411|1016|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-17
+435|1050|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-17
+405|1076|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-17
+406|1005|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-17
+413|1035|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-20
+430|1047|4.4 yards after contact on inside zone concepts over last 4 games.|2026-08-20
+426|1008|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-20
+425|1008|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-20
+420|1037|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-20
+421|1022|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-20
+423|1078|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-20
+409|1059|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-20
+434|1012|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-20
+437|1053|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-20
+438|1013|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-20
+402|1038|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-20
+436|1010|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-20
+414|1021|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-20
+415|1049|88% tackle efficiency in open-field screen coverage.|2026-08-20
+407|1023|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-20
+403|1035|88% tackle efficiency in open-field screen coverage.|2026-08-23
+420|1041|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-23
+417|1066|88% tackle efficiency in open-field screen coverage.|2026-08-23
+421|1014|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-23
+431|1023|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-23
+436|1043|4.4 yards after contact on inside zone concepts over last 4 games.|2026-08-23
+430|1025|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-23
+440|1050|88% tackle efficiency in open-field screen coverage.|2026-08-23
+416|1021|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-23
+415|1012|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-23
+406|1050|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-23
+433|1036|88% tackle efficiency in open-field screen coverage.|2026-08-23
+423|1056|88% tackle efficiency in open-field screen coverage.|2026-08-23
+414|1040|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-23
+432|1028|4.4 yards after contact on inside zone concepts over last 4 games.|2026-08-23
+413|1024|88% tackle efficiency in open-field screen coverage.|2026-08-23
+420|1064|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-26
+417|1060|4.4 yards after contact on inside zone concepts over last 4 games.|2026-08-26
+406|1039|4.4 yards after contact on inside zone concepts over last 4 games.|2026-08-26
+405|1072|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-26
+411|1002|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-26
+439|1078|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-26
+403|1036|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-26
+416|1010|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-26
+422|1067|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-26
+418|1046|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-26
+407|1019|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-26
+429|1051|4.4 yards after contact on inside zone concepts over last 4 games.|2026-08-26
+435|1043|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-26
+414|1041|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-26
+425|1009|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-26
+431|1060|4.4 yards after contact on inside zone concepts over last 4 games.|2026-08-26
+425|1027|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-29
+403|1049|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-29
+409|1037|88% tackle efficiency in open-field screen coverage.|2026-08-29
+419|1068|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-29
+410|1054|4.4 yards after contact on inside zone concepts over last 4 games.|2026-08-29
+438|1048|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-29
+418|1064|88% tackle efficiency in open-field screen coverage.|2026-08-29
+420|1034|88% tackle efficiency in open-field screen coverage.|2026-08-29
+411|1006|88% tackle efficiency in open-field screen coverage.|2026-08-29
+402|1015|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-08-29
+432|1022|4.4 yards after contact on inside zone concepts over last 4 games.|2026-08-29
+401|1007|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-08-29
+429|1058|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-08-29
+435|1050|88% tackle efficiency in open-field screen coverage.|2026-08-29
+404|1067|4.4 yards after contact on inside zone concepts over last 4 games.|2026-08-29
+421|1051|88% tackle efficiency in open-field screen coverage.|2026-08-29
+421|1005|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-01
+438|1025|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-01
+402|1061|88% tackle efficiency in open-field screen coverage.|2026-09-01
+432|1022|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-01
+436|1036|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-01
+406|1052|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-01
+417|1017|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-01
+408|1032|88% tackle efficiency in open-field screen coverage.|2026-09-01
+416|1037|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-01
+426|1004|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-01
+434|1065|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-01
+412|1065|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-01
+419|1058|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-01
+435|1073|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-01
+413|1047|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-01
+424|1052|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-01
+414|1036|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-04
+422|1010|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-04
+405|1060|88% tackle efficiency in open-field screen coverage.|2026-09-04
+417|1053|88% tackle efficiency in open-field screen coverage.|2026-09-04
+439|1075|88% tackle efficiency in open-field screen coverage.|2026-09-04
+418|1075|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-04
+428|1019|88% tackle efficiency in open-field screen coverage.|2026-09-04
+424|1036|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-04
+416|1017|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-04
+401|1048|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-04
+435|1075|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-04
+403|1035|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-04
+432|1017|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-04
+437|1034|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-04
+412|1059|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-04
+431|1033|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-04
+425|1062|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-07
+436|1002|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-07
+418|1043|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-07
+426|1018|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-07
+424|1063|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-07
+415|1058|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-07
+406|1068|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-07
+404|1064|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-07
+437|1007|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-07
+431|1051|88% tackle efficiency in open-field screen coverage.|2026-09-07
+420|1078|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-07
+430|1067|88% tackle efficiency in open-field screen coverage.|2026-09-07
+432|1078|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-07
+421|1070|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-07
+401|1006|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-07
+440|1048|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-07
+432|1041|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-10
+407|1014|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-10
+434|1036|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-10
+437|1025|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-10
+439|1078|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-10
+429|1030|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-10
+406|1026|88% tackle efficiency in open-field screen coverage.|2026-09-10
+417|1039|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-10
+431|1065|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-10
+410|1022|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-10
+403|1023|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-10
+402|1068|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-10
+419|1013|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-10
+440|1063|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-10
+430|1050|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-10
+423|1039|88% tackle efficiency in open-field screen coverage.|2026-09-10
+412|1024|88% tackle efficiency in open-field screen coverage.|2026-09-13
+422|1039|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-13
+429|1076|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-13
+430|1052|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-13
+413|1035|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-13
+404|1033|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-13
+417|1070|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-13
+405|1002|88% tackle efficiency in open-field screen coverage.|2026-09-13
+434|1039|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-13
+440|1043|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-13
+401|1015|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-13
+423|1042|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-13
+409|1028|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-13
+410|1077|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-13
+418|1012|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-13
+436|1062|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-13
+403|1025|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-16
+413|1009|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-16
+435|1037|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-16
+438|1047|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-16
+405|1042|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-16
+412|1044|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-16
+427|1049|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-16
+423|1019|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-16
+422|1013|88% tackle efficiency in open-field screen coverage.|2026-09-16
+421|1048|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-16
+430|1011|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-16
+401|1008|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-16
+407|1002|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-16
+404|1078|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-16
+414|1027|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-16
+429|1026|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-16
+434|1067|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-19
+405|1018|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-19
+421|1001|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-19
+438|1034|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-19
+406|1053|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-19
+418|1062|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-19
+403|1064|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-19
+439|1026|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-19
+411|1059|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-19
+430|1068|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-19
+407|1068|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-19
+409|1041|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-19
+415|1020|88% tackle efficiency in open-field screen coverage.|2026-09-19
+425|1071|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-19
+426|1014|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-19
+423|1016|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-19
+431|1056|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-22
+402|1074|88% tackle efficiency in open-field screen coverage.|2026-09-22
+413|1066|88% tackle efficiency in open-field screen coverage.|2026-09-22
+433|1037|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-22
+404|1024|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-22
+410|1046|88% tackle efficiency in open-field screen coverage.|2026-09-22
+401|1028|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-22
+411|1026|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-22
+412|1063|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-22
+418|1051|88% tackle efficiency in open-field screen coverage.|2026-09-22
+440|1075|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-22
+406|1004|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-22
+425|1003|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-22
+421|1061|88% tackle efficiency in open-field screen coverage.|2026-09-22
+439|1051|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-22
+426|1037|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-22
+407|1037|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-25
+404|1074|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-25
+424|1035|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-25
+438|1014|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-25
+429|1072|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-25
+418|1043|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-25
+437|1005|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-25
+431|1066|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-25
+403|1050|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-25
+423|1025|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-25
+425|1005|88% tackle efficiency in open-field screen coverage.|2026-09-25
+417|1074|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-25
+411|1029|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-25
+421|1024|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-25
+433|1069|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-25
+435|1029|88% tackle efficiency in open-field screen coverage.|2026-09-25
+427|1056|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-28
+408|1036|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-28
+429|1058|88% tackle efficiency in open-field screen coverage.|2026-09-28
+439|1057|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-28
+420|1052|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-28
+421|1034|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-28
+418|1076|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-09-28
+434|1049|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-28
+422|1009|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-28
+413|1028|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-28
+415|1013|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-28
+402|1019|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-28
+435|1046|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-09-28
+414|1067|4.4 yards after contact on inside zone concepts over last 4 games.|2026-09-28
+438|1006|88% tackle efficiency in open-field screen coverage.|2026-09-28
+430|1017|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-09-28
+421|1011|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-01
+437|1046|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-01
+404|1001|88% tackle efficiency in open-field screen coverage.|2026-10-01
+413|1020|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-01
+410|1060|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-01
+427|1029|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-01
+407|1009|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-01
+406|1044|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-01
+416|1013|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-01
+408|1044|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-01
+405|1067|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-01
+417|1035|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-01
+440|1075|88% tackle efficiency in open-field screen coverage.|2026-10-01
+422|1039|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-01
+425|1026|88% tackle efficiency in open-field screen coverage.|2026-10-01
+428|1077|88% tackle efficiency in open-field screen coverage.|2026-10-01
+438|1005|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-04
+436|1018|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-04
+404|1021|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-04
+405|1059|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-04
+435|1076|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-04
+434|1010|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-04
+430|1069|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-04
+416|1070|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-04
+439|1032|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-04
+418|1035|88% tackle efficiency in open-field screen coverage.|2026-10-04
+432|1026|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-04
+424|1019|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-04
+403|1035|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-04
+406|1049|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-04
+427|1058|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-04
+429|1041|88% tackle efficiency in open-field screen coverage.|2026-10-04
+408|1010|88% tackle efficiency in open-field screen coverage.|2026-10-07
+434|1003|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-07
+424|1067|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-07
+437|1067|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-07
+412|1044|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-07
+410|1036|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-07
+404|1059|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-07
+421|1060|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-07
+429|1010|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-07
+402|1029|88% tackle efficiency in open-field screen coverage.|2026-10-07
+440|1021|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-07
+415|1051|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-07
+439|1028|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-07
+427|1012|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-07
+438|1001|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-07
+430|1004|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-07
+431|1038|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-10
+432|1003|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-10
+429|1018|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-10
+427|1075|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-10
+433|1038|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-10
+439|1038|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-10
+418|1006|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-10
+419|1028|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-10
+420|1063|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-10
+415|1001|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-10
+401|1044|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-10
+405|1066|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-10
+417|1036|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-10
+414|1040|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-10
+440|1015|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-10
+422|1059|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-10
+416|1066|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-13
+420|1012|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-13
+422|1050|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-13
+428|1017|88% tackle efficiency in open-field screen coverage.|2026-10-13
+409|1024|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-13
+436|1055|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-13
+431|1044|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-13
+425|1005|88% tackle efficiency in open-field screen coverage.|2026-10-13
+403|1005|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-13
+433|1002|88% tackle efficiency in open-field screen coverage.|2026-10-13
+434|1028|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-13
+430|1058|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-13
+432|1016|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-13
+417|1057|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-13
+437|1034|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-13
+419|1028|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-13
+411|1068|88% tackle efficiency in open-field screen coverage.|2026-10-16
+428|1073|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-16
+405|1021|88% tackle efficiency in open-field screen coverage.|2026-10-16
+440|1058|88% tackle efficiency in open-field screen coverage.|2026-10-16
+408|1003|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-16
+420|1012|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-16
+430|1061|88% tackle efficiency in open-field screen coverage.|2026-10-16
+412|1049|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-16
+427|1038|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-16
+424|1072|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-16
+413|1023|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-16
+426|1003|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-16
+437|1053|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-16
+422|1015|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-16
+403|1067|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-16
+407|1063|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-16
+416|1017|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-19
+421|1026|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-19
+412|1071|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-19
+424|1028|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-19
+402|1028|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-19
+408|1070|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-19
+438|1058|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-19
+415|1019|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-19
+436|1011|88% tackle efficiency in open-field screen coverage.|2026-10-19
+413|1073|88% tackle efficiency in open-field screen coverage.|2026-10-19
+431|1028|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-19
+406|1065|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-19
+405|1032|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-19
+433|1043|88% tackle efficiency in open-field screen coverage.|2026-10-19
+430|1018|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-19
+414|1057|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-19
+434|1001|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-22
+417|1061|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-22
+440|1053|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-22
+407|1054|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-22
+411|1040|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-22
+438|1007|88% tackle efficiency in open-field screen coverage.|2026-10-22
+439|1060|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-22
+408|1045|88% tackle efficiency in open-field screen coverage.|2026-10-22
+429|1076|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-22
+425|1018|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-22
+406|1001|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-22
+413|1044|88% tackle efficiency in open-field screen coverage.|2026-10-22
+410|1006|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-22
+402|1005|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-22
+436|1008|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-22
+424|1068|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-22
+431|1049|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-25
+404|1033|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-25
+417|1019|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-25
+425|1032|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-25
+420|1033|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-25
+433|1004|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-25
+438|1013|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-25
+432|1056|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-25
+403|1052|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-25
+414|1060|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-25
+405|1059|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-25
+422|1035|88% tackle efficiency in open-field screen coverage.|2026-10-25
+436|1064|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-25
+402|1006|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-25
+419|1031|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-25
+413|1069|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-25
+422|1052|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-28
+438|1035|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-28
+440|1070|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-28
+406|1044|88% tackle efficiency in open-field screen coverage.|2026-10-28
+416|1045|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-28
+408|1054|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-28
+411|1009|88% tackle efficiency in open-field screen coverage.|2026-10-28
+407|1022|88% tackle efficiency in open-field screen coverage.|2026-10-28
+425|1069|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-28
+421|1073|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-28
+413|1002|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-28
+412|1016|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-28
+433|1066|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-28
+432|1058|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-28
+403|1016|88% tackle efficiency in open-field screen coverage.|2026-10-28
+430|1058|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-28
+433|1071|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-31
+429|1067|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-31
+437|1017|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-10-31
+416|1050|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-31
+421|1058|88% tackle efficiency in open-field screen coverage.|2026-10-31
+427|1054|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-31
+409|1065|88% tackle efficiency in open-field screen coverage.|2026-10-31
+426|1063|88% tackle efficiency in open-field screen coverage.|2026-10-31
+406|1017|4.4 yards after contact on inside zone concepts over last 4 games.|2026-10-31
+405|1046|88% tackle efficiency in open-field screen coverage.|2026-10-31
+430|1019|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-31
+428|1075|88% tackle efficiency in open-field screen coverage.|2026-10-31
+436|1060|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-31
+434|1047|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-31
+402|1029|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-10-31
+432|1048|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-10-31
+408|1069|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-03
+404|1046|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-03
+419|1002|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-03
+421|1040|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-03
+417|1046|88% tackle efficiency in open-field screen coverage.|2026-11-03
+435|1077|88% tackle efficiency in open-field screen coverage.|2026-11-03
+422|1029|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-03
+405|1026|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-03
+413|1048|88% tackle efficiency in open-field screen coverage.|2026-11-03
+418|1029|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-03
+403|1059|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-03
+420|1050|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-03
+407|1032|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-03
+439|1038|88% tackle efficiency in open-field screen coverage.|2026-11-03
+414|1073|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-03
+416|1006|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-03
+414|1006|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-06
+421|1002|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-06
+402|1054|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-06
+428|1067|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-06
+436|1003|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-06
+408|1039|88% tackle efficiency in open-field screen coverage.|2026-11-06
+410|1077|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-06
+417|1063|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-06
+434|1012|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-06
+439|1078|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-06
+425|1029|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-06
+424|1003|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-06
+403|1056|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-06
+431|1078|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-06
+423|1048|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-06
+435|1036|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-06
+434|1035|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-09
+407|1035|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-09
+402|1076|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-09
+425|1002|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-09
+409|1035|88% tackle efficiency in open-field screen coverage.|2026-11-09
+417|1072|88% tackle efficiency in open-field screen coverage.|2026-11-09
+401|1032|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-09
+435|1031|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-09
+429|1007|88% tackle efficiency in open-field screen coverage.|2026-11-09
+436|1068|88% tackle efficiency in open-field screen coverage.|2026-11-09
+416|1054|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-09
+431|1073|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-09
+424|1038|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-09
+421|1051|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-09
+437|1075|88% tackle efficiency in open-field screen coverage.|2026-11-09
+423|1023|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-09
+407|1070|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-12
+405|1070|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-12
+423|1017|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-12
+422|1028|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-12
+402|1033|88% tackle efficiency in open-field screen coverage.|2026-11-12
+425|1002|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-12
+421|1068|88% tackle efficiency in open-field screen coverage.|2026-11-12
+432|1063|88% tackle efficiency in open-field screen coverage.|2026-11-12
+430|1057|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-12
+406|1060|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-12
+439|1076|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-12
+431|1069|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-12
+403|1034|88% tackle efficiency in open-field screen coverage.|2026-11-12
+413|1060|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-12
+428|1013|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-12
+440|1011|88% tackle efficiency in open-field screen coverage.|2026-11-12
+404|1024|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-15
+435|1066|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-15
+432|1024|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-15
+429|1011|88% tackle efficiency in open-field screen coverage.|2026-11-15
+440|1039|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-15
+421|1074|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-15
+414|1045|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-15
+410|1027|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-15
+417|1008|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-15
+412|1036|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-15
+419|1033|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-15
+436|1076|88% tackle efficiency in open-field screen coverage.|2026-11-15
+403|1005|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-15
+406|1065|88% tackle efficiency in open-field screen coverage.|2026-11-15
+434|1066|88% tackle efficiency in open-field screen coverage.|2026-11-15
+405|1060|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-15
+439|1020|88% tackle efficiency in open-field screen coverage.|2026-11-18
+417|1003|88% tackle efficiency in open-field screen coverage.|2026-11-18
+422|1016|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-18
+413|1027|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-18
+434|1057|88% tackle efficiency in open-field screen coverage.|2026-11-18
+406|1025|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-18
+408|1016|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-18
+437|1044|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-18
+432|1063|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-18
+412|1073|88% tackle efficiency in open-field screen coverage.|2026-11-18
+416|1012|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-18
+428|1042|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-18
+418|1003|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-18
+424|1062|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-18
+419|1061|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-18
+420|1002|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-18
+436|1074|88% tackle efficiency in open-field screen coverage.|2026-11-21
+422|1029|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-21
+426|1010|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-21
+406|1014|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-21
+431|1062|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-21
+412|1060|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-21
+402|1030|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-21
+417|1072|88% tackle efficiency in open-field screen coverage.|2026-11-21
+438|1029|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-21
+419|1066|88% tackle efficiency in open-field screen coverage.|2026-11-21
+425|1030|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-21
+407|1062|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-21
+415|1007|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-21
+420|1062|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-21
+424|1075|88% tackle efficiency in open-field screen coverage.|2026-11-21
+421|1076|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-21
+404|1027|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-24
+430|1067|88% tackle efficiency in open-field screen coverage.|2026-11-24
+438|1042|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-24
+417|1035|88% tackle efficiency in open-field screen coverage.|2026-11-24
+427|1005|88% tackle efficiency in open-field screen coverage.|2026-11-24
+423|1047|88% tackle efficiency in open-field screen coverage.|2026-11-24
+435|1056|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-24
+424|1018|88% tackle efficiency in open-field screen coverage.|2026-11-24
+428|1051|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-24
+432|1076|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-24
+413|1070|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-24
+415|1035|88% tackle efficiency in open-field screen coverage.|2026-11-24
+419|1062|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-24
+433|1022|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-24
+420|1018|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-24
+402|1018|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-24
+415|1027|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-27
+431|1002|88% tackle efficiency in open-field screen coverage.|2026-11-27
+434|1005|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-27
+428|1024|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-27
+429|1035|88% tackle efficiency in open-field screen coverage.|2026-11-27
+408|1050|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-27
+432|1035|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-27
+419|1068|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-27
+421|1024|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-27
+437|1074|88% tackle efficiency in open-field screen coverage.|2026-11-27
+414|1040|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-27
+409|1040|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-27
+416|1071|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-27
+425|1007|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-27
+401|1030|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-27
+411|1017|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-27
+412|1050|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-30
+403|1047|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-30
+411|1017|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-30
+416|1030|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-30
+435|1058|88% tackle efficiency in open-field screen coverage.|2026-11-30
+401|1052|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-30
+418|1015|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-30
+409|1073|88% tackle efficiency in open-field screen coverage.|2026-11-30
+404|1004|88% tackle efficiency in open-field screen coverage.|2026-11-30
+434|1061|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-11-30
+405|1033|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-11-30
+420|1043|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-30
+417|1055|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-11-30
+413|1005|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-30
+419|1017|88% tackle efficiency in open-field screen coverage.|2026-11-30
+431|1052|4.4 yards after contact on inside zone concepts over last 4 games.|2026-11-30
+411|1046|88% tackle efficiency in open-field screen coverage.|2026-12-03
+427|1072|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-12-03
+417|1007|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-12-03
+405|1038|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-12-03
+432|1043|88% tackle efficiency in open-field screen coverage.|2026-12-03
+415|1019|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-12-03
+420|1004|4.4 yards after contact on inside zone concepts over last 4 games.|2026-12-03
+429|1037|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-12-03
+430|1063|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-12-03
+414|1006|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-12-03
+402|1029|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-12-03
+437|1006|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-12-03
+433|1015|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-12-03
+413|1034|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-12-03
+426|1046|88% tackle efficiency in open-field screen coverage.|2026-12-03
+419|1070|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-12-03
+429|1037|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-12-06
+440|1004|88% tackle efficiency in open-field screen coverage.|2026-12-06
+421|1037|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-12-06
+426|1064|88% tackle efficiency in open-field screen coverage.|2026-12-06
+422|1042|88% tackle efficiency in open-field screen coverage.|2026-12-06
+403|1059|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-12-06
+402|1037|allowed zero pressures across 38 pass-blocking snaps in week 8.|2026-12-06
+406|1037|74.2% completion rate on intermediate crossers; release time 2.38s.|2026-12-06
+439|1069|88% tackle efficiency in open-field screen coverage.|2026-12-06
+435|1002|4.4 yards after contact on inside zone concepts over last 4 games.|2026-12-06
+424|1066|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-12-06
+411|1025|4.4 yards after contact on inside zone concepts over last 4 games.|2026-12-06
+418|1039|4.4 yards after contact on inside zone concepts over last 4 games.|2026-12-06
+438|1032|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-12-06
+430|1042|88% tackle efficiency in open-field screen coverage.|2026-12-06
+425|1078|19.5% pass-rush win rate from wide-9 alignment on 3rd down.|2026-12-06

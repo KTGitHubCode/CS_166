@@ -6,3 +6,909 @@
 501|1042|Medial meniscus repair (IR)|60|2026-10-15
 502|1014|Mild oblique soreness|4|2026-11-24
 503|1020|Cervical neck stiffness|5|2026-11-24
+501|1071|torn labrum (season-ending ir)|180|2026-10-01
+502|1072|achilles tendon rupture (ir)|240|2026-10-04
+503|1073|fractured fibula (ir)|90|2026-10-07
+504|1074|grade 3 mcl tear (ir)|75|2026-10-10
+505|1075|torn pectoral muscle (ir)|150|2026-10-13
+506|1076|lisfranc midfoot sprain (ir)|110|2026-10-16
+507|1077|patellar tendon tear (ir)|210|2026-10-19
+508|1078|ulnar collateral ligament tear (ir)|120|2026-10-22
+508|1071|fractured fibula (ir)|90|2026-07-15
+513|1038|hip flexor mobility evaluation|3|2026-07-15
+512|1038|post-game contusion & soreness check|2|2026-07-15
+524|1013|routine pre-game orthopedic clearance|0|2026-07-15
+539|1014|hip flexor mobility evaluation|3|2026-07-15
+523|1029|hip flexor mobility evaluation|3|2026-07-15
+536|1008|post-game contusion & soreness check|2|2026-07-15
+511|1010|routine pre-game orthopedic clearance|0|2026-07-15
+510|1059|hip flexor mobility evaluation|3|2026-07-15
+509|1038|routine pre-game orthopedic clearance|0|2026-07-15
+521|1052|routine pre-game orthopedic clearance|0|2026-07-15
+534|1015|mild calf tightness|3|2026-07-15
+519|1074|ulnar collateral ligament tear (ir)|120|2026-07-15
+535|1041|mild calf tightness|3|2026-07-15
+533|1069|concussion baseline & cognitive screening|0|2026-07-15
+505|1009|routine pre-game orthopedic clearance|0|2026-07-15
+501|1031|concussion baseline & cognitive screening|0|2026-07-15
+504|1078|torn pectoral muscle (ir)|150|2026-07-15
+534|1005|hip flexor mobility evaluation|3|2026-07-18
+509|1064|routine pre-game orthopedic clearance|0|2026-07-18
+528|1007|patellar tendon tear (ir)|210|2026-07-18
+532|1073|torn pectoral muscle (ir)|150|2026-07-18
+503|1022|mild calf tightness|3|2026-07-18
+538|1065|concussion baseline & cognitive screening|0|2026-07-18
+504|1002|post-game contusion & soreness check|2|2026-07-18
+539|1014|routine pre-game orthopedic clearance|0|2026-07-18
+533|1071|achilles tendon rupture (ir)|240|2026-07-18
+516|1078|achilles tendon rupture (ir)|240|2026-07-18
+536|1013|routine pre-game orthopedic clearance|0|2026-07-18
+514|1076|fractured fibula (ir)|90|2026-07-18
+525|1078|fractured fibula (ir)|90|2026-07-18
+513|1032|mild shoulder ac joint inflammation|4|2026-07-18
+520|1043|mild shoulder ac joint inflammation|4|2026-07-18
+507|1010|mild shoulder ac joint inflammation|4|2026-07-18
+518|1075|ulnar collateral ligament tear (ir)|120|2026-07-18
+501|1078|torn pectoral muscle (ir)|150|2026-07-18
+511|1037|concussion baseline & cognitive screening|0|2026-07-21
+509|1044|hip flexor mobility evaluation|3|2026-07-21
+534|1059|hip flexor mobility evaluation|3|2026-07-21
+513|1023|mild shoulder ac joint inflammation|4|2026-07-21
+527|1071|achilles tendon rupture (ir)|240|2026-07-21
+516|1050|mild calf tightness|3|2026-07-21
+536|1011|mild calf tightness|3|2026-07-21
+535|1030|hip flexor mobility evaluation|3|2026-07-21
+508|1033|routine pre-game orthopedic clearance|0|2026-07-21
+515|1009|mild calf tightness|3|2026-07-21
+501|1040|concussion baseline & cognitive screening|0|2026-07-21
+520|1008|routine pre-game orthopedic clearance|0|2026-07-21
+539|1021|mild calf tightness|3|2026-07-21
+517|1051|concussion baseline & cognitive screening|0|2026-07-21
+502|1011|mild calf tightness|3|2026-07-21
+529|1075|achilles tendon rupture (ir)|240|2026-07-21
+531|1043|routine pre-game orthopedic clearance|0|2026-07-21
+538|1021|mild calf tightness|3|2026-07-21
+511|1002|hip flexor mobility evaluation|3|2026-07-24
+525|1016|hip flexor mobility evaluation|3|2026-07-24
+535|1067|hip flexor mobility evaluation|3|2026-07-24
+517|1051|post-game contusion & soreness check|2|2026-07-24
+519|1006|hip flexor mobility evaluation|3|2026-07-24
+537|1072|torn labrum (season-ending ir)|180|2026-07-24
+526|1008|mild calf tightness|3|2026-07-24
+534|1043|post-game contusion & soreness check|2|2026-07-24
+532|1055|mild calf tightness|3|2026-07-24
+520|1016|routine pre-game orthopedic clearance|0|2026-07-24
+536|1052|routine pre-game orthopedic clearance|0|2026-07-24
+501|1008|mild calf tightness|3|2026-07-24
+518|1032|routine pre-game orthopedic clearance|0|2026-07-24
+527|1054|mild shoulder ac joint inflammation|4|2026-07-24
+504|1076|fractured fibula (ir)|90|2026-07-24
+507|1036|ulnar collateral ligament tear (ir)|120|2026-07-24
+524|1065|concussion baseline & cognitive screening|0|2026-07-24
+522|1020|post-game contusion & soreness check|2|2026-07-24
+539|1018|routine pre-game orthopedic clearance|0|2026-07-27
+520|1072|torn pectoral muscle (ir)|150|2026-07-27
+535|1023|mild calf tightness|3|2026-07-27
+507|1012|routine pre-game orthopedic clearance|0|2026-07-27
+514|1034|mild shoulder ac joint inflammation|4|2026-07-27
+503|1039|routine pre-game orthopedic clearance|0|2026-07-27
+501|1063|concussion baseline & cognitive screening|0|2026-07-27
+536|1024|post-game contusion & soreness check|2|2026-07-27
+515|1057|mild calf tightness|3|2026-07-27
+509|1066|post-game contusion & soreness check|2|2026-07-27
+528|1035|grade 3 mcl tear (ir)|75|2026-07-27
+504|1046|mild shoulder ac joint inflammation|4|2026-07-27
+532|1004|post-game contusion & soreness check|2|2026-07-27
+534|1022|mild shoulder ac joint inflammation|4|2026-07-27
+522|1011|hip flexor mobility evaluation|3|2026-07-27
+526|1033|post-game contusion & soreness check|2|2026-07-27
+527|1077|patellar tendon tear (ir)|210|2026-07-27
+540|1059|post-game contusion & soreness check|2|2026-07-27
+530|1031|mild shoulder ac joint inflammation|4|2026-07-30
+540|1062|routine pre-game orthopedic clearance|0|2026-07-30
+529|1057|routine pre-game orthopedic clearance|0|2026-07-30
+517|1058|mild calf tightness|3|2026-07-30
+537|1069|post-game contusion & soreness check|2|2026-07-30
+513|1065|post-game contusion & soreness check|2|2026-07-30
+512|1058|mild shoulder ac joint inflammation|4|2026-07-30
+511|1001|routine pre-game orthopedic clearance|0|2026-07-30
+524|1068|mild shoulder ac joint inflammation|4|2026-07-30
+516|1068|routine pre-game orthopedic clearance|0|2026-07-30
+514|1075|achilles tendon rupture (ir)|240|2026-07-30
+519|1030|mild calf tightness|3|2026-07-30
+535|1053|routine pre-game orthopedic clearance|0|2026-07-30
+504|1034|routine pre-game orthopedic clearance|0|2026-07-30
+508|1039|mild shoulder ac joint inflammation|4|2026-07-30
+536|1031|mild shoulder ac joint inflammation|4|2026-07-30
+531|1044|mild shoulder ac joint inflammation|4|2026-07-30
+523|1047|concussion baseline & cognitive screening|0|2026-07-30
+536|1033|routine pre-game orthopedic clearance|0|2026-08-02
+518|1068|post-game contusion & soreness check|2|2026-08-02
+538|1044|routine pre-game orthopedic clearance|0|2026-08-02
+506|1024|mild shoulder ac joint inflammation|4|2026-08-02
+508|1010|mild shoulder ac joint inflammation|4|2026-08-02
+527|1053|hip flexor mobility evaluation|3|2026-08-02
+521|1022|hip flexor mobility evaluation|3|2026-08-02
+523|1070|mild calf tightness|3|2026-08-02
+512|1001|hip flexor mobility evaluation|3|2026-08-02
+517|1007|torn pectoral muscle (ir)|150|2026-08-02
+501|1049|hip flexor mobility evaluation|3|2026-08-02
+540|1071|achilles tendon rupture (ir)|240|2026-08-02
+533|1076|torn pectoral muscle (ir)|150|2026-08-02
+531|1001|routine pre-game orthopedic clearance|0|2026-08-02
+514|1036|grade 3 mcl tear (ir)|75|2026-08-02
+534|1039|mild shoulder ac joint inflammation|4|2026-08-02
+529|1052|hip flexor mobility evaluation|3|2026-08-02
+513|1072|torn pectoral muscle (ir)|150|2026-08-02
+517|1016|concussion baseline & cognitive screening|0|2026-08-05
+518|1023|mild shoulder ac joint inflammation|4|2026-08-05
+535|1007|ulnar collateral ligament tear (ir)|120|2026-08-05
+508|1070|mild shoulder ac joint inflammation|4|2026-08-05
+536|1062|concussion baseline & cognitive screening|0|2026-08-05
+507|1042|torn labrum (season-ending ir)|180|2026-08-05
+534|1047|post-game contusion & soreness check|2|2026-08-05
+503|1022|concussion baseline & cognitive screening|0|2026-08-05
+527|1019|hip flexor mobility evaluation|3|2026-08-05
+519|1001|routine pre-game orthopedic clearance|0|2026-08-05
+502|1061|concussion baseline & cognitive screening|0|2026-08-05
+533|1066|mild calf tightness|3|2026-08-05
+506|1022|mild shoulder ac joint inflammation|4|2026-08-05
+530|1014|post-game contusion & soreness check|2|2026-08-05
+529|1032|routine pre-game orthopedic clearance|0|2026-08-05
+513|1014|mild shoulder ac joint inflammation|4|2026-08-05
+540|1012|hip flexor mobility evaluation|3|2026-08-05
+504|1073|torn labrum (season-ending ir)|180|2026-08-05
+503|1028|concussion baseline & cognitive screening|0|2026-08-08
+522|1006|hip flexor mobility evaluation|3|2026-08-08
+513|1014|mild calf tightness|3|2026-08-08
+531|1075|torn labrum (season-ending ir)|180|2026-08-08
+526|1008|routine pre-game orthopedic clearance|0|2026-08-08
+530|1011|routine pre-game orthopedic clearance|0|2026-08-08
+506|1023|routine pre-game orthopedic clearance|0|2026-08-08
+519|1007|fractured fibula (ir)|90|2026-08-08
+523|1003|post-game contusion & soreness check|2|2026-08-08
+535|1017|post-game contusion & soreness check|2|2026-08-08
+532|1006|post-game contusion & soreness check|2|2026-08-08
+527|1059|concussion baseline & cognitive screening|0|2026-08-08
+507|1001|post-game contusion & soreness check|2|2026-08-08
+529|1077|torn pectoral muscle (ir)|150|2026-08-08
+514|1003|mild calf tightness|3|2026-08-08
+537|1002|mild calf tightness|3|2026-08-08
+512|1066|routine pre-game orthopedic clearance|0|2026-08-08
+525|1050|routine pre-game orthopedic clearance|0|2026-08-08
+510|1033|post-game contusion & soreness check|2|2026-08-11
+530|1056|mild calf tightness|3|2026-08-11
+505|1022|concussion baseline & cognitive screening|0|2026-08-11
+517|1002|mild shoulder ac joint inflammation|4|2026-08-11
+521|1028|mild shoulder ac joint inflammation|4|2026-08-11
+536|1017|post-game contusion & soreness check|2|2026-08-11
+518|1062|routine pre-game orthopedic clearance|0|2026-08-11
+529|1060|routine pre-game orthopedic clearance|0|2026-08-11
+537|1068|hip flexor mobility evaluation|3|2026-08-11
+515|1048|mild shoulder ac joint inflammation|4|2026-08-11
+522|1059|hip flexor mobility evaluation|3|2026-08-11
+520|1048|concussion baseline & cognitive screening|0|2026-08-11
+502|1033|concussion baseline & cognitive screening|0|2026-08-11
+501|1066|mild calf tightness|3|2026-08-11
+504|1017|concussion baseline & cognitive screening|0|2026-08-11
+519|1021|mild shoulder ac joint inflammation|4|2026-08-11
+527|1008|routine pre-game orthopedic clearance|0|2026-08-11
+524|1071|fractured fibula (ir)|90|2026-08-11
+513|1048|hip flexor mobility evaluation|3|2026-08-14
+525|1003|hip flexor mobility evaluation|3|2026-08-14
+527|1016|concussion baseline & cognitive screening|0|2026-08-14
+524|1070|post-game contusion & soreness check|2|2026-08-14
+508|1015|mild calf tightness|3|2026-08-14
+518|1066|hip flexor mobility evaluation|3|2026-08-14
+504|1024|routine pre-game orthopedic clearance|0|2026-08-14
+538|1062|mild shoulder ac joint inflammation|4|2026-08-14
+502|1020|post-game contusion & soreness check|2|2026-08-14
+510|1018|concussion baseline & cognitive screening|0|2026-08-14
+511|1012|mild shoulder ac joint inflammation|4|2026-08-14
+539|1009|concussion baseline & cognitive screening|0|2026-08-14
+512|1075|achilles tendon rupture (ir)|240|2026-08-14
+506|1072|grade 3 mcl tear (ir)|75|2026-08-14
+520|1059|post-game contusion & soreness check|2|2026-08-14
+526|1021|post-game contusion & soreness check|2|2026-08-14
+503|1054|hip flexor mobility evaluation|3|2026-08-14
+532|1019|concussion baseline & cognitive screening|0|2026-08-14
+530|1010|routine pre-game orthopedic clearance|0|2026-08-17
+535|1039|hip flexor mobility evaluation|3|2026-08-17
+505|1044|mild calf tightness|3|2026-08-17
+529|1039|hip flexor mobility evaluation|3|2026-08-17
+512|1059|mild shoulder ac joint inflammation|4|2026-08-17
+526|1001|hip flexor mobility evaluation|3|2026-08-17
+528|1043|routine pre-game orthopedic clearance|0|2026-08-17
+537|1006|concussion baseline & cognitive screening|0|2026-08-17
+517|1007|grade 3 mcl tear (ir)|75|2026-08-17
+533|1077|patellar tendon tear (ir)|210|2026-08-17
+515|1039|hip flexor mobility evaluation|3|2026-08-17
+509|1036|lisfranc midfoot sprain (ir)|110|2026-08-17
+501|1002|mild calf tightness|3|2026-08-17
+539|1012|routine pre-game orthopedic clearance|0|2026-08-17
+502|1015|post-game contusion & soreness check|2|2026-08-17
+534|1045|mild calf tightness|3|2026-08-17
+522|1015|post-game contusion & soreness check|2|2026-08-17
+504|1077|torn pectoral muscle (ir)|150|2026-08-17
+530|1042|lisfranc midfoot sprain (ir)|110|2026-08-20
+504|1027|mild shoulder ac joint inflammation|4|2026-08-20
+503|1025|post-game contusion & soreness check|2|2026-08-20
+520|1019|mild calf tightness|3|2026-08-20
+514|1019|mild calf tightness|3|2026-08-20
+538|1004|mild calf tightness|3|2026-08-20
+513|1031|routine pre-game orthopedic clearance|0|2026-08-20
+522|1035|torn labrum (season-ending ir)|180|2026-08-20
+536|1020|routine pre-game orthopedic clearance|0|2026-08-20
+506|1035|torn pectoral muscle (ir)|150|2026-08-20
+524|1017|mild calf tightness|3|2026-08-20
+523|1060|post-game contusion & soreness check|2|2026-08-20
+507|1018|post-game contusion & soreness check|2|2026-08-20
+540|1046|mild calf tightness|3|2026-08-20
+531|1004|hip flexor mobility evaluation|3|2026-08-20
+515|1031|concussion baseline & cognitive screening|0|2026-08-20
+517|1017|post-game contusion & soreness check|2|2026-08-20
+510|1010|mild calf tightness|3|2026-08-20
+535|1014|concussion baseline & cognitive screening|0|2026-08-23
+502|1030|routine pre-game orthopedic clearance|0|2026-08-23
+526|1015|hip flexor mobility evaluation|3|2026-08-23
+529|1028|concussion baseline & cognitive screening|0|2026-08-23
+503|1025|concussion baseline & cognitive screening|0|2026-08-23
+510|1061|hip flexor mobility evaluation|3|2026-08-23
+518|1053|post-game contusion & soreness check|2|2026-08-23
+512|1007|torn pectoral muscle (ir)|150|2026-08-23
+506|1034|post-game contusion & soreness check|2|2026-08-23
+516|1024|mild calf tightness|3|2026-08-23
+504|1062|post-game contusion & soreness check|2|2026-08-23
+534|1008|mild shoulder ac joint inflammation|4|2026-08-23
+528|1046|mild calf tightness|3|2026-08-23
+527|1010|routine pre-game orthopedic clearance|0|2026-08-23
+514|1067|routine pre-game orthopedic clearance|0|2026-08-23
+533|1054|post-game contusion & soreness check|2|2026-08-23
+519|1052|concussion baseline & cognitive screening|0|2026-08-23
+538|1032|mild calf tightness|3|2026-08-23
+529|1035|lisfranc midfoot sprain (ir)|110|2026-08-26
+534|1054|routine pre-game orthopedic clearance|0|2026-08-26
+504|1034|post-game contusion & soreness check|2|2026-08-26
+538|1074|lisfranc midfoot sprain (ir)|110|2026-08-26
+524|1066|hip flexor mobility evaluation|3|2026-08-26
+511|1051|concussion baseline & cognitive screening|0|2026-08-26
+540|1022|post-game contusion & soreness check|2|2026-08-26
+522|1063|mild shoulder ac joint inflammation|4|2026-08-26
+530|1045|hip flexor mobility evaluation|3|2026-08-26
+508|1075|achilles tendon rupture (ir)|240|2026-08-26
+523|1056|mild shoulder ac joint inflammation|4|2026-08-26
+510|1071|torn labrum (season-ending ir)|180|2026-08-26
+512|1068|mild shoulder ac joint inflammation|4|2026-08-26
+537|1006|mild shoulder ac joint inflammation|4|2026-08-26
+515|1014|hip flexor mobility evaluation|3|2026-08-26
+527|1073|patellar tendon tear (ir)|210|2026-08-26
+501|1070|mild calf tightness|3|2026-08-26
+506|1077|lisfranc midfoot sprain (ir)|110|2026-08-26
+504|1040|routine pre-game orthopedic clearance|0|2026-08-29
+528|1042|fractured fibula (ir)|90|2026-08-29
+540|1005|routine pre-game orthopedic clearance|0|2026-08-29
+501|1052|routine pre-game orthopedic clearance|0|2026-08-29
+507|1025|hip flexor mobility evaluation|3|2026-08-29
+508|1003|mild shoulder ac joint inflammation|4|2026-08-29
+521|1038|post-game contusion & soreness check|2|2026-08-29
+514|1046|post-game contusion & soreness check|2|2026-08-29
+511|1063|mild calf tightness|3|2026-08-29
+522|1031|concussion baseline & cognitive screening|0|2026-08-29
+524|1031|mild calf tightness|3|2026-08-29
+512|1016|mild calf tightness|3|2026-08-29
+513|1025|hip flexor mobility evaluation|3|2026-08-29
+533|1070|concussion baseline & cognitive screening|0|2026-08-29
+506|1044|routine pre-game orthopedic clearance|0|2026-08-29
+502|1072|fractured fibula (ir)|90|2026-08-29
+527|1015|routine pre-game orthopedic clearance|0|2026-08-29
+518|1023|mild shoulder ac joint inflammation|4|2026-08-29
+527|1075|torn pectoral muscle (ir)|150|2026-09-01
+531|1021|routine pre-game orthopedic clearance|0|2026-09-01
+509|1028|mild shoulder ac joint inflammation|4|2026-09-01
+532|1070|mild calf tightness|3|2026-09-01
+522|1039|concussion baseline & cognitive screening|0|2026-09-01
+521|1072|grade 3 mcl tear (ir)|75|2026-09-01
+528|1045|mild calf tightness|3|2026-09-01
+518|1010|routine pre-game orthopedic clearance|0|2026-09-01
+540|1040|hip flexor mobility evaluation|3|2026-09-01
+538|1013|mild shoulder ac joint inflammation|4|2026-09-01
+526|1055|mild calf tightness|3|2026-09-01
+516|1019|routine pre-game orthopedic clearance|0|2026-09-01
+510|1075|grade 3 mcl tear (ir)|75|2026-09-01
+512|1026|mild shoulder ac joint inflammation|4|2026-09-01
+514|1002|routine pre-game orthopedic clearance|0|2026-09-01
+513|1068|concussion baseline & cognitive screening|0|2026-09-01
+507|1026|hip flexor mobility evaluation|3|2026-09-01
+536|1024|routine pre-game orthopedic clearance|0|2026-09-01
+508|1066|routine pre-game orthopedic clearance|0|2026-09-04
+530|1012|mild shoulder ac joint inflammation|4|2026-09-04
+534|1068|mild shoulder ac joint inflammation|4|2026-09-04
+529|1060|mild shoulder ac joint inflammation|4|2026-09-04
+538|1052|concussion baseline & cognitive screening|0|2026-09-04
+516|1046|hip flexor mobility evaluation|3|2026-09-04
+536|1070|concussion baseline & cognitive screening|0|2026-09-04
+512|1057|mild calf tightness|3|2026-09-04
+511|1067|hip flexor mobility evaluation|3|2026-09-04
+532|1020|mild calf tightness|3|2026-09-04
+533|1002|hip flexor mobility evaluation|3|2026-09-04
+524|1018|mild shoulder ac joint inflammation|4|2026-09-04
+502|1075|grade 3 mcl tear (ir)|75|2026-09-04
+507|1040|post-game contusion & soreness check|2|2026-09-04
+510|1011|routine pre-game orthopedic clearance|0|2026-09-04
+535|1017|routine pre-game orthopedic clearance|0|2026-09-04
+505|1049|mild calf tightness|3|2026-09-04
+517|1071|grade 3 mcl tear (ir)|75|2026-09-04
+514|1042|lisfranc midfoot sprain (ir)|110|2026-09-07
+520|1062|routine pre-game orthopedic clearance|0|2026-09-07
+540|1046|routine pre-game orthopedic clearance|0|2026-09-07
+528|1018|hip flexor mobility evaluation|3|2026-09-07
+511|1001|hip flexor mobility evaluation|3|2026-09-07
+505|1037|concussion baseline & cognitive screening|0|2026-09-07
+506|1013|mild shoulder ac joint inflammation|4|2026-09-07
+516|1022|mild calf tightness|3|2026-09-07
+509|1069|mild calf tightness|3|2026-09-07
+517|1065|routine pre-game orthopedic clearance|0|2026-09-07
+504|1053|routine pre-game orthopedic clearance|0|2026-09-07
+535|1046|hip flexor mobility evaluation|3|2026-09-07
+533|1006|concussion baseline & cognitive screening|0|2026-09-07
+519|1063|mild calf tightness|3|2026-09-07
+513|1022|concussion baseline & cognitive screening|0|2026-09-07
+503|1058|mild shoulder ac joint inflammation|4|2026-09-07
+507|1073|grade 3 mcl tear (ir)|75|2026-09-07
+531|1021|concussion baseline & cognitive screening|0|2026-09-07
+528|1058|post-game contusion & soreness check|2|2026-09-10
+510|1033|mild shoulder ac joint inflammation|4|2026-09-10
+504|1035|lisfranc midfoot sprain (ir)|110|2026-09-10
+512|1058|concussion baseline & cognitive screening|0|2026-09-10
+516|1025|hip flexor mobility evaluation|3|2026-09-10
+518|1014|routine pre-game orthopedic clearance|0|2026-09-10
+536|1009|post-game contusion & soreness check|2|2026-09-10
+509|1036|patellar tendon tear (ir)|210|2026-09-10
+530|1053|hip flexor mobility evaluation|3|2026-09-10
+533|1039|mild calf tightness|3|2026-09-10
+505|1017|concussion baseline & cognitive screening|0|2026-09-10
+506|1022|routine pre-game orthopedic clearance|0|2026-09-10
+531|1036|patellar tendon tear (ir)|210|2026-09-10
+502|1065|routine pre-game orthopedic clearance|0|2026-09-10
+501|1008|mild shoulder ac joint inflammation|4|2026-09-10
+524|1071|fractured fibula (ir)|90|2026-09-10
+507|1046|mild calf tightness|3|2026-09-10
+525|1063|mild shoulder ac joint inflammation|4|2026-09-10
+529|1052|routine pre-game orthopedic clearance|0|2026-09-13
+512|1004|routine pre-game orthopedic clearance|0|2026-09-13
+519|1024|post-game contusion & soreness check|2|2026-09-13
+538|1001|hip flexor mobility evaluation|3|2026-09-13
+523|1068|mild calf tightness|3|2026-09-13
+539|1045|post-game contusion & soreness check|2|2026-09-13
+507|1027|routine pre-game orthopedic clearance|0|2026-09-13
+530|1060|routine pre-game orthopedic clearance|0|2026-09-13
+515|1026|concussion baseline & cognitive screening|0|2026-09-13
+534|1066|mild shoulder ac joint inflammation|4|2026-09-13
+536|1038|routine pre-game orthopedic clearance|0|2026-09-13
+514|1014|hip flexor mobility evaluation|3|2026-09-13
+533|1005|concussion baseline & cognitive screening|0|2026-09-13
+526|1047|routine pre-game orthopedic clearance|0|2026-09-13
+506|1067|post-game contusion & soreness check|2|2026-09-13
+510|1063|post-game contusion & soreness check|2|2026-09-13
+528|1053|concussion baseline & cognitive screening|0|2026-09-13
+505|1010|post-game contusion & soreness check|2|2026-09-13
+535|1078|ulnar collateral ligament tear (ir)|120|2026-09-16
+514|1063|concussion baseline & cognitive screening|0|2026-09-16
+531|1026|routine pre-game orthopedic clearance|0|2026-09-16
+532|1049|hip flexor mobility evaluation|3|2026-09-16
+507|1020|mild shoulder ac joint inflammation|4|2026-09-16
+517|1026|concussion baseline & cognitive screening|0|2026-09-16
+533|1068|mild shoulder ac joint inflammation|4|2026-09-16
+525|1051|mild shoulder ac joint inflammation|4|2026-09-16
+509|1007|torn pectoral muscle (ir)|150|2026-09-16
+512|1074|patellar tendon tear (ir)|210|2026-09-16
+513|1028|routine pre-game orthopedic clearance|0|2026-09-16
+511|1061|concussion baseline & cognitive screening|0|2026-09-16
+503|1078|patellar tendon tear (ir)|210|2026-09-16
+506|1024|routine pre-game orthopedic clearance|0|2026-09-16
+510|1003|mild calf tightness|3|2026-09-16
+540|1020|hip flexor mobility evaluation|3|2026-09-16
+530|1013|mild calf tightness|3|2026-09-16
+539|1034|routine pre-game orthopedic clearance|0|2026-09-16
+510|1033|mild shoulder ac joint inflammation|4|2026-09-19
+511|1023|hip flexor mobility evaluation|3|2026-09-19
+540|1044|hip flexor mobility evaluation|3|2026-09-19
+501|1003|concussion baseline & cognitive screening|0|2026-09-19
+531|1074|patellar tendon tear (ir)|210|2026-09-19
+503|1005|mild calf tightness|3|2026-09-19
+502|1016|concussion baseline & cognitive screening|0|2026-09-19
+513|1001|concussion baseline & cognitive screening|0|2026-09-19
+518|1033|concussion baseline & cognitive screening|0|2026-09-19
+514|1012|mild calf tightness|3|2026-09-19
+512|1021|routine pre-game orthopedic clearance|0|2026-09-19
+534|1046|concussion baseline & cognitive screening|0|2026-09-19
+516|1050|post-game contusion & soreness check|2|2026-09-19
+532|1030|mild shoulder ac joint inflammation|4|2026-09-19
+515|1024|hip flexor mobility evaluation|3|2026-09-19
+537|1010|mild shoulder ac joint inflammation|4|2026-09-19
+525|1053|mild shoulder ac joint inflammation|4|2026-09-19
+504|1045|mild shoulder ac joint inflammation|4|2026-09-19
+514|1049|mild shoulder ac joint inflammation|4|2026-09-22
+532|1059|routine pre-game orthopedic clearance|0|2026-09-22
+539|1014|mild shoulder ac joint inflammation|4|2026-09-22
+518|1053|hip flexor mobility evaluation|3|2026-09-22
+537|1078|patellar tendon tear (ir)|210|2026-09-22
+512|1045|post-game contusion & soreness check|2|2026-09-22
+524|1053|routine pre-game orthopedic clearance|0|2026-09-22
+525|1046|concussion baseline & cognitive screening|0|2026-09-22
+526|1035|grade 3 mcl tear (ir)|75|2026-09-22
+509|1045|mild calf tightness|3|2026-09-22
+538|1048|mild shoulder ac joint inflammation|4|2026-09-22
+521|1026|routine pre-game orthopedic clearance|0|2026-09-22
+513|1017|concussion baseline & cognitive screening|0|2026-09-22
+503|1072|patellar tendon tear (ir)|210|2026-09-22
+506|1003|concussion baseline & cognitive screening|0|2026-09-22
+520|1021|concussion baseline & cognitive screening|0|2026-09-22
+516|1061|concussion baseline & cognitive screening|0|2026-09-22
+536|1018|mild calf tightness|3|2026-09-22
+510|1018|concussion baseline & cognitive screening|0|2026-09-25
+506|1049|post-game contusion & soreness check|2|2026-09-25
+531|1007|patellar tendon tear (ir)|210|2026-09-25
+516|1045|mild shoulder ac joint inflammation|4|2026-09-25
+523|1015|hip flexor mobility evaluation|3|2026-09-25
+505|1022|concussion baseline & cognitive screening|0|2026-09-25
+533|1043|concussion baseline & cognitive screening|0|2026-09-25
+532|1017|mild calf tightness|3|2026-09-25
+515|1071|patellar tendon tear (ir)|210|2026-09-25
+524|1021|post-game contusion & soreness check|2|2026-09-25
+511|1075|grade 3 mcl tear (ir)|75|2026-09-25
+501|1046|hip flexor mobility evaluation|3|2026-09-25
+520|1077|patellar tendon tear (ir)|210|2026-09-25
+539|1057|mild shoulder ac joint inflammation|4|2026-09-25
+535|1061|mild calf tightness|3|2026-09-25
+503|1053|mild shoulder ac joint inflammation|4|2026-09-25
+509|1056|post-game contusion & soreness check|2|2026-09-25
+504|1064|hip flexor mobility evaluation|3|2026-09-25
+515|1075|fractured fibula (ir)|90|2026-09-28
+513|1013|hip flexor mobility evaluation|3|2026-09-28
+508|1002|hip flexor mobility evaluation|3|2026-09-28
+506|1040|routine pre-game orthopedic clearance|0|2026-09-28
+524|1044|hip flexor mobility evaluation|3|2026-09-28
+532|1033|concussion baseline & cognitive screening|0|2026-09-28
+530|1064|post-game contusion & soreness check|2|2026-09-28
+521|1031|post-game contusion & soreness check|2|2026-09-28
+502|1075|torn pectoral muscle (ir)|150|2026-09-28
+534|1076|ulnar collateral ligament tear (ir)|120|2026-09-28
+503|1053|routine pre-game orthopedic clearance|0|2026-09-28
+517|1035|lisfranc midfoot sprain (ir)|110|2026-09-28
+507|1002|concussion baseline & cognitive screening|0|2026-09-28
+520|1073|achilles tendon rupture (ir)|240|2026-09-28
+519|1018|concussion baseline & cognitive screening|0|2026-09-28
+536|1014|mild calf tightness|3|2026-09-28
+514|1059|concussion baseline & cognitive screening|0|2026-09-28
+504|1032|mild calf tightness|3|2026-09-28
+513|1077|patellar tendon tear (ir)|210|2026-10-01
+515|1062|post-game contusion & soreness check|2|2026-10-01
+532|1003|mild shoulder ac joint inflammation|4|2026-10-01
+522|1076|fractured fibula (ir)|90|2026-10-01
+517|1006|routine pre-game orthopedic clearance|0|2026-10-01
+514|1069|mild shoulder ac joint inflammation|4|2026-10-01
+516|1072|ulnar collateral ligament tear (ir)|120|2026-10-01
+502|1039|routine pre-game orthopedic clearance|0|2026-10-01
+525|1003|mild shoulder ac joint inflammation|4|2026-10-01
+511|1057|concussion baseline & cognitive screening|0|2026-10-01
+527|1037|mild calf tightness|3|2026-10-01
+518|1021|mild shoulder ac joint inflammation|4|2026-10-01
+504|1077|ulnar collateral ligament tear (ir)|120|2026-10-01
+510|1004|routine pre-game orthopedic clearance|0|2026-10-01
+536|1053|mild calf tightness|3|2026-10-01
+530|1043|concussion baseline & cognitive screening|0|2026-10-01
+537|1016|mild calf tightness|3|2026-10-01
+507|1032|post-game contusion & soreness check|2|2026-10-04
+532|1032|hip flexor mobility evaluation|3|2026-10-04
+511|1066|mild shoulder ac joint inflammation|4|2026-10-04
+537|1066|post-game contusion & soreness check|2|2026-10-04
+528|1025|hip flexor mobility evaluation|3|2026-10-04
+536|1043|mild calf tightness|3|2026-10-04
+516|1042|grade 3 mcl tear (ir)|75|2026-10-04
+529|1029|concussion baseline & cognitive screening|0|2026-10-04
+518|1021|post-game contusion & soreness check|2|2026-10-04
+506|1049|mild shoulder ac joint inflammation|4|2026-10-04
+502|1042|torn pectoral muscle (ir)|150|2026-10-04
+527|1049|mild shoulder ac joint inflammation|4|2026-10-04
+514|1052|hip flexor mobility evaluation|3|2026-10-04
+519|1051|post-game contusion & soreness check|2|2026-10-04
+523|1051|post-game contusion & soreness check|2|2026-10-04
+505|1047|mild shoulder ac joint inflammation|4|2026-10-04
+509|1040|concussion baseline & cognitive screening|0|2026-10-04
+534|1027|post-game contusion & soreness check|2|2026-10-04
+529|1008|hip flexor mobility evaluation|3|2026-10-07
+536|1014|hip flexor mobility evaluation|3|2026-10-07
+510|1040|mild calf tightness|3|2026-10-07
+522|1023|routine pre-game orthopedic clearance|0|2026-10-07
+502|1029|concussion baseline & cognitive screening|0|2026-10-07
+506|1028|post-game contusion & soreness check|2|2026-10-07
+534|1019|hip flexor mobility evaluation|3|2026-10-07
+514|1013|concussion baseline & cognitive screening|0|2026-10-07
+524|1038|post-game contusion & soreness check|2|2026-10-07
+505|1068|hip flexor mobility evaluation|3|2026-10-07
+509|1051|mild shoulder ac joint inflammation|4|2026-10-07
+508|1018|mild shoulder ac joint inflammation|4|2026-10-07
+518|1038|post-game contusion & soreness check|2|2026-10-07
+539|1057|mild calf tightness|3|2026-10-07
+519|1018|hip flexor mobility evaluation|3|2026-10-07
+507|1064|hip flexor mobility evaluation|3|2026-10-07
+527|1069|mild calf tightness|3|2026-10-07
+528|1067|mild calf tightness|3|2026-10-07
+532|1071|lisfranc midfoot sprain (ir)|110|2026-10-10
+531|1069|hip flexor mobility evaluation|3|2026-10-10
+510|1042|torn labrum (season-ending ir)|180|2026-10-10
+517|1037|mild shoulder ac joint inflammation|4|2026-10-10
+528|1075|patellar tendon tear (ir)|210|2026-10-10
+514|1027|routine pre-game orthopedic clearance|0|2026-10-10
+508|1058|routine pre-game orthopedic clearance|0|2026-10-10
+537|1001|hip flexor mobility evaluation|3|2026-10-10
+522|1058|concussion baseline & cognitive screening|0|2026-10-10
+515|1071|achilles tendon rupture (ir)|240|2026-10-10
+540|1033|mild shoulder ac joint inflammation|4|2026-10-10
+506|1026|routine pre-game orthopedic clearance|0|2026-10-10
+501|1041|post-game contusion & soreness check|2|2026-10-10
+519|1001|hip flexor mobility evaluation|3|2026-10-10
+504|1061|hip flexor mobility evaluation|3|2026-10-10
+513|1055|mild calf tightness|3|2026-10-10
+511|1013|routine pre-game orthopedic clearance|0|2026-10-10
+503|1013|mild shoulder ac joint inflammation|4|2026-10-10
+525|1017|mild calf tightness|3|2026-10-13
+504|1067|mild calf tightness|3|2026-10-13
+530|1036|torn labrum (season-ending ir)|180|2026-10-13
+518|1052|hip flexor mobility evaluation|3|2026-10-13
+508|1001|mild shoulder ac joint inflammation|4|2026-10-13
+538|1055|mild shoulder ac joint inflammation|4|2026-10-13
+528|1052|mild shoulder ac joint inflammation|4|2026-10-13
+506|1012|concussion baseline & cognitive screening|0|2026-10-13
+501|1013|post-game contusion & soreness check|2|2026-10-13
+503|1066|concussion baseline & cognitive screening|0|2026-10-13
+532|1027|mild shoulder ac joint inflammation|4|2026-10-13
+521|1063|concussion baseline & cognitive screening|0|2026-10-13
+524|1071|patellar tendon tear (ir)|210|2026-10-13
+536|1016|hip flexor mobility evaluation|3|2026-10-13
+533|1059|concussion baseline & cognitive screening|0|2026-10-13
+507|1009|hip flexor mobility evaluation|3|2026-10-13
+520|1027|hip flexor mobility evaluation|3|2026-10-13
+509|1007|torn labrum (season-ending ir)|180|2026-10-13
+516|1011|hip flexor mobility evaluation|3|2026-10-16
+502|1040|mild shoulder ac joint inflammation|4|2026-10-16
+526|1033|mild calf tightness|3|2026-10-16
+515|1014|mild shoulder ac joint inflammation|4|2026-10-16
+536|1077|torn labrum (season-ending ir)|180|2026-10-16
+522|1034|hip flexor mobility evaluation|3|2026-10-16
+538|1024|routine pre-game orthopedic clearance|0|2026-10-16
+540|1048|routine pre-game orthopedic clearance|0|2026-10-16
+517|1068|mild calf tightness|3|2026-10-16
+514|1030|mild shoulder ac joint inflammation|4|2026-10-16
+509|1003|mild shoulder ac joint inflammation|4|2026-10-16
+520|1037|routine pre-game orthopedic clearance|0|2026-10-16
+501|1028|mild calf tightness|3|2026-10-16
+529|1039|concussion baseline & cognitive screening|0|2026-10-16
+510|1072|fractured fibula (ir)|90|2026-10-16
+507|1001|mild shoulder ac joint inflammation|4|2026-10-16
+508|1038|mild calf tightness|3|2026-10-16
+513|1029|routine pre-game orthopedic clearance|0|2026-10-16
+508|1013|mild calf tightness|3|2026-10-19
+529|1029|mild calf tightness|3|2026-10-19
+503|1067|mild shoulder ac joint inflammation|4|2026-10-19
+525|1012|concussion baseline & cognitive screening|0|2026-10-19
+540|1014|mild calf tightness|3|2026-10-19
+532|1064|routine pre-game orthopedic clearance|0|2026-10-19
+526|1043|concussion baseline & cognitive screening|0|2026-10-19
+539|1064|mild shoulder ac joint inflammation|4|2026-10-19
+531|1012|concussion baseline & cognitive screening|0|2026-10-19
+506|1001|concussion baseline & cognitive screening|0|2026-10-19
+514|1033|mild shoulder ac joint inflammation|4|2026-10-19
+523|1016|concussion baseline & cognitive screening|0|2026-10-19
+515|1039|post-game contusion & soreness check|2|2026-10-19
+504|1035|achilles tendon rupture (ir)|240|2026-10-19
+535|1034|post-game contusion & soreness check|2|2026-10-19
+511|1011|routine pre-game orthopedic clearance|0|2026-10-19
+516|1030|mild shoulder ac joint inflammation|4|2026-10-19
+505|1049|hip flexor mobility evaluation|3|2026-10-22
+516|1028|post-game contusion & soreness check|2|2026-10-22
+510|1023|concussion baseline & cognitive screening|0|2026-10-22
+537|1036|achilles tendon rupture (ir)|240|2026-10-22
+511|1057|concussion baseline & cognitive screening|0|2026-10-22
+513|1041|concussion baseline & cognitive screening|0|2026-10-22
+509|1038|post-game contusion & soreness check|2|2026-10-22
+501|1026|concussion baseline & cognitive screening|0|2026-10-22
+527|1034|hip flexor mobility evaluation|3|2026-10-22
+518|1063|mild shoulder ac joint inflammation|4|2026-10-22
+514|1010|post-game contusion & soreness check|2|2026-10-22
+536|1055|post-game contusion & soreness check|2|2026-10-22
+519|1038|concussion baseline & cognitive screening|0|2026-10-22
+503|1065|post-game contusion & soreness check|2|2026-10-22
+520|1038|concussion baseline & cognitive screening|0|2026-10-22
+539|1009|routine pre-game orthopedic clearance|0|2026-10-22
+525|1039|post-game contusion & soreness check|2|2026-10-22
+512|1047|post-game contusion & soreness check|2|2026-10-22
+534|1019|mild calf tightness|3|2026-10-25
+503|1050|hip flexor mobility evaluation|3|2026-10-25
+526|1063|routine pre-game orthopedic clearance|0|2026-10-25
+506|1049|routine pre-game orthopedic clearance|0|2026-10-25
+525|1055|mild calf tightness|3|2026-10-25
+517|1016|mild shoulder ac joint inflammation|4|2026-10-25
+523|1032|mild calf tightness|3|2026-10-25
+501|1028|mild shoulder ac joint inflammation|4|2026-10-25
+511|1046|routine pre-game orthopedic clearance|0|2026-10-25
+507|1019|post-game contusion & soreness check|2|2026-10-25
+537|1037|post-game contusion & soreness check|2|2026-10-25
+522|1063|mild calf tightness|3|2026-10-25
+513|1020|post-game contusion & soreness check|2|2026-10-25
+540|1049|concussion baseline & cognitive screening|0|2026-10-25
+505|1051|mild shoulder ac joint inflammation|4|2026-10-25
+524|1063|post-game contusion & soreness check|2|2026-10-25
+508|1044|routine pre-game orthopedic clearance|0|2026-10-25
+509|1008|routine pre-game orthopedic clearance|0|2026-10-25
+511|1072|torn pectoral muscle (ir)|150|2026-10-28
+531|1061|routine pre-game orthopedic clearance|0|2026-10-28
+529|1034|hip flexor mobility evaluation|3|2026-10-28
+524|1006|concussion baseline & cognitive screening|0|2026-10-28
+536|1063|hip flexor mobility evaluation|3|2026-10-28
+521|1005|concussion baseline & cognitive screening|0|2026-10-28
+514|1015|post-game contusion & soreness check|2|2026-10-28
+508|1015|mild shoulder ac joint inflammation|4|2026-10-28
+530|1067|mild calf tightness|3|2026-10-28
+523|1013|routine pre-game orthopedic clearance|0|2026-10-28
+539|1067|post-game contusion & soreness check|2|2026-10-28
+520|1061|mild shoulder ac joint inflammation|4|2026-10-28
+540|1066|mild calf tightness|3|2026-10-28
+516|1009|concussion baseline & cognitive screening|0|2026-10-28
+526|1036|torn pectoral muscle (ir)|150|2026-10-28
+525|1005|mild shoulder ac joint inflammation|4|2026-10-28
+513|1027|concussion baseline & cognitive screening|0|2026-10-28
+527|1046|mild shoulder ac joint inflammation|4|2026-10-28
+513|1019|post-game contusion & soreness check|2|2026-10-31
+511|1051|concussion baseline & cognitive screening|0|2026-10-31
+519|1025|mild calf tightness|3|2026-10-31
+514|1069|hip flexor mobility evaluation|3|2026-10-31
+525|1056|concussion baseline & cognitive screening|0|2026-10-31
+535|1062|mild shoulder ac joint inflammation|4|2026-10-31
+523|1027|post-game contusion & soreness check|2|2026-10-31
+516|1046|routine pre-game orthopedic clearance|0|2026-10-31
+530|1025|concussion baseline & cognitive screening|0|2026-10-31
+522|1052|routine pre-game orthopedic clearance|0|2026-10-31
+534|1041|post-game contusion & soreness check|2|2026-10-31
+528|1006|post-game contusion & soreness check|2|2026-10-31
+508|1049|hip flexor mobility evaluation|3|2026-10-31
+526|1061|post-game contusion & soreness check|2|2026-10-31
+512|1008|hip flexor mobility evaluation|3|2026-10-31
+510|1077|torn labrum (season-ending ir)|180|2026-10-31
+532|1017|post-game contusion & soreness check|2|2026-10-31
+536|1002|routine pre-game orthopedic clearance|0|2026-10-31
+516|1043|mild shoulder ac joint inflammation|4|2026-11-03
+535|1041|hip flexor mobility evaluation|3|2026-11-03
+507|1042|ulnar collateral ligament tear (ir)|120|2026-11-03
+527|1016|concussion baseline & cognitive screening|0|2026-11-03
+533|1032|post-game contusion & soreness check|2|2026-11-03
+509|1040|hip flexor mobility evaluation|3|2026-11-03
+501|1012|routine pre-game orthopedic clearance|0|2026-11-03
+536|1032|post-game contusion & soreness check|2|2026-11-03
+514|1041|post-game contusion & soreness check|2|2026-11-03
+528|1047|concussion baseline & cognitive screening|0|2026-11-03
+510|1052|routine pre-game orthopedic clearance|0|2026-11-03
+524|1047|mild calf tightness|3|2026-11-03
+511|1047|hip flexor mobility evaluation|3|2026-11-03
+512|1010|mild calf tightness|3|2026-11-03
+502|1003|mild calf tightness|3|2026-11-03
+518|1002|concussion baseline & cognitive screening|0|2026-11-03
+537|1070|concussion baseline & cognitive screening|0|2026-11-03
+529|1018|post-game contusion & soreness check|2|2026-11-03
+502|1003|post-game contusion & soreness check|2|2026-11-06
+522|1028|routine pre-game orthopedic clearance|0|2026-11-06
+537|1032|hip flexor mobility evaluation|3|2026-11-06
+506|1042|fractured fibula (ir)|90|2026-11-06
+540|1042|torn labrum (season-ending ir)|180|2026-11-06
+516|1008|post-game contusion & soreness check|2|2026-11-06
+539|1071|fractured fibula (ir)|90|2026-11-06
+530|1038|mild shoulder ac joint inflammation|4|2026-11-06
+520|1014|mild shoulder ac joint inflammation|4|2026-11-06
+524|1022|concussion baseline & cognitive screening|0|2026-11-06
+521|1005|hip flexor mobility evaluation|3|2026-11-06
+519|1020|mild shoulder ac joint inflammation|4|2026-11-06
+533|1057|post-game contusion & soreness check|2|2026-11-06
+523|1049|post-game contusion & soreness check|2|2026-11-06
+534|1067|hip flexor mobility evaluation|3|2026-11-06
+538|1074|fractured fibula (ir)|90|2026-11-06
+532|1034|routine pre-game orthopedic clearance|0|2026-11-06
+526|1022|concussion baseline & cognitive screening|0|2026-11-06
+519|1065|hip flexor mobility evaluation|3|2026-11-09
+539|1060|mild calf tightness|3|2026-11-09
+517|1060|post-game contusion & soreness check|2|2026-11-09
+522|1036|ulnar collateral ligament tear (ir)|120|2026-11-09
+510|1011|mild shoulder ac joint inflammation|4|2026-11-09
+527|1058|post-game contusion & soreness check|2|2026-11-09
+504|1074|achilles tendon rupture (ir)|240|2026-11-09
+533|1032|post-game contusion & soreness check|2|2026-11-09
+520|1067|mild shoulder ac joint inflammation|4|2026-11-09
+534|1007|patellar tendon tear (ir)|210|2026-11-09
+518|1061|mild calf tightness|3|2026-11-09
+512|1060|post-game contusion & soreness check|2|2026-11-09
+511|1056|hip flexor mobility evaluation|3|2026-11-09
+515|1029|hip flexor mobility evaluation|3|2026-11-09
+508|1033|routine pre-game orthopedic clearance|0|2026-11-09
+526|1071|grade 3 mcl tear (ir)|75|2026-11-09
+538|1022|mild calf tightness|3|2026-11-09
+536|1018|concussion baseline & cognitive screening|0|2026-11-09
+506|1077|patellar tendon tear (ir)|210|2026-11-12
+524|1036|lisfranc midfoot sprain (ir)|110|2026-11-12
+513|1058|mild shoulder ac joint inflammation|4|2026-11-12
+527|1048|mild shoulder ac joint inflammation|4|2026-11-12
+531|1075|grade 3 mcl tear (ir)|75|2026-11-12
+509|1062|mild calf tightness|3|2026-11-12
+540|1045|mild calf tightness|3|2026-11-12
+530|1005|post-game contusion & soreness check|2|2026-11-12
+519|1067|mild calf tightness|3|2026-11-12
+532|1020|mild calf tightness|3|2026-11-12
+516|1042|fractured fibula (ir)|90|2026-11-12
+517|1027|hip flexor mobility evaluation|3|2026-11-12
+520|1014|mild shoulder ac joint inflammation|4|2026-11-12
+511|1056|mild shoulder ac joint inflammation|4|2026-11-12
+510|1077|achilles tendon rupture (ir)|240|2026-11-12
+502|1006|post-game contusion & soreness check|2|2026-11-12
+501|1067|mild shoulder ac joint inflammation|4|2026-11-12
+529|1033|hip flexor mobility evaluation|3|2026-11-12
+524|1058|concussion baseline & cognitive screening|0|2026-11-15
+526|1040|hip flexor mobility evaluation|3|2026-11-15
+508|1032|mild calf tightness|3|2026-11-15
+507|1017|mild shoulder ac joint inflammation|4|2026-11-15
+504|1001|mild calf tightness|3|2026-11-15
+510|1054|hip flexor mobility evaluation|3|2026-11-15
+531|1041|hip flexor mobility evaluation|3|2026-11-15
+528|1041|mild shoulder ac joint inflammation|4|2026-11-15
+525|1049|post-game contusion & soreness check|2|2026-11-15
+506|1011|post-game contusion & soreness check|2|2026-11-15
+527|1020|post-game contusion & soreness check|2|2026-11-15
+532|1049|hip flexor mobility evaluation|3|2026-11-15
+509|1002|concussion baseline & cognitive screening|0|2026-11-15
+533|1077|torn labrum (season-ending ir)|180|2026-11-15
+511|1011|post-game contusion & soreness check|2|2026-11-15
+512|1059|mild shoulder ac joint inflammation|4|2026-11-15
+538|1021|mild shoulder ac joint inflammation|4|2026-11-15
+503|1057|concussion baseline & cognitive screening|0|2026-11-15
+533|1027|post-game contusion & soreness check|2|2026-11-18
+505|1050|mild shoulder ac joint inflammation|4|2026-11-18
+510|1010|mild calf tightness|3|2026-11-18
+524|1005|hip flexor mobility evaluation|3|2026-11-18
+538|1029|mild calf tightness|3|2026-11-18
+519|1045|hip flexor mobility evaluation|3|2026-11-18
+502|1038|concussion baseline & cognitive screening|0|2026-11-18
+535|1072|ulnar collateral ligament tear (ir)|120|2026-11-18
+517|1018|routine pre-game orthopedic clearance|0|2026-11-18
+525|1074|patellar tendon tear (ir)|210|2026-11-18
+521|1020|post-game contusion & soreness check|2|2026-11-18
+503|1004|concussion baseline & cognitive screening|0|2026-11-18
+501|1032|mild calf tightness|3|2026-11-18
+528|1059|concussion baseline & cognitive screening|0|2026-11-18
+511|1055|mild calf tightness|3|2026-11-18
+513|1005|concussion baseline & cognitive screening|0|2026-11-18
+506|1018|concussion baseline & cognitive screening|0|2026-11-18
+523|1007|fractured fibula (ir)|90|2026-11-18
+540|1037|mild calf tightness|3|2026-11-21
+510|1050|mild calf tightness|3|2026-11-21
+533|1058|routine pre-game orthopedic clearance|0|2026-11-21
+511|1063|hip flexor mobility evaluation|3|2026-11-21
+522|1032|routine pre-game orthopedic clearance|0|2026-11-21
+512|1071|achilles tendon rupture (ir)|240|2026-11-21
+506|1052|hip flexor mobility evaluation|3|2026-11-21
+534|1072|lisfranc midfoot sprain (ir)|110|2026-11-21
+505|1054|concussion baseline & cognitive screening|0|2026-11-21
+525|1067|concussion baseline & cognitive screening|0|2026-11-21
+537|1061|mild shoulder ac joint inflammation|4|2026-11-21
+518|1012|post-game contusion & soreness check|2|2026-11-21
+531|1065|routine pre-game orthopedic clearance|0|2026-11-21
+523|1026|mild shoulder ac joint inflammation|4|2026-11-21
+509|1058|post-game contusion & soreness check|2|2026-11-21
+517|1023|concussion baseline & cognitive screening|0|2026-11-21
+532|1058|mild shoulder ac joint inflammation|4|2026-11-21
+536|1040|hip flexor mobility evaluation|3|2026-11-21
+507|1071|grade 3 mcl tear (ir)|75|2026-11-24
+536|1030|hip flexor mobility evaluation|3|2026-11-24
+519|1044|concussion baseline & cognitive screening|0|2026-11-24
+521|1043|routine pre-game orthopedic clearance|0|2026-11-24
+531|1024|concussion baseline & cognitive screening|0|2026-11-24
+505|1071|torn labrum (season-ending ir)|180|2026-11-24
+540|1059|concussion baseline & cognitive screening|0|2026-11-24
+534|1028|hip flexor mobility evaluation|3|2026-11-24
+532|1034|hip flexor mobility evaluation|3|2026-11-24
+503|1044|routine pre-game orthopedic clearance|0|2026-11-24
+530|1055|concussion baseline & cognitive screening|0|2026-11-24
+525|1046|mild calf tightness|3|2026-11-24
+529|1059|routine pre-game orthopedic clearance|0|2026-11-24
+527|1042|lisfranc midfoot sprain (ir)|110|2026-11-24
+538|1056|routine pre-game orthopedic clearance|0|2026-11-24
+526|1009|concussion baseline & cognitive screening|0|2026-11-24
+528|1011|routine pre-game orthopedic clearance|0|2026-11-24
+506|1037|routine pre-game orthopedic clearance|0|2026-11-24
+505|1017|concussion baseline & cognitive screening|0|2026-11-27
+509|1069|hip flexor mobility evaluation|3|2026-11-27
+526|1050|post-game contusion & soreness check|2|2026-11-27
+537|1016|mild calf tightness|3|2026-11-27
+504|1014|routine pre-game orthopedic clearance|0|2026-11-27
+521|1028|routine pre-game orthopedic clearance|0|2026-11-27
+516|1073|fractured fibula (ir)|90|2026-11-27
+529|1036|fractured fibula (ir)|90|2026-11-27
+515|1046|hip flexor mobility evaluation|3|2026-11-27
+524|1020|routine pre-game orthopedic clearance|0|2026-11-27
+503|1035|ulnar collateral ligament tear (ir)|120|2026-11-27
+510|1014|routine pre-game orthopedic clearance|0|2026-11-27
+532|1077|torn pectoral muscle (ir)|150|2026-11-27
+502|1034|concussion baseline & cognitive screening|0|2026-11-27
+519|1016|hip flexor mobility evaluation|3|2026-11-27
+528|1029|mild calf tightness|3|2026-11-27
+534|1060|concussion baseline & cognitive screening|0|2026-11-27
+506|1058|routine pre-game orthopedic clearance|0|2026-11-27
+501|1053|mild shoulder ac joint inflammation|4|2026-11-30
+529|1049|hip flexor mobility evaluation|3|2026-11-30
+521|1076|lisfranc midfoot sprain (ir)|110|2026-11-30
+525|1065|hip flexor mobility evaluation|3|2026-11-30
+509|1035|torn pectoral muscle (ir)|150|2026-11-30
+534|1045|concussion baseline & cognitive screening|0|2026-11-30
+538|1008|mild shoulder ac joint inflammation|4|2026-11-30
+510|1010|mild shoulder ac joint inflammation|4|2026-11-30
+539|1067|mild shoulder ac joint inflammation|4|2026-11-30
+531|1004|concussion baseline & cognitive screening|0|2026-11-30
+533|1056|routine pre-game orthopedic clearance|0|2026-11-30
+515|1048|routine pre-game orthopedic clearance|0|2026-11-30
+520|1030|hip flexor mobility evaluation|3|2026-11-30
+504|1022|post-game contusion & soreness check|2|2026-11-30
+517|1027|mild shoulder ac joint inflammation|4|2026-11-30
+516|1013|mild shoulder ac joint inflammation|4|2026-11-30
+530|1066|mild shoulder ac joint inflammation|4|2026-11-30
+526|1076|ulnar collateral ligament tear (ir)|120|2026-11-30
+505|1017|mild shoulder ac joint inflammation|4|2026-12-03
+516|1068|post-game contusion & soreness check|2|2026-12-03
+528|1027|hip flexor mobility evaluation|3|2026-12-03
+540|1026|routine pre-game orthopedic clearance|0|2026-12-03
+504|1028|hip flexor mobility evaluation|3|2026-12-03
+530|1042|fractured fibula (ir)|90|2026-12-03
+521|1023|routine pre-game orthopedic clearance|0|2026-12-03
+525|1060|hip flexor mobility evaluation|3|2026-12-03
+513|1057|mild shoulder ac joint inflammation|4|2026-12-03
+518|1021|mild shoulder ac joint inflammation|4|2026-12-03
+502|1066|concussion baseline & cognitive screening|0|2026-12-03
+508|1011|concussion baseline & cognitive screening|0|2026-12-03
+527|1013|post-game contusion & soreness check|2|2026-12-03
+538|1029|post-game contusion & soreness check|2|2026-12-03
+534|1003|hip flexor mobility evaluation|3|2026-12-03
+509|1066|mild shoulder ac joint inflammation|4|2026-12-03
+526|1002|concussion baseline & cognitive screening|0|2026-12-03
+522|1010|mild shoulder ac joint inflammation|4|2026-12-03
+513|1026|post-game contusion & soreness check|2|2026-12-06
+523|1011|post-game contusion & soreness check|2|2026-12-06
+509|1054|mild calf tightness|3|2026-12-06
+504|1005|mild shoulder ac joint inflammation|4|2026-12-06
+515|1046|mild calf tightness|3|2026-12-06
+528|1065|post-game contusion & soreness check|2|2026-12-06
+507|1016|concussion baseline & cognitive screening|0|2026-12-06
+519|1031|post-game contusion & soreness check|2|2026-12-06
+526|1029|mild calf tightness|3|2026-12-06
+521|1033|routine pre-game orthopedic clearance|0|2026-12-06
+529|1078|grade 3 mcl tear (ir)|75|2026-12-06
+512|1034|hip flexor mobility evaluation|3|2026-12-06
+539|1024|post-game contusion & soreness check|2|2026-12-06
+540|1031|hip flexor mobility evaluation|3|2026-12-06
+537|1028|concussion baseline & cognitive screening|0|2026-12-06
+511|1031|hip flexor mobility evaluation|3|2026-12-06
+518|1047|mild calf tightness|3|2026-12-06
+530|1045|mild shoulder ac joint inflammation|4|2026-12-06
+516|1041|concussion baseline & cognitive screening|0|2026-12-09
+524|1032|concussion baseline & cognitive screening|0|2026-12-09
+509|1069|post-game contusion & soreness check|2|2026-12-09
+513|1061|mild shoulder ac joint inflammation|4|2026-12-09
+507|1068|mild calf tightness|3|2026-12-09
+508|1034|concussion baseline & cognitive screening|0|2026-12-09
+540|1035|ulnar collateral ligament tear (ir)|120|2026-12-09
+528|1032|hip flexor mobility evaluation|3|2026-12-09
+522|1019|post-game contusion & soreness check|2|2026-12-09
+520|1074|grade 3 mcl tear (ir)|75|2026-12-09
+521|1059|concussion baseline & cognitive screening|0|2026-12-09
+503|1032|post-game contusion & soreness check|2|2026-12-09
+526|1062|routine pre-game orthopedic clearance|0|2026-12-09
+529|1047|mild calf tightness|3|2026-12-09
+534|1006|post-game contusion & soreness check|2|2026-12-09
+517|1038|mild calf tightness|3|2026-12-09
+512|1064|mild calf tightness|3|2026-12-09
+533|1057|mild calf tightness|3|2026-12-09

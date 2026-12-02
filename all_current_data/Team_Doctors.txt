@@ -4,3 +4,37 @@
 504|Miriam|Alvarez|455000.00|49|Female|2019-03-10|17|Foot & Ankle Orthopedics
 505|Kenneth|Bauer|395000.00|41|Male|2021-07-19|11|Primary Care Sports Medicine
 506|Nadia|Okafor|425000.00|45|Female|2020-11-04|14|Cardiology & Exercise Physiology
+507|ximena|rostova|449000.00|41|female|2026-05-30|5|orthopedic sports surgery
+508|helena|matthews|514000.00|64|female|2020-08-27|6|concussion & neurotrauma
+509|grace|chen|468000.00|35|female|2018-12-15|7|physical medicine & rehabilitation
+510|destiny|holt|426000.00|35|female|2020-09-09|7|foot & ankle sports medicine
+511|paige|butler|412000.00|35|female|2022-06-13|5|hand & upper extremity surgery
+512|vincent|tate|490000.00|49|male|2025-12-26|5|spine & lumbar specialist
+513|grace|cruz|390000.00|36|female|2021-06-14|5|cardiology & internal medicine
+514|tariq|hayes|414000.00|56|male|2025-06-01|18|radiology & musculoskeletal imaging
+515|melissa|mendez|534000.00|49|female|2023-06-24|15|joint preservation & arthroscopy
+516|samantha|alvarez|500000.00|43|female|2020-05-02|10|primary care sports medicine
+517|hannah|oconnor|463000.00|37|female|2019-01-28|6|regenerative sports orthopedics
+518|felicia|gilmore|421000.00|44|female|2024-05-23|7|pain management & recovery
+519|kendra|hughes|520000.00|58|female|2025-08-24|31|orthopedic sports surgery
+520|zoe|cross|494000.00|52|female|2022-09-10|21|concussion & neurotrauma
+521|sonia|hanson|369000.00|39|female|2021-10-24|8|physical medicine & rehabilitation
+522|felicia|kowalski|510000.00|53|female|2019-05-30|23|foot & ankle sports medicine
+523|darius|mendez|421000.00|39|male|2025-07-16|10|hand & upper extremity surgery
+524|hector|black|456000.00|58|male|2026-07-04|22|spine & lumbar specialist
+525|victoria|ellis|369000.00|49|female|2021-08-30|22|cardiology & internal medicine
+526|grace|chen|531000.00|52|female|2024-06-23|19|radiology & musculoskeletal imaging
+527|omar|crawford|369000.00|34|male|2025-04-04|7|joint preservation & arthroscopy
+528|austin|ramos|493000.00|56|male|2020-10-24|23|primary care sports medicine
+529|tua|ruiz|380000.00|48|male|2022-10-17|12|regenerative sports orthopedics
+530|hailey|porter|524000.00|47|female|2022-01-09|5|pain management & recovery
+531|nicole|bell|499000.00|63|female|2019-10-29|17|orthopedic sports surgery
+532|christian|mcallister|430000.00|51|male|2019-02-25|8|concussion & neurotrauma
+533|olivia|kowalski|435000.00|58|female|2019-05-10|15|physical medicine & rehabilitation
+534|trenton|stephens|361000.00|58|male|2022-06-20|28|foot & ankle sports medicine
+535|sonia|ferguson|429000.00|50|female|2026-04-02|15|hand & upper extremity surgery
+536|zoe|arnold|408000.00|34|female|2024-06-25|5|spine & lumbar specialist
+537|jordan|hayes|377000.00|53|male|2021-02-18|26|cardiology & internal medicine
+538|nolan|williams|524000.00|48|male|2019-04-04|5|radiology & musculoskeletal imaging
+539|kendrick|arnold|435000.00|43|male|2025-04-21|13|joint preservation & arthroscopy
+540|victor|bell|461000.00|48|male|2020-09-27|9|primary care sports medicine

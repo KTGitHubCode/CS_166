@@ -14,3 +14,67 @@
 314|Hector|Salazar|430000.00|34|Male|2024-02-20|6|Assistant Defensive Backs Coach|Defensive|2|313
 315|Nolan|Price|450000.00|35|Male|2023-03-01|7|Assistant Special Teams Coach|Special Teams|2|304
 316|Brianna|Chen|390000.00|31|Female|2025-02-12|4|Offensive Quality Control|Offensive|2|305
+317|harlan|surtain|1123000.00|51|male|2025-08-09|18|pass game coordinator|offensive|22|302
+318|priya|oconnor|1052000.00|51|female|2023-04-23|5|run game coordinator|offensive|9|302
+319|alicia|holloway|460000.00|57|female|2024-03-22|16|assistant quarterbacks coach|offensive|19|305
+320|nicole|price|366000.00|42|female|2025-06-13|16|assistant running backs coach|offensive|11|306
+321|jasper|jenkins|473000.00|49|male|2021-02-15|5|assistant offensive line coach|offensive|4|309
+322|tristan|salazar|408000.00|33|male|2023-11-26|2|assistant wide receivers coach|offensive|21|310
+323|quinn|bane|415000.00|37|female|2025-07-19|8|assistant tight ends coach|offensive|17|311
+324|brianna|henry|319000.00|50|female|2025-05-29|14|offensive quality control analyst|offensive|15|316
+325|ethan|berry|559000.00|53|male|2020-02-08|13|pass game specialist|offensive|14|302
+326|rosa|kerr|1090000.00|32|female|2022-03-18|9|defensive pass game coordinator|defensive|4|303
+327|destiny|wagner|1004000.00|28|female|2026-04-29|3|defensive run game coordinator|defensive|12|303
+328|fiona|jordan|711000.00|40|female|2025-11-11|14|outside linebackers coach|defensive|17|303
+329|emmett|myers|589000.00|50|male|2022-03-07|27|inside linebackers coach|defensive|3|307
+330|breece|shaw|430000.00|37|male|2025-08-26|14|assistant defensive line coach|defensive|1|312
+331|samantha|cross|520000.00|47|female|2021-03-20|19|nickels & safeties coach|defensive|6|313
+332|rachel|mercer|530000.00|39|female|2024-07-22|7|cornerbacks coach|defensive|17|313
+333|evelyn|silva|335000.00|55|female|2022-08-17|24|defensive quality control analyst|defensive|24|307
+334|monica|gomez|487000.00|50|female|2022-02-11|24|edge rush specialist|defensive|18|312
+335|jerome|perkins|335000.00|53|male|2021-11-03|18|kicking & punting consultant|special teams|9|304
+336|clara|cho|347000.00|35|female|2020-10-13|8|return units assistant coach|special teams|3|315
+337|valerie|dixon|272000.00|30|female|2025-12-10|6|special teams quality control|special teams|19|315
+338|trenton|ford|638000.00|58|male|2024-10-25|26|strength & conditioning director|both|2|301
+339|destiny|knight|368000.00|38|female|2022-02-17|6|assistant strength & conditioning coach|both|17|301
+340|carlos|hogan|441000.00|53|male|2022-12-27|27|game management & clock analyst|both|5|301
+341|javonte|shaw|1133000.00|53|male|2022-05-13|26|pass game coordinator ii|offensive|21|302
+342|hailey|sterling|1074000.00|51|female|2023-03-22|27|run game coordinator ii|offensive|19|302
+343|tucker|palmer|403000.00|36|male|2023-05-12|2|assistant quarterbacks coach ii|offensive|16|305
+344|titus|simpson|370000.00|34|male|2021-05-18|4|assistant running backs coach ii|offensive|14|306
+345|jerome|gilmore|431000.00|33|male|2020-06-12|11|assistant offensive line coach ii|offensive|14|309
+346|victor|morales|433000.00|41|male|2023-11-01|3|assistant wide receivers coach ii|offensive|4|310
+347|spencer|foster|361000.00|32|male|2022-01-12|2|assistant tight ends coach ii|offensive|5|311
+348|orion|hamilton|287000.00|48|male|2021-08-31|24|offensive quality control analyst ii|offensive|7|316
+349|fiona|alexander|503000.00|42|female|2020-02-15|8|pass game specialist ii|offensive|14|302
+350|whitney|coleman|1084000.00|60|female|2023-05-15|21|defensive pass game coordinator ii|defensive|10|303
+351|ethan|shaw|1009000.00|50|male|2025-12-16|11|defensive run game coordinator ii|defensive|3|303
+352|bennett|hogan|680000.00|29|male|2023-08-02|2|outside linebackers coach ii|defensive|10|303
+353|vanessa|gilmore|597000.00|35|female|2022-01-16|9|inside linebackers coach ii|defensive|7|307
+354|trent|price|463000.00|36|male|2024-10-21|14|assistant defensive line coach ii|defensive|8|312
+355|bianca|stephens|516000.00|36|female|2023-11-06|4|nickels & safeties coach ii|defensive|17|313
+356|tanya|bane|558000.00|45|female|2025-07-02|3|cornerbacks coach ii|defensive|7|313
+357|quinnen|porter|280000.00|44|male|2026-01-19|4|defensive quality control analyst ii|defensive|16|307
+358|lauren|gilmore|534000.00|47|female|2025-03-24|13|edge rush specialist ii|defensive|3|312
+359|walker|bonitto|337000.00|32|male|2021-06-20|5|kicking & punting consultant ii|special teams|3|304
+360|elise|ferguson|377000.00|37|female|2026-03-19|11|return units assistant coach ii|special teams|13|315
+361|isaiah|silva|292000.00|61|male|2026-01-25|27|special teams quality control ii|special teams|6|315
+362|grant|patel|630000.00|27|male|2026-04-18|5|strength & conditioning director ii|both|22|301
+363|trevor|jordan|348000.00|29|male|2021-11-09|3|assistant strength & conditioning coach ii|both|5|301
+364|garrett|gilmore|424000.00|38|male|2022-05-25|12|game management & clock analyst ii|both|15|301
+365|malik|hall|1132000.00|38|male|2024-10-28|15|pass game coordinator iii|offensive|8|302
+366|khalil|thornton|1075000.00|29|male|2022-09-06|3|run game coordinator iii|offensive|9|302
+367|tyler|mills|402000.00|30|male|2022-06-22|2|assistant quarterbacks coach iii|offensive|21|305
+368|julian|west|435000.00|42|male|2025-09-21|7|assistant running backs coach iii|offensive|2|306
+369|rebecca|mcallister|463000.00|51|female|2020-10-30|11|assistant offensive line coach iii|offensive|11|309
+370|brianna|stevens|446000.00|42|female|2024-08-11|3|assistant wide receivers coach iii|offensive|17|310
+371|dylan|spencer|416000.00|40|male|2024-07-18|7|assistant tight ends coach iii|offensive|12|311
+372|desmond|reed|299000.00|60|male|2024-09-24|8|offensive quality control analyst iii|offensive|12|316
+373|hunter|mcallister|537000.00|47|male|2022-06-24|20|pass game specialist iii|offensive|21|302
+374|samuel|sloan|1117000.00|38|male|2023-12-25|7|defensive pass game coordinator iii|defensive|15|303
+375|elise|tucker|1046000.00|58|female|2021-09-26|3|defensive run game coordinator iii|defensive|25|303
+376|samantha|gilmore|666000.00|52|female|2024-11-28|8|outside linebackers coach iii|defensive|8|303
+377|felicia|hogan|566000.00|52|female|2024-05-02|5|inside linebackers coach iii|defensive|4|307
+378|iris|hayes|412000.00|47|female|2023-11-17|12|assistant defensive line coach iii|defensive|2|312
+379|damian|sterling|481000.00|53|male|2022-12-27|8|nickels & safeties coach iii|defensive|7|313
+380|taylor|ramsey|539000.00|31|female|2025-02-26|2|cornerbacks coach iii|defensive|12|313

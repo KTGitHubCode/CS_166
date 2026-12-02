@@ -392,7 +392,7 @@ CREATE TABLE Works_on (
 );
 
 -- ============================================================================
--- 4. PARTIAL UNIQUE INDEXES, VIEWS & PROCEDURAL CONSTRAINTS (SECTION 5)
+-- 4. PARTIAL UNIQUE INDEXES, VIEWS & PROCEDURAL CONSTRAINTS
 -- ============================================================================
 
 -- Active regular-roster players must hold unique jersey numbers within the franchise
@@ -585,10 +585,20 @@ EXECUTE PROCEDURE fn_require_regular_staff_manager();
 -- ============================================================================
 -- 5. STAGING TABLES & NORMALIZED LOWERCASE DATA LOAD
 --    (Ingests raw mixed-case text files into TEMP staging tables, converts all
---     strings and string arrays to LOWER(...), and loads target tables)
+--     strings and string arrays to LOWER(...), and loads target tables with
+--     all triggers active so NO trigger violations are allowed even from copied data)
 -- ============================================================================
 
--- 5A. Create TEMP staging tables mirroring each source file
+-- 5A. Clean up any leftover TEMP staging tables from prior failed runs in same session
+DROP TABLE IF EXISTS stg_Works_on, stg_Inspects, stg_Manages_reg_staff, stg_Practices_In,
+    stg_Analyze_Opposing, stg_Analyze_Team, stg_Opposing_Plays, stg_Team_Plays,
+    stg_Coach_In_Game, stg_Who_Coaches, stg_Special_Teams_Stats_Away,
+    stg_Special_Teams_Stats_Home, stg_Defensive_Stats_Away, stg_Defensive_Stats_Home,
+    stg_Offensive_Stats_Away, stg_Offensive_Stats_Home, stg_Practices, stg_Games,
+    stg_Regular_Staff, stg_Trainers, stg_Team_Doctors, stg_Statistical_Team,
+    stg_Coaches, stg_Opposing_Players, stg_Team_Players, stg_Managers;
+
+-- Create TEMP staging tables mirroring each source file
 CREATE TEMP TABLE stg_Managers (LIKE Managers);
 CREATE TEMP TABLE stg_Team_Players (LIKE Team_Players);
 CREATE TEMP TABLE stg_Opposing_Players (LIKE Opposing_Players);
@@ -649,23 +659,41 @@ CREATE TEMP TABLE stg_Works_on (LIKE Works_on);
 \copy stg_Works_on (tid, pid, condition_of_player, recommends, date) FROM './all_current_data/Works_on.txt' WITH (FORMAT csv, DELIMITER '|', HEADER false);
 
 -- 5C. Transform & Insert all staged records with LOWER(...) on every string & string[] column
+-- NOTE: All triggers remain ENABLED during load so NO trigger violations are allowed
+--       even from the copied data.
 
 -- 1. Core Entity Tables
 INSERT INTO Managers (mid, fname, lname, age, salary, rank, hire_date, experience)
 SELECT mid, LOWER(fname), LOWER(lname), age, salary, LOWER(rank), hire_date, experience
 FROM stg_Managers;
 
+-- Insert Team_Players in two passes so mentor_pid FK references exist regardless of file row order.
+-- trg_enforce_roster_caps and trg_validate_mentorship remain fully active!
 INSERT INTO Team_Players (pid, fname, lname, height, weight, age, salary, hire_date, experience, health_status, regular_practice_squad, jersey_number, positions, mid, mentor_pid)
-SELECT pid, LOWER(fname), LOWER(lname), height, weight, age, salary, hire_date, experience, LOWER(health_status), LOWER(regular_practice_squad), jersey_number, LOWER(positions), mid, mentor_pid
+SELECT pid, LOWER(fname), LOWER(lname), height, weight, age, salary, hire_date, experience, LOWER(health_status), LOWER(regular_practice_squad), jersey_number, LOWER(positions), mid, NULL
 FROM stg_Team_Players;
+
+UPDATE Team_Players tp
+SET mentor_pid = stg.mentor_pid
+FROM stg_Team_Players stg
+WHERE tp.pid = stg.pid
+  AND stg.mentor_pid IS NOT NULL;
 
 INSERT INTO Opposing_Players (opid, fname, lname, height, weight, age, experience, team, positions)
 SELECT opid, LOWER(fname), LOWER(lname), height, weight, age, experience, LOWER(team), LOWER(positions)
 FROM stg_Opposing_Players;
 
+-- Insert Coaches in two passes so reports_to_cid FK references exist regardless of file row order.
+-- trg_validate_coach_hierarchy remains fully active!
 INSERT INTO Coaches (cid, fname, lname, salary, age, gender, hire_date, experience, position, defensive_offensive, mid, reports_to_cid)
-SELECT cid, LOWER(fname), LOWER(lname), salary, age, LOWER(gender), hire_date, experience, LOWER(position), LOWER(defensive_offensive), mid, reports_to_cid
+SELECT cid, LOWER(fname), LOWER(lname), salary, age, LOWER(gender), hire_date, experience, LOWER(position), LOWER(defensive_offensive), mid, NULL
 FROM stg_Coaches;
+
+UPDATE Coaches c
+SET reports_to_cid = stg.reports_to_cid
+FROM stg_Coaches stg
+WHERE c.cid = stg.cid
+  AND stg.reports_to_cid IS NOT NULL;
 
 INSERT INTO Statistical_Team (stid, fname, lname, salary, hire_date, experience, focus)
 SELECT stid, LOWER(fname), LOWER(lname), salary, hire_date, experience, LOWER(focus)
@@ -679,6 +707,8 @@ INSERT INTO Trainers (tid, fname, lname, salary, age, gender, hire_date, experie
 SELECT tid, LOWER(fname), LOWER(lname), salary, age, LOWER(gender), hire_date, experience
 FROM stg_Trainers;
 
+-- Wrap Regular_Staff + Manages_reg_staff in an explicit transaction so the deferred
+-- constraint trigger (trg_require_regular_staff_manager) validates at COMMIT!
 BEGIN;
 INSERT INTO Regular_Staff (jib, fname, lname, salary, age, experience, job_title, gender)
 SELECT jib, LOWER(fname), LOWER(lname), salary, age, experience, LOWER(job_title), LOWER(gender)
@@ -728,6 +758,7 @@ INSERT INTO Coach_In_Game (cid, gid)
 SELECT cid, gid
 FROM stg_Coach_In_Game;
 
+-- trg_block_inactive_team_plays remains fully active!
 INSERT INTO Team_Plays (pid, gid, list_of_plays, list_of_stats)
 SELECT pid, gid,
        CASE WHEN list_of_plays IS NULL THEN NULL

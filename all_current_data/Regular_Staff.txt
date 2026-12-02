@@ -10,3 +10,1191 @@
 710|tessa|bellamy|60000.00|28|4|Team Nutrition Coordinator|Female
 711|Calvin|Mercer|57000.00|26|3|Laundry & Gear Assistant|Male
 712|Rosa|Delgado|67000.00|35|8|Hospitality & Suite Lead|Female
+713|terrence|nair|48000.00|26|5|groundskeeper & turf technician|male
+714|logan|ramos|54000.00|42|16|stadium security officer|male
+715|melissa|thornton|72000.00|20|0|equipment & locker room assistant|female
+716|brandon|holloway|87000.00|38|13|video & replay operator|male
+717|nathan|nichols|76000.00|25|6|field operations crew|male
+718|brianna|holt|61000.00|38|15|guest services representative|female
+719|yasmin|russell|57000.00|61|12|irrigation & field paint specialist|female
+720|priya|sterling|58000.00|37|2|facility maintenance technician|female
+721|fletcher|nichols|59000.00|33|5|sideline communications tech|male
+722|russell|robertson|76000.00|45|15|nutrition & hydration attendant|male
+723|maya|cruz|88000.00|29|7|laundry & uniform specialist|female
+724|miriam|webb|74000.00|32|4|vip suite & hospitality host|female
+725|sauce|marshall|85000.00|43|10|gate & credential scanner|male
+726|taylor|nair|54000.00|41|12|concessions logistics coordinator|female
+727|yasmin|price|44000.00|42|3|av & scoreboard technician|female
+728|walker|dawson|43000.00|63|20|weight room attendant|male
+729|jalen|vaughn|56000.00|36|17|parking & traffic controller|male
+730|blaine|crawford|76000.00|58|20|medical supply & staging clerk|male
+731|hailey|mason|73000.00|41|22|broadcast camera utility|female
+732|montez|sterling|82000.00|47|13|janitorial & sanitation lead|male
+733|omar|delgado|71000.00|39|16|loading dock & freight handler|male
+734|joanna|mcdonald|63000.00|27|5|stadium hvac & electrical tech|female
+735|hector|boone|67000.00|62|1|press box operations assistant|male
+736|taylor|kailani|86000.00|45|17|player family liaison|female
+737|hunter|kennedy|49000.00|28|7|groundskeeper & turf technician|male
+738|bryce|wells|55000.00|23|3|stadium security officer|male
+739|cameron|kerr|74000.00|59|13|equipment & locker room assistant|male
+740|tanya|palmer|55000.00|26|6|video & replay operator|female
+741|iris|woods|84000.00|23|0|field operations crew|female
+742|raymond|alexander|63000.00|46|0|guest services representative|male
+743|sebastian|morales|45000.00|31|8|irrigation & field paint specialist|male
+744|nadia|bell|81000.00|46|16|facility maintenance technician|female
+745|katherine|kennedy|83000.00|54|21|sideline communications tech|female
+746|walker|bell|51000.00|60|9|nutrition & hydration attendant|male
+747|tessa|hunt|70000.00|59|10|laundry & uniform specialist|female
+748|zoe|russell|49000.00|36|2|vip suite & hospitality host|female
+749|taylor|bryant|54000.00|39|15|gate & credential scanner|female
+750|evan|patterson|88000.00|54|4|concessions logistics coordinator|male
+751|helena|thornton|79000.00|57|18|av & scoreboard technician|female
+752|liam|sieler|59000.00|63|11|weight room attendant|male
+753|jerome|mcdonald|61000.00|23|5|parking & traffic controller|male
+754|evan|nair|44000.00|46|13|medical supply & staging clerk|male
+755|malcolm|rose|73000.00|44|20|broadcast camera utility|male
+756|yasmin|reynolds|53000.00|44|22|janitorial & sanitation lead|female
+757|breece|kowalski|71000.00|44|2|loading dock & freight handler|male
+758|rebecca|delgado|53000.00|43|18|stadium hvac & electrical tech|female
+759|miriam|mills|69000.00|54|18|press box operations assistant|female
+760|alicia|dixon|63000.00|59|14|player family liaison|female
+761|maya|jenkins|50000.00|38|14|groundskeeper & turf technician|female
+762|griffin|kowalski|76000.00|60|11|stadium security officer|male
+763|helena|hicks|87000.00|49|8|equipment & locker room assistant|female
+764|kenneth|flores|53000.00|34|0|video & replay operator|male
+765|elise|brooks|82000.00|20|1|field operations crew|female
+766|quentin|thornton|88000.00|33|0|guest services representative|male
+767|rachel|knight|54000.00|35|0|irrigation & field paint specialist|female
+768|miriam|mills|66000.00|34|16|facility maintenance technician|female
+769|ryan|jenkins|50000.00|34|15|sideline communications tech|male
+770|grace|booker|71000.00|39|17|nutrition & hydration attendant|female
+771|gabriel|warren|65000.00|24|5|laundry & uniform specialist|male
+772|preston|taylor|56000.00|25|1|vip suite & hospitality host|male
+773|stefon|wells|70000.00|49|23|gate & credential scanner|male
+774|damian|mensah|70000.00|47|13|concessions logistics coordinator|male
+775|hannah|tate|54000.00|33|4|av & scoreboard technician|female
+776|kenneth|pendelton|63000.00|46|19|weight room attendant|male
+777|damian|warren|70000.00|21|3|parking & traffic controller|male
+778|dorian|ellis|87000.00|58|18|medical supply & staging clerk|male
+779|brittany|wallace|83000.00|59|22|broadcast camera utility|female
+780|calvin|mills|55000.00|50|1|janitorial & sanitation lead|male
+781|darius|payne|76000.00|49|21|loading dock & freight handler|male
+782|vincent|santos|74000.00|59|23|stadium hvac & electrical tech|male
+783|camila|ortiz|73000.00|60|10|press box operations assistant|female
+784|hannah|mills|63000.00|27|9|player family liaison|female
+785|dorian|bonitto|66000.00|45|19|groundskeeper & turf technician|male
+786|cedric|ortiz|51000.00|24|2|stadium security officer|male
+787|olivia|hunter|86000.00|29|7|equipment & locker room assistant|female
+788|trent|diaz|61000.00|34|10|video & replay operator|male
+789|nadia|foster|50000.00|39|15|field operations crew|female
+790|cade|tate|68000.00|24|4|guest services representative|male
+791|maddox|hunt|55000.00|25|6|irrigation & field paint specialist|male
+792|elliot|stone|67000.00|50|15|facility maintenance technician|male
+793|victoria|cross|64000.00|59|8|sideline communications tech|female
+794|breece|silva|57000.00|61|3|nutrition & hydration attendant|male
+795|dalton|bellamy|61000.00|43|10|laundry & uniform specialist|male
+796|grant|porter|54000.00|20|0|vip suite & hospitality host|male
+797|brock|cross|85000.00|24|6|gate & credential scanner|male
+798|hannah|nair|51000.00|31|4|concessions logistics coordinator|female
+799|greg|gordon|73000.00|20|1|av & scoreboard technician|male
+800|felicia|alexander|50000.00|62|15|weight room attendant|female
+801|kenneth|jordan|44000.00|27|5|parking & traffic controller|male
+802|monica|bane|82000.00|37|5|medical supply & staging clerk|female
+803|kevin|bauer|60000.00|34|7|broadcast camera utility|male
+804|alicia|hassan|54000.00|57|21|janitorial & sanitation lead|female
+805|sauce|foster|63000.00|60|5|loading dock & freight handler|male
+806|mason|delgado|85000.00|57|24|stadium hvac & electrical tech|male
+807|brock|sullivan|57000.00|35|5|press box operations assistant|male
+808|hunter|patterson|56000.00|60|4|player family liaison|male
+809|titus|reed|83000.00|31|7|groundskeeper & turf technician|male
+810|sauce|griffin|80000.00|31|11|stadium security officer|male
+811|noah|payne|56000.00|58|4|equipment & locker room assistant|male
+812|hannah|taylor|58000.00|40|3|video & replay operator|female
+813|nadia|stone|57000.00|34|16|field operations crew|female
+814|grace|alexander|49000.00|42|11|guest services representative|female
+815|evan|coleman|76000.00|32|7|irrigation & field paint specialist|male
+816|maddox|mensah|55000.00|39|11|facility maintenance technician|male
+817|lucas|bonitto|55000.00|41|10|sideline communications tech|male
+818|rashad|booker|79000.00|43|22|nutrition & hydration attendant|male
+819|priya|vaughn|74000.00|38|9|laundry & uniform specialist|female
+820|zoe|gibson|72000.00|23|3|vip suite & hospitality host|female
+821|joanna|woods|42000.00|32|9|gate & credential scanner|female
+822|joanna|warren|49000.00|19|0|concessions logistics coordinator|female
+823|liam|gordon|58000.00|37|8|av & scoreboard technician|male
+824|zander|cruz|59000.00|63|18|weight room attendant|male
+825|bianca|vance|65000.00|23|3|parking & traffic controller|female
+826|samantha|ellis|49000.00|58|0|medical supply & staging clerk|female
+827|camila|hayes|53000.00|47|25|broadcast camera utility|female
+828|elise|fisher|64000.00|21|2|janitorial & sanitation lead|female
+829|nik|rose|85000.00|61|20|loading dock & freight handler|male
+830|preston|porter|47000.00|47|25|stadium hvac & electrical tech|male
+831|lydia|graham|57000.00|63|19|press box operations assistant|female
+832|fiona|tate|44000.00|28|3|player family liaison|female
+833|kenneth|mason|79000.00|26|2|groundskeeper & turf technician|male
+834|hailey|surtain|76000.00|19|0|stadium security officer|female
+835|brock|mendez|59000.00|32|4|equipment & locker room assistant|male
+836|clara|gordon|80000.00|47|1|video & replay operator|female
+837|miriam|hunt|49000.00|25|4|field operations crew|female
+838|cassandra|gomez|57000.00|62|3|guest services representative|female
+839|iris|holloway|58000.00|28|7|irrigation & field paint specialist|female
+840|monica|owens|57000.00|20|1|facility maintenance technician|female
+841|monica|armstrong|65000.00|30|9|sideline communications tech|female
+842|olivia|sieler|78000.00|62|11|nutrition & hydration attendant|female
+843|vincent|nair|63000.00|19|1|laundry & uniform specialist|male
+844|omar|hogan|47000.00|40|6|vip suite & hospitality host|male
+845|orion|arnold|77000.00|35|4|gate & credential scanner|male
+846|wesley|kailani|71000.00|20|1|concessions logistics coordinator|male
+847|destiny|mcallister|68000.00|36|10|av & scoreboard technician|female
+848|gabriela|hall|79000.00|56|5|weight room attendant|female
+849|montez|kim|60000.00|26|8|parking & traffic controller|male
+850|destiny|stevens|49000.00|20|2|medical supply & staging clerk|female
+851|parker|pendelton|42000.00|37|3|broadcast camera utility|male
+852|emmett|jordan|63000.00|20|2|janitorial & sanitation lead|male
+853|colton|hunt|85000.00|24|3|loading dock & freight handler|male
+854|melissa|sterling|87000.00|23|4|stadium hvac & electrical tech|female
+855|hunter|kim|85000.00|50|8|press box operations assistant|male
+856|yasmin|flores|73000.00|37|17|player family liaison|female
+857|ximena|calloway|53000.00|27|0|groundskeeper & turf technician|female
+858|owen|stone|51000.00|23|5|stadium security officer|male
+859|kenneth|hale|76000.00|47|12|equipment & locker room assistant|male
+860|olivia|walker|84000.00|28|10|video & replay operator|female
+861|malik|ramos|60000.00|37|11|field operations crew|male
+862|lamar|washington|52000.00|52|5|guest services representative|male
+863|hannah|okafor|78000.00|60|21|irrigation & field paint specialist|female
+864|quentin|morales|80000.00|22|1|facility maintenance technician|male
+865|maya|stevens|56000.00|62|8|sideline communications tech|female
+866|omar|hayes|66000.00|55|10|nutrition & hydration attendant|male
+867|brianna|patterson|69000.00|24|6|laundry & uniform specialist|female
+868|calvin|bellamy|64000.00|46|0|vip suite & hospitality host|male
+869|trent|keller|46000.00|52|6|gate & credential scanner|male
+870|ximena|reid|70000.00|25|6|concessions logistics coordinator|female
+871|kenneth|coleman|88000.00|23|0|av & scoreboard technician|male
+872|clara|booker|80000.00|24|5|weight room attendant|female
+873|katherine|hughes|54000.00|41|22|parking & traffic controller|female
+874|joanna|spencer|61000.00|22|0|medical supply & staging clerk|female
+875|quinnen|henderson|75000.00|60|12|broadcast camera utility|male
+876|montez|spencer|63000.00|29|0|janitorial & sanitation lead|male
+877|paige|gilmore|81000.00|52|25|loading dock & freight handler|female
+878|ursula|murray|47000.00|60|17|stadium hvac & electrical tech|female
+879|natalie|perkins|72000.00|61|14|press box operations assistant|female
+880|tanya|booker|48000.00|34|1|player family liaison|female
+881|evelyn|ruiz|67000.00|60|9|groundskeeper & turf technician|female
+882|ethan|tucker|61000.00|61|14|stadium security officer|male
+883|jalen|hudson|86000.00|21|3|equipment & locker room assistant|male
+884|tanya|taylor|63000.00|19|0|video & replay operator|female
+885|bryce|delgado|62000.00|52|4|field operations crew|male
+886|joanna|hunt|72000.00|58|8|guest services representative|female
+887|malcolm|west|51000.00|60|9|irrigation & field paint specialist|male
+888|lachlan|jordan|54000.00|29|3|facility maintenance technician|male
+889|destiny|hamilton|71000.00|60|13|sideline communications tech|female
+890|simone|grant|65000.00|48|16|nutrition & hydration attendant|female
+891|lachlan|owens|64000.00|56|2|laundry & uniform specialist|male
+892|arthur|murray|56000.00|63|2|vip suite & hospitality host|male
+893|tyreek|boyd|62000.00|58|9|gate & credential scanner|male
+894|sebastian|santos|73000.00|39|13|concessions logistics coordinator|male
+895|elena|price|82000.00|26|4|av & scoreboard technician|female
+896|jalen|ford|80000.00|32|7|weight room attendant|male
+897|ethan|holt|85000.00|48|5|parking & traffic controller|male
+898|brittany|ford|86000.00|20|2|medical supply & staging clerk|female
+899|kendrick|wallace|50000.00|60|0|broadcast camera utility|male
+900|marlon|west|43000.00|50|9|janitorial & sanitation lead|male
+901|bryce|kailani|88000.00|32|8|loading dock & freight handler|male
+902|samuel|cho|80000.00|44|5|stadium hvac & electrical tech|male
+903|iris|gilmore|46000.00|23|3|press box operations assistant|female
+904|hailey|morales|69000.00|44|14|player family liaison|female
+905|desmond|ford|63000.00|53|5|groundskeeper & turf technician|male
+906|quentin|mendez|57000.00|43|12|stadium security officer|male
+907|mason|matthews|82000.00|30|7|equipment & locker room assistant|male
+908|natalie|dawson|46000.00|54|13|video & replay operator|female
+909|hector|boone|79000.00|20|2|field operations crew|male
+910|cade|cole|68000.00|29|0|guest services representative|male
+911|gage|henry|58000.00|57|24|irrigation & field paint specialist|male
+912|sonia|santos|66000.00|30|10|facility maintenance technician|female
+913|rebecca|marshall|64000.00|21|2|sideline communications tech|female
+914|devon|stevens|79000.00|24|0|nutrition & hydration attendant|male
+915|xavier|knight|58000.00|47|6|laundry & uniform specialist|male
+916|calvin|thornton|42000.00|27|9|vip suite & hospitality host|male
+917|desmond|hayes|60000.00|48|21|gate & credential scanner|male
+918|paige|tate|45000.00|28|0|concessions logistics coordinator|female
+919|tanya|tate|78000.00|57|24|av & scoreboard technician|female
+920|ximena|foster|56000.00|41|15|weight room attendant|female
+921|colton|graham|76000.00|48|17|parking & traffic controller|male
+922|roquan|oconnor|50000.00|29|0|medical supply & staging clerk|male
+923|camila|perkins|88000.00|55|11|broadcast camera utility|female
+924|fletcher|foster|81000.00|41|15|janitorial & sanitation lead|male
+925|garrett|sloan|73000.00|28|9|loading dock & freight handler|male
+926|tanya|nichols|48000.00|34|15|stadium hvac & electrical tech|female
+927|katherine|palmer|57000.00|33|15|press box operations assistant|female
+928|simone|armstrong|49000.00|48|2|player family liaison|female
+929|miles|hunt|43000.00|46|15|groundskeeper & turf technician|male
+930|jasmine|nair|53000.00|21|0|stadium security officer|female
+931|stetson|palmer|85000.00|53|24|equipment & locker room assistant|male
+932|melissa|kennedy|70000.00|49|7|video & replay operator|female
+933|hannah|jordan|53000.00|45|8|field operations crew|female
+934|damian|tucker|60000.00|58|13|guest services representative|male
+935|breece|henry|59000.00|37|5|irrigation & field paint specialist|male
+936|claire|perkins|60000.00|44|8|facility maintenance technician|female
+937|brianna|gibson|64000.00|31|0|sideline communications tech|female
+938|lydia|walker|68000.00|59|24|nutrition & hydration attendant|female
+939|brianna|reyes|43000.00|25|1|laundry & uniform specialist|female
+940|quinn|briggs|46000.00|19|1|vip suite & hospitality host|female
+941|gabriel|mcallister|48000.00|62|9|gate & credential scanner|male
+942|sawyer|hale|43000.00|26|1|concessions logistics coordinator|male
+943|monica|dawson|74000.00|37|19|av & scoreboard technician|female
+944|melissa|powell|70000.00|39|2|weight room attendant|female
+945|lauren|mcdonald|78000.00|58|7|parking & traffic controller|female
+946|tariq|ortiz|60000.00|59|3|medical supply & staging clerk|male
+947|zoe|reed|69000.00|51|8|broadcast camera utility|female
+948|cassandra|wagner|74000.00|54|16|janitorial & sanitation lead|female
+949|jamal|tate|68000.00|50|23|loading dock & freight handler|male
+950|vincent|myers|72000.00|51|19|stadium hvac & electrical tech|male
+951|ethan|abbott|65000.00|59|6|press box operations assistant|male
+952|miriam|bryant|49000.00|30|11|player family liaison|female
+953|gregory|abbott|74000.00|47|6|groundskeeper & turf technician|male
+954|logan|berry|77000.00|53|21|stadium security officer|male
+955|donovan|fisher|54000.00|41|13|equipment & locker room assistant|male
+956|hunter|bryant|71000.00|35|6|video & replay operator|male
+957|camila|bauer|74000.00|31|9|field operations crew|female
+958|brock|perkins|51000.00|48|2|guest services representative|male
+959|malcolm|mensah|88000.00|37|8|irrigation & field paint specialist|male
+960|roquan|hunt|47000.00|29|8|facility maintenance technician|male
+961|vanessa|ellis|84000.00|26|8|sideline communications tech|female
+962|kenneth|bell|45000.00|63|1|nutrition & hydration attendant|male
+963|tanner|flores|59000.00|51|24|laundry & uniform specialist|male
+964|ursula|salazar|64000.00|19|1|vip suite & hospitality host|female
+965|rebecca|butler|56000.00|30|5|gate & credential scanner|female
+966|malcolm|west|71000.00|30|3|concessions logistics coordinator|male
+967|whitney|mendez|42000.00|38|6|av & scoreboard technician|female
+968|stefon|surtain|80000.00|43|17|weight room attendant|male
+969|rachel|keller|83000.00|35|11|parking & traffic controller|female
+970|zach|hawkins|50000.00|57|9|medical supply & staging clerk|male
+971|derrick|bonitto|80000.00|24|1|broadcast camera utility|male
+972|monica|porter|56000.00|44|25|janitorial & sanitation lead|female
+973|bennett|bonitto|57000.00|33|4|loading dock & freight handler|male
+974|destiny|spencer|44000.00|21|2|stadium hvac & electrical tech|female
+975|maddox|gardner|69000.00|32|12|press box operations assistant|male
+976|ulysses|marshall|88000.00|56|5|player family liaison|male
+977|spencer|keller|43000.00|31|6|groundskeeper & turf technician|male
+978|rachel|calloway|67000.00|38|17|stadium security officer|female
+979|noah|hunt|51000.00|46|17|equipment & locker room assistant|male
+980|vanessa|foster|54000.00|59|2|video & replay operator|female
+981|trevon|reed|69000.00|32|4|field operations crew|male
+982|parker|jordan|53000.00|25|0|guest services representative|male
+983|sebastian|sparks|79000.00|23|3|irrigation & field paint specialist|male
+984|raymond|burns|45000.00|20|2|facility maintenance technician|male
+985|quinn|ferguson|81000.00|52|8|sideline communications tech|female
+986|paige|nair|42000.00|63|8|nutrition & hydration attendant|female
+987|walker|alexander|42000.00|57|3|laundry & uniform specialist|male
+988|clara|dixon|77000.00|63|7|vip suite & hospitality host|female
+989|evan|cho|57000.00|48|13|gate & credential scanner|male
+990|samantha|kim|84000.00|50|1|concessions logistics coordinator|female
+991|tariq|nichols|73000.00|48|14|av & scoreboard technician|male
+992|victoria|bennett|87000.00|21|3|weight room attendant|female
+993|spencer|reid|47000.00|63|14|parking & traffic controller|male
+994|lauren|holloway|61000.00|58|7|medical supply & staging clerk|female
+995|daniela|pendelton|77000.00|36|8|broadcast camera utility|female
+996|ethan|lin|68000.00|57|9|janitorial & sanitation lead|male
+997|madison|mendez|74000.00|28|3|loading dock & freight handler|female
+998|tanya|hunt|42000.00|38|10|stadium hvac & electrical tech|female
+999|kendra|bryant|68000.00|63|18|press box operations assistant|female
+1000|calvin|kennedy|47000.00|52|25|player family liaison|male
+1001|liam|sparks|55000.00|37|5|groundskeeper & turf technician|male
+1002|griffin|hunter|88000.00|25|5|stadium security officer|male
+1003|tyreek|hanson|62000.00|38|18|equipment & locker room assistant|male
+1004|natalie|palmer|88000.00|62|1|video & replay operator|female
+1005|adriana|perry|63000.00|57|22|field operations crew|female
+1006|dalton|fisher|75000.00|38|17|guest services representative|male
+1007|zoe|hughes|61000.00|47|2|irrigation & field paint specialist|female
+1008|griffin|mensah|48000.00|41|2|facility maintenance technician|male
+1009|melissa|kincaid|62000.00|41|15|sideline communications tech|female
+1010|alicia|price|71000.00|59|4|nutrition & hydration attendant|female
+1011|nicole|west|62000.00|50|0|laundry & uniform specialist|female
+1012|brianna|ford|74000.00|33|0|vip suite & hospitality host|female
+1013|olivia|gordon|48000.00|59|1|gate & credential scanner|female
+1014|nicole|crawford|80000.00|21|1|concessions logistics coordinator|female
+1015|tanya|nair|63000.00|45|18|av & scoreboard technician|female
+1016|logan|woods|49000.00|23|0|weight room attendant|male
+1017|wesley|hawkins|61000.00|56|4|parking & traffic controller|male
+1018|aaron|stevens|86000.00|55|24|medical supply & staging clerk|male
+1019|dorian|price|78000.00|49|17|broadcast camera utility|male
+1020|titus|rose|42000.00|50|15|janitorial & sanitation lead|male
+1021|rowan|bonitto|59000.00|44|0|loading dock & freight handler|male
+1022|patrick|gordon|63000.00|21|0|stadium hvac & electrical tech|male
+1023|trenton|hanson|51000.00|56|4|press box operations assistant|male
+1024|miriam|shaw|48000.00|19|0|player family liaison|female
+1025|quinnen|kailani|44000.00|46|16|groundskeeper & turf technician|male
+1026|logan|bryant|83000.00|53|11|stadium security officer|male
+1027|damian|kim|51000.00|26|2|equipment & locker room assistant|male
+1028|paige|boone|72000.00|55|0|video & replay operator|female
+1029|miriam|alexander|87000.00|63|15|field operations crew|female
+1030|zoe|briggs|84000.00|52|15|guest services representative|female
+1031|valerie|tate|71000.00|44|16|irrigation & field paint specialist|female
+1032|marcus|hogan|58000.00|58|22|facility maintenance technician|male
+1033|iris|thornton|50000.00|30|9|sideline communications tech|female
+1034|claire|khoury|64000.00|37|4|nutrition & hydration attendant|female
+1035|brittany|spencer|53000.00|51|17|laundry & uniform specialist|female
+1036|cassandra|mercer|88000.00|55|21|vip suite & hospitality host|female
+1037|samuel|khoury|53000.00|58|13|gate & credential scanner|male
+1038|austin|sloan|52000.00|24|5|concessions logistics coordinator|male
+1039|austin|rostova|45000.00|54|16|av & scoreboard technician|male
+1040|camila|freeman|73000.00|28|2|weight room attendant|female
+1041|hannah|thornton|42000.00|51|6|parking & traffic controller|female
+1042|hailey|silva|77000.00|57|7|medical supply & staging clerk|female
+1043|sauce|woods|67000.00|51|2|broadcast camera utility|male
+1044|orion|mensah|51000.00|61|20|janitorial & sanitation lead|male
+1045|brianna|okafor|57000.00|42|12|loading dock & freight handler|female
+1046|cameron|bennett|45000.00|63|0|stadium hvac & electrical tech|male
+1047|bennett|caldwell|57000.00|49|19|press box operations assistant|male
+1048|zoe|patel|42000.00|33|6|player family liaison|female
+1049|alicia|armstrong|59000.00|35|15|groundskeeper & turf technician|female
+1050|cade|arnold|83000.00|58|8|stadium security officer|male
+1051|valerie|harper|60000.00|51|20|equipment & locker room assistant|female
+1052|daniela|hughes|60000.00|41|6|video & replay operator|female
+1053|fiona|morales|47000.00|30|10|field operations crew|female
+1054|trevon|hogan|66000.00|22|3|guest services representative|male
+1055|helena|burns|69000.00|31|4|irrigation & field paint specialist|female
+1056|alicia|porter|87000.00|25|3|facility maintenance technician|female
+1057|hailey|hawkins|87000.00|53|1|sideline communications tech|female
+1058|victoria|stone|73000.00|19|1|nutrition & hydration attendant|female
+1059|elena|reyes|87000.00|60|15|laundry & uniform specialist|female
+1060|yasmin|hughes|62000.00|32|14|vip suite & hospitality host|female
+1061|vanessa|holmes|62000.00|59|11|gate & credential scanner|female
+1062|lydia|hudson|63000.00|62|21|concessions logistics coordinator|female
+1063|khalil|taylor|50000.00|51|7|av & scoreboard technician|male
+1064|joanna|cross|70000.00|41|9|weight room attendant|female
+1065|isaac|briggs|66000.00|21|0|parking & traffic controller|male
+1066|kofi|wallace|57000.00|49|9|medical supply & staging clerk|male
+1067|yasmin|cross|84000.00|62|15|broadcast camera utility|female
+1068|fiona|bellamy|69000.00|56|2|janitorial & sanitation lead|female
+1069|desmond|fisher|49000.00|52|20|loading dock & freight handler|male
+1070|fiona|stephens|69000.00|22|4|stadium hvac & electrical tech|female
+1071|raymond|mason|57000.00|21|0|press box operations assistant|male
+1072|paige|mills|79000.00|51|18|player family liaison|female
+1073|calvin|ferguson|54000.00|63|11|groundskeeper & turf technician|male
+1074|mason|reed|62000.00|22|2|stadium security officer|male
+1075|natalie|sterling|55000.00|49|15|equipment & locker room assistant|female
+1076|orion|briggs|88000.00|40|14|video & replay operator|male
+1077|joanna|bonitto|66000.00|60|1|field operations crew|female
+1078|raymond|thornton|55000.00|53|1|guest services representative|male
+1079|calvin|surtain|80000.00|48|14|irrigation & field paint specialist|male
+1080|lamar|butler|76000.00|32|5|facility maintenance technician|male
+1081|harlan|sullivan|78000.00|44|21|sideline communications tech|male
+1082|russell|simpson|54000.00|63|19|nutrition & hydration attendant|male
+1083|iris|bennett|77000.00|57|10|laundry & uniform specialist|female
+1084|elliot|crawford|50000.00|19|0|vip suite & hospitality host|male
+1085|gabriela|shaw|78000.00|30|7|gate & credential scanner|female
+1086|brittany|boone|68000.00|50|1|concessions logistics coordinator|female
+1087|aaron|graham|43000.00|46|22|av & scoreboard technician|male
+1088|walker|reyes|57000.00|43|8|weight room attendant|male
+1089|grace|pendelton|55000.00|35|14|parking & traffic controller|female
+1090|camila|mensah|74000.00|38|15|medical supply & staging clerk|female
+1091|victoria|ford|81000.00|46|13|broadcast camera utility|female
+1092|simone|hamilton|49000.00|61|21|janitorial & sanitation lead|female
+1093|grace|cole|48000.00|34|16|loading dock & freight handler|female
+1094|orion|fisher|84000.00|58|22|stadium hvac & electrical tech|male
+1095|nicole|foster|77000.00|44|0|press box operations assistant|female
+1096|ethan|hughes|47000.00|31|12|player family liaison|male
+1097|natalie|hughes|72000.00|21|3|groundskeeper & turf technician|female
+1098|derrick|sloan|75000.00|24|2|stadium security officer|male
+1099|felicia|surtain|57000.00|49|3|equipment & locker room assistant|female
+1100|sawyer|pendelton|62000.00|42|7|video & replay operator|male
+1101|jerome|calloway|44000.00|56|13|field operations crew|male
+1102|hailey|simmons|70000.00|50|23|guest services representative|female
+1103|vanessa|robertson|53000.00|28|0|irrigation & field paint specialist|female
+1104|caleb|hanson|46000.00|53|20|facility maintenance technician|male
+1105|vanessa|arnold|45000.00|42|14|sideline communications tech|female
+1106|brandon|ruiz|57000.00|58|15|nutrition & hydration attendant|male
+1107|orion|jordan|65000.00|59|3|laundry & uniform specialist|male
+1108|katherine|kennedy|88000.00|21|3|vip suite & hospitality host|female
+1109|marlon|walker|46000.00|23|0|gate & credential scanner|male
+1110|clara|bellamy|56000.00|27|3|concessions logistics coordinator|female
+1111|donovan|armstrong|84000.00|39|12|av & scoreboard technician|male
+1112|hailey|holt|55000.00|47|21|weight room attendant|female
+1113|orion|payne|62000.00|37|8|parking & traffic controller|male
+1114|isaiah|calloway|78000.00|26|7|medical supply & staging clerk|male
+1115|nadia|sterling|55000.00|60|16|broadcast camera utility|female
+1116|cade|knight|63000.00|52|17|janitorial & sanitation lead|male
+1117|natalie|reyes|62000.00|42|6|loading dock & freight handler|female
+1118|hector|nair|84000.00|56|0|stadium hvac & electrical tech|male
+1119|felicia|gilmore|72000.00|31|13|press box operations assistant|female
+1120|tariq|nair|51000.00|63|25|player family liaison|male
+1121|jasmine|williams|69000.00|47|20|groundskeeper & turf technician|female
+1122|julian|woods|81000.00|33|10|stadium security officer|male
+1123|miriam|gardner|82000.00|51|25|equipment & locker room assistant|female
+1124|zach|walker|51000.00|41|0|video & replay operator|male
+1125|melissa|mcallister|43000.00|44|5|field operations crew|female
+1126|garrett|pendelton|55000.00|57|18|guest services representative|male
+1127|devon|hall|85000.00|61|1|irrigation & field paint specialist|male
+1128|brock|bryant|54000.00|21|3|facility maintenance technician|male
+1129|sonia|thornton|55000.00|34|7|sideline communications tech|female
+1130|helena|woods|78000.00|31|6|nutrition & hydration attendant|female
+1131|mason|wagner|71000.00|33|3|laundry & uniform specialist|male
+1132|brandon|armstrong|77000.00|57|4|vip suite & hospitality host|male
+1133|rebecca|woods|69000.00|41|14|gate & credential scanner|female
+1134|quinnen|mason|79000.00|56|21|concessions logistics coordinator|male
+1135|priya|payne|49000.00|28|4|av & scoreboard technician|female
+1136|helena|perkins|57000.00|44|2|weight room attendant|female
+1137|nolan|holloway|80000.00|27|2|parking & traffic controller|male
+1138|cade|harper|68000.00|26|6|medical supply & staging clerk|male
+1139|tristan|wells|83000.00|49|5|broadcast camera utility|male
+1140|samuel|hicks|67000.00|54|12|janitorial & sanitation lead|male
+1141|andre|wells|68000.00|59|11|loading dock & freight handler|male
+1142|rachel|pendelton|68000.00|63|19|stadium hvac & electrical tech|female
+1143|brock|powell|77000.00|63|2|press box operations assistant|male
+1144|justin|kincaid|65000.00|41|18|player family liaison|male
+1145|miles|wallace|83000.00|38|17|groundskeeper & turf technician|male
+1146|garrett|foster|61000.00|42|22|stadium security officer|male
+1147|brittany|butler|49000.00|62|23|equipment & locker room assistant|female
+1148|nicole|daniels|74000.00|47|1|video & replay operator|female
+1149|samantha|holmes|69000.00|52|11|field operations crew|female
+1150|breece|mcdonald|69000.00|50|24|guest services representative|male
+1151|nik|mensah|55000.00|39|21|irrigation & field paint specialist|male
+1152|sebastian|kowalski|48000.00|60|0|facility maintenance technician|male
+1153|maya|daniels|80000.00|20|1|sideline communications tech|female
+1154|sebastian|daniels|64000.00|44|24|nutrition & hydration attendant|male
+1155|brittany|grant|77000.00|25|4|laundry & uniform specialist|female
+1156|austin|diaz|45000.00|43|0|vip suite & hospitality host|male
+1157|brenda|rose|49000.00|28|4|gate & credential scanner|female
+1158|monica|alvarez|55000.00|60|8|concessions logistics coordinator|female
+1159|joanna|hayes|58000.00|52|10|av & scoreboard technician|female
+1160|jasmine|thornton|62000.00|62|5|weight room attendant|female
+1161|jamal|hughes|84000.00|30|9|parking & traffic controller|male
+1162|samuel|alexander|47000.00|22|0|medical supply & staging clerk|male
+1163|rosa|myers|61000.00|29|11|broadcast camera utility|female
+1164|brittany|murray|68000.00|35|5|janitorial & sanitation lead|female
+1165|tanner|dunn|53000.00|62|1|loading dock & freight handler|male
+1166|rebecca|silva|57000.00|49|1|stadium hvac & electrical tech|female
+1167|ethan|owens|55000.00|31|2|press box operations assistant|male
+1168|gage|williams|87000.00|58|10|player family liaison|male
+1169|taylor|vance|56000.00|21|0|groundskeeper & turf technician|female
+1170|destiny|sparks|57000.00|47|15|stadium security officer|female
+1171|zach|burns|77000.00|61|15|equipment & locker room assistant|male
+1172|yasmin|long|43000.00|56|13|video & replay operator|female
+1173|omar|kailani|59000.00|62|15|field operations crew|male
+1174|derrick|kim|66000.00|58|11|guest services representative|male
+1175|bianca|stephens|80000.00|35|8|irrigation & field paint specialist|female
+1176|tanya|bane|78000.00|33|8|facility maintenance technician|female
+1177|sonia|calloway|79000.00|63|15|sideline communications tech|female
+1178|malcolm|nichols|52000.00|19|1|nutrition & hydration attendant|male
+1179|donovan|perkins|42000.00|35|3|laundry & uniform specialist|male
+1180|jasmine|sparks|49000.00|49|20|vip suite & hospitality host|female
+1181|simone|palmer|52000.00|21|3|gate & credential scanner|female
+1182|hannah|hunt|61000.00|23|4|concessions logistics coordinator|female
+1183|alicia|hunt|57000.00|56|21|av & scoreboard technician|female
+1184|elise|gibson|42000.00|47|24|weight room attendant|female
+1185|tessa|griffin|47000.00|43|4|parking & traffic controller|female
+1186|parker|boone|55000.00|53|12|medical supply & staging clerk|male
+1187|emmett|cho|57000.00|20|2|broadcast camera utility|male
+1188|destiny|washington|87000.00|29|0|janitorial & sanitation lead|female
+1189|helena|vega|80000.00|30|11|loading dock & freight handler|female
+1190|logan|okafor|69000.00|32|8|stadium hvac & electrical tech|male
+1191|evelyn|knight|67000.00|27|9|press box operations assistant|female
+1192|miles|henderson|69000.00|61|8|player family liaison|male
+1193|jalen|keller|77000.00|54|12|groundskeeper & turf technician|male
+1194|evelyn|thornton|66000.00|52|17|stadium security officer|female
+1195|samantha|tate|81000.00|30|8|equipment & locker room assistant|female
+1196|kayla|reed|82000.00|37|6|video & replay operator|female
+1197|olivia|tate|84000.00|54|4|field operations crew|female
+1198|tyreek|spencer|77000.00|53|19|guest services representative|male
+1199|elliot|ford|88000.00|22|4|irrigation & field paint specialist|male
+1200|sawyer|sieler|79000.00|39|2|facility maintenance technician|male
+1201|sawyer|simmons|61000.00|53|12|sideline communications tech|male
+1202|alicia|finch|71000.00|34|14|nutrition & hydration attendant|female
+1203|lucas|oconnor|64000.00|43|24|laundry & uniform specialist|male
+1204|javonte|hayes|63000.00|53|2|vip suite & hospitality host|male
+1205|felicia|dawson|75000.00|48|4|gate & credential scanner|female
+1206|iris|gordon|69000.00|49|9|concessions logistics coordinator|female
+1207|owen|chen|68000.00|25|4|av & scoreboard technician|male
+1208|orion|williams|60000.00|45|25|weight room attendant|male
+1209|zander|hassan|65000.00|19|1|parking & traffic controller|male
+1210|bryce|powell|44000.00|56|7|medical supply & staging clerk|male
+1211|orion|stone|77000.00|32|14|broadcast camera utility|male
+1212|rebecca|boone|80000.00|20|0|janitorial & sanitation lead|female
+1213|kendra|wallace|85000.00|48|1|loading dock & freight handler|female
+1214|raymond|sloan|74000.00|44|8|stadium hvac & electrical tech|male
+1215|adriana|hale|44000.00|28|9|press box operations assistant|female
+1216|maddox|simmons|73000.00|57|9|player family liaison|male
+1217|fiona|perkins|66000.00|30|9|groundskeeper & turf technician|female
+1218|rashad|gordon|70000.00|56|17|stadium security officer|male
+1219|sebastian|perkins|65000.00|45|16|equipment & locker room assistant|male
+1220|rowan|caldwell|60000.00|62|14|video & replay operator|male
+1221|quinnen|rostova|47000.00|55|5|field operations crew|male
+1222|taylor|ford|76000.00|60|11|guest services representative|female
+1223|rashad|patterson|43000.00|24|2|irrigation & field paint specialist|male
+1224|lauren|matthews|71000.00|34|8|facility maintenance technician|female
+1225|helena|ford|54000.00|52|0|sideline communications tech|female
+1226|lauren|black|60000.00|56|10|nutrition & hydration attendant|female
+1227|kayla|stephens|66000.00|63|5|laundry & uniform specialist|female
+1228|sauce|harrison|62000.00|36|18|vip suite & hospitality host|male
+1229|liam|hassan|64000.00|39|5|gate & credential scanner|male
+1230|brittany|cruz|55000.00|41|1|concessions logistics coordinator|female
+1231|paige|simpson|85000.00|50|25|av & scoreboard technician|female
+1232|melissa|long|49000.00|19|0|weight room attendant|female
+1233|brittany|griffin|54000.00|40|4|parking & traffic controller|female
+1234|hector|reyes|85000.00|35|4|medical supply & staging clerk|male
+1235|tua|oconnor|56000.00|27|2|broadcast camera utility|male
+1236|joshua|simmons|86000.00|22|1|janitorial & sanitation lead|male
+1237|hailey|woods|42000.00|37|13|loading dock & freight handler|female
+1238|rowan|stone|64000.00|53|17|stadium hvac & electrical tech|male
+1239|jordan|mendez|63000.00|38|13|press box operations assistant|male
+1240|natalie|butler|59000.00|43|25|player family liaison|female
+1241|miriam|pendelton|73000.00|58|16|groundskeeper & turf technician|female
+1242|clara|khoury|70000.00|42|3|stadium security officer|female
+1243|alicia|fisher|50000.00|42|5|equipment & locker room assistant|female
+1244|rowan|payne|59000.00|34|9|video & replay operator|male
+1245|destiny|long|44000.00|40|16|field operations crew|female
+1246|rowan|santos|73000.00|52|21|guest services representative|male
+1247|camila|ortiz|78000.00|40|9|irrigation & field paint specialist|female
+1248|brianna|hale|84000.00|25|0|facility maintenance technician|female
+1249|iris|harper|68000.00|24|0|sideline communications tech|female
+1250|natalie|hamilton|55000.00|48|18|nutrition & hydration attendant|female
+1251|imani|sterling|82000.00|61|8|laundry & uniform specialist|female
+1252|quentin|calloway|81000.00|49|4|vip suite & hospitality host|male
+1253|whitney|patel|72000.00|33|4|gate & credential scanner|female
+1254|nadia|hunter|63000.00|63|8|concessions logistics coordinator|female
+1255|destiny|sterling|45000.00|29|4|av & scoreboard technician|female
+1256|bianca|rice|64000.00|51|14|weight room attendant|female
+1257|quinn|nair|76000.00|44|4|parking & traffic controller|female
+1258|joanna|boone|62000.00|46|0|medical supply & staging clerk|female
+1259|simone|butler|74000.00|42|0|broadcast camera utility|female
+1260|melissa|calloway|53000.00|38|14|janitorial & sanitation lead|female
+1261|jasmine|reed|61000.00|29|8|loading dock & freight handler|female
+1262|lamar|coleman|62000.00|20|2|stadium hvac & electrical tech|male
+1263|landon|bennett|47000.00|30|12|press box operations assistant|male
+1264|fletcher|santos|79000.00|29|9|player family liaison|male
+1265|garrett|gibson|68000.00|27|1|groundskeeper & turf technician|male
+1266|maya|stephens|50000.00|30|10|stadium security officer|female
+1267|brittany|freeman|86000.00|44|5|equipment & locker room assistant|female
+1268|ximena|flores|43000.00|19|1|video & replay operator|female
+1269|liam|wells|75000.00|32|12|field operations crew|male
+1270|elena|hawkins|76000.00|61|13|guest services representative|female
+1271|taylor|mason|86000.00|63|10|irrigation & field paint specialist|female
+1272|wyatt|cho|78000.00|56|12|facility maintenance technician|male
+1273|arthur|freeman|63000.00|36|7|sideline communications tech|male
+1274|justin|wallace|59000.00|53|0|nutrition & hydration attendant|male
+1275|arthur|sparks|75000.00|31|10|laundry & uniform specialist|male
+1276|logan|booker|66000.00|41|13|vip suite & hospitality host|male
+1277|russell|warren|62000.00|60|15|gate & credential scanner|male
+1278|elise|okafor|46000.00|57|14|concessions logistics coordinator|female
+1279|nathan|griffin|50000.00|29|1|av & scoreboard technician|male
+1280|cameron|sparks|44000.00|20|1|weight room attendant|male
+1281|zoe|stevens|61000.00|53|13|parking & traffic controller|female
+1282|mason|griffin|59000.00|30|7|medical supply & staging clerk|male
+1283|cade|bryant|63000.00|41|15|broadcast camera utility|male
+1284|sonia|reed|50000.00|47|18|janitorial & sanitation lead|female
+1285|garrett|price|56000.00|59|12|loading dock & freight handler|male
+1286|tua|russell|77000.00|46|22|stadium hvac & electrical tech|male
+1287|katherine|gardner|65000.00|39|0|press box operations assistant|female
+1288|vanessa|diaz|71000.00|21|3|player family liaison|female
+1289|brandon|flores|43000.00|27|3|groundskeeper & turf technician|male
+1290|elise|hassan|65000.00|62|6|stadium security officer|female
+1291|tanya|robertson|46000.00|27|7|equipment & locker room assistant|female
+1292|isaac|hicks|72000.00|43|11|video & replay operator|male
+1293|bianca|diaz|59000.00|24|0|field operations crew|female
+1294|terrence|mason|42000.00|51|7|guest services representative|male
+1295|marcus|shaw|77000.00|37|9|irrigation & field paint specialist|male
+1296|tanya|caldwell|48000.00|23|2|facility maintenance technician|female
+1297|gregory|kailani|81000.00|50|18|sideline communications tech|male
+1298|ryan|vaughn|70000.00|62|24|nutrition & hydration attendant|male
+1299|dalton|stevens|72000.00|28|5|laundry & uniform specialist|male
+1300|brenda|briggs|55000.00|46|9|vip suite & hospitality host|female
+1301|elena|payne|56000.00|58|25|gate & credential scanner|female
+1302|isaiah|kowalski|53000.00|33|10|concessions logistics coordinator|male
+1303|vanessa|price|74000.00|33|9|av & scoreboard technician|female
+1304|hailey|reyes|64000.00|29|9|weight room attendant|female
+1305|jaden|owens|64000.00|52|3|parking & traffic controller|male
+1306|tanner|washington|79000.00|41|18|medical supply & staging clerk|male
+1307|ximena|alvarez|44000.00|24|4|broadcast camera utility|female
+1308|fiona|vaughn|76000.00|34|8|janitorial & sanitation lead|female
+1309|dylan|crawford|67000.00|62|10|loading dock & freight handler|male
+1310|mason|sullivan|77000.00|51|16|stadium hvac & electrical tech|male
+1311|maya|thornton|44000.00|45|15|press box operations assistant|female
+1312|victor|owens|74000.00|56|6|player family liaison|male
+1313|montez|rostova|81000.00|34|3|groundskeeper & turf technician|male
+1314|monica|ortiz|84000.00|21|1|stadium security officer|female
+1315|zander|sieler|43000.00|51|18|equipment & locker room assistant|male
+1316|ryan|kailani|66000.00|49|6|video & replay operator|male
+1317|iris|patterson|79000.00|42|10|field operations crew|female
+1318|hector|stevens|80000.00|26|6|guest services representative|male
+1319|ethan|caldwell|53000.00|50|12|irrigation & field paint specialist|male
+1320|zander|butler|49000.00|32|9|facility maintenance technician|male
+1321|jaden|chen|43000.00|35|10|sideline communications tech|male
+1322|brianna|bauer|52000.00|57|3|nutrition & hydration attendant|female
+1323|jalen|boyd|64000.00|24|6|laundry & uniform specialist|male
+1324|bianca|hanson|65000.00|29|9|vip suite & hospitality host|female
+1325|julian|mason|57000.00|20|0|gate & credential scanner|male
+1326|trevor|harper|85000.00|60|11|concessions logistics coordinator|male
+1327|derrick|bryant|47000.00|23|3|av & scoreboard technician|male
+1328|nathan|surtain|69000.00|58|20|weight room attendant|male
+1329|caleb|ramsey|72000.00|26|7|parking & traffic controller|male
+1330|harlan|patterson|68000.00|20|1|medical supply & staging clerk|male
+1331|javonte|freeman|65000.00|19|1|broadcast camera utility|male
+1332|damian|wallace|58000.00|33|11|janitorial & sanitation lead|male
+1333|priya|kennedy|71000.00|32|9|loading dock & freight handler|female
+1334|nicole|hudson|62000.00|48|19|stadium hvac & electrical tech|female
+1335|iris|bauer|59000.00|33|3|press box operations assistant|female
+1336|hannah|woods|87000.00|40|6|player family liaison|female
+1337|owen|payne|87000.00|52|2|groundskeeper & turf technician|male
+1338|ethan|briggs|83000.00|30|5|stadium security officer|male
+1339|destiny|bane|45000.00|51|24|equipment & locker room assistant|female
+1340|reid|nichols|44000.00|34|6|video & replay operator|male
+1341|madison|webb|65000.00|50|12|field operations crew|female
+1342|tristan|flores|68000.00|37|18|guest services representative|male
+1343|iris|price|49000.00|63|15|irrigation & field paint specialist|female
+1344|liam|vaughn|63000.00|38|13|facility maintenance technician|male
+1345|clara|matthews|47000.00|21|1|sideline communications tech|female
+1346|landon|hassan|51000.00|36|7|nutrition & hydration attendant|male
+1347|pierce|hogan|43000.00|29|3|laundry & uniform specialist|male
+1348|fletcher|keller|83000.00|33|10|vip suite & hospitality host|male
+1349|kofi|black|42000.00|24|1|gate & credential scanner|male
+1350|tyreek|kailani|72000.00|38|1|concessions logistics coordinator|male
+1351|hannah|vaughn|46000.00|20|2|av & scoreboard technician|female
+1352|aaron|mensah|68000.00|63|9|weight room attendant|male
+1353|olivia|gordon|54000.00|20|2|parking & traffic controller|female
+1354|samuel|bryant|45000.00|61|25|medical supply & staging clerk|male
+1355|kenneth|ramsey|83000.00|28|2|broadcast camera utility|male
+1356|kenneth|jordan|79000.00|61|13|janitorial & sanitation lead|male
+1357|claire|dawson|88000.00|59|17|loading dock & freight handler|female
+1358|brittany|porter|77000.00|63|1|stadium hvac & electrical tech|female
+1359|yasmin|keller|80000.00|19|1|press box operations assistant|female
+1360|gage|brooks|79000.00|49|17|player family liaison|male
+1361|brock|griffin|60000.00|47|5|groundskeeper & turf technician|male
+1362|elena|payne|80000.00|54|11|stadium security officer|female
+1363|kieran|perkins|76000.00|63|5|equipment & locker room assistant|male
+1364|camila|ford|83000.00|19|0|video & replay operator|female
+1365|brenda|mensah|80000.00|26|5|field operations crew|female
+1366|nadia|west|75000.00|56|18|guest services representative|female
+1367|arthur|alexander|73000.00|40|16|irrigation & field paint specialist|male
+1368|brianna|cross|87000.00|49|4|facility maintenance technician|female
+1369|evan|tucker|42000.00|53|25|sideline communications tech|male
+1370|wesley|mendez|78000.00|39|7|nutrition & hydration attendant|male
+1371|monica|nair|76000.00|55|23|laundry & uniform specialist|female
+1372|spencer|reed|77000.00|50|5|vip suite & hospitality host|male
+1373|parker|booker|86000.00|52|2|gate & credential scanner|male
+1374|katherine|daniels|43000.00|58|20|concessions logistics coordinator|female
+1375|nadia|stevens|62000.00|49|2|av & scoreboard technician|female
+1376|lachlan|reynolds|76000.00|50|20|weight room attendant|male
+1377|wesley|holmes|63000.00|44|4|parking & traffic controller|male
+1378|destiny|ramsey|71000.00|32|14|medical supply & staging clerk|female
+1379|joanna|dawson|84000.00|35|2|broadcast camera utility|female
+1380|tanya|williams|45000.00|52|16|janitorial & sanitation lead|female
+1381|adriana|stephens|68000.00|20|1|loading dock & freight handler|female
+1382|maddox|oconnor|76000.00|26|4|stadium hvac & electrical tech|male
+1383|brianna|west|43000.00|23|1|press box operations assistant|female
+1384|brianna|cruz|42000.00|47|14|player family liaison|female
+1385|dorian|spencer|50000.00|27|3|groundskeeper & turf technician|male
+1386|evan|santos|76000.00|61|18|stadium security officer|male
+1387|claire|bellamy|61000.00|24|4|equipment & locker room assistant|female
+1388|terrence|holmes|84000.00|48|20|video & replay operator|male
+1389|cade|dawson|44000.00|55|1|field operations crew|male
+1390|natalie|tucker|50000.00|61|7|guest services representative|female
+1391|elena|hughes|70000.00|52|3|irrigation & field paint specialist|female
+1392|hannah|morales|83000.00|36|11|facility maintenance technician|female
+1393|camila|nichols|45000.00|59|9|sideline communications tech|female
+1394|imani|hassan|75000.00|27|9|nutrition & hydration attendant|female
+1395|zander|reyes|63000.00|31|6|laundry & uniform specialist|male
+1396|titus|powell|53000.00|33|10|vip suite & hospitality host|male
+1397|elena|myers|48000.00|41|12|gate & credential scanner|female
+1398|xavier|surtain|61000.00|59|3|concessions logistics coordinator|male
+1399|elena|cruz|72000.00|43|23|av & scoreboard technician|female
+1400|javonte|hunt|79000.00|41|16|weight room attendant|male
+1401|priya|berry|88000.00|26|3|parking & traffic controller|female
+1402|fiona|hale|74000.00|24|5|medical supply & staging clerk|female
+1403|elise|finch|87000.00|33|10|broadcast camera utility|female
+1404|lachlan|morales|71000.00|52|21|janitorial & sanitation lead|male
+1405|brock|ruiz|55000.00|58|0|loading dock & freight handler|male
+1406|jerome|murray|57000.00|33|15|stadium hvac & electrical tech|male
+1407|stetson|hamilton|76000.00|30|5|press box operations assistant|male
+1408|tristan|thornton|54000.00|21|2|player family liaison|male
+1409|quinnen|gibson|81000.00|39|7|groundskeeper & turf technician|male
+1410|tanner|hicks|88000.00|51|12|stadium security officer|male
+1411|rebecca|nichols|71000.00|27|0|equipment & locker room assistant|female
+1412|breece|ferguson|49000.00|31|4|video & replay operator|male
+1413|deandre|wells|59000.00|32|0|field operations crew|male
+1414|sawyer|khoury|49000.00|29|7|guest services representative|male
+1415|evan|bauer|88000.00|34|13|irrigation & field paint specialist|male
+1416|felicia|grant|63000.00|60|15|facility maintenance technician|female
+1417|helena|gomez|64000.00|60|9|sideline communications tech|female
+1418|cassandra|holt|78000.00|52|0|nutrition & hydration attendant|female
+1419|whitney|long|59000.00|41|22|laundry & uniform specialist|female
+1420|ursula|berry|49000.00|49|2|vip suite & hospitality host|female
+1421|breece|henderson|58000.00|25|1|gate & credential scanner|male
+1422|iris|freeman|83000.00|43|13|concessions logistics coordinator|female
+1423|zoe|webb|76000.00|35|5|av & scoreboard technician|female
+1424|xavier|warren|70000.00|25|1|weight room attendant|male
+1425|grace|ramos|54000.00|26|4|parking & traffic controller|female
+1426|adriana|bennett|47000.00|55|17|medical supply & staging clerk|female
+1427|nathan|sparks|58000.00|33|6|broadcast camera utility|male
+1428|fletcher|salazar|72000.00|25|4|janitorial & sanitation lead|male
+1429|jerome|oconnor|60000.00|31|1|loading dock & freight handler|male
+1430|maddox|hicks|71000.00|34|6|stadium hvac & electrical tech|male
+1431|fiona|jenkins|78000.00|38|14|press box operations assistant|female
+1432|nathan|reyes|49000.00|33|6|player family liaison|male
+1433|russell|armstrong|76000.00|44|9|groundskeeper & turf technician|male
+1434|ethan|perry|52000.00|56|25|stadium security officer|male
+1435|samuel|sieler|88000.00|41|21|equipment & locker room assistant|male
+1436|brandon|mills|47000.00|35|17|video & replay operator|male
+1437|hailey|washington|66000.00|45|17|field operations crew|female
+1438|griffin|hicks|79000.00|37|18|guest services representative|male
+1439|nik|owens|58000.00|62|7|irrigation & field paint specialist|male
+1440|iris|henderson|53000.00|27|8|facility maintenance technician|female
+1441|brianna|rose|64000.00|44|5|sideline communications tech|female
+1442|miriam|gibson|77000.00|46|21|nutrition & hydration attendant|female
+1443|zach|ruiz|69000.00|30|1|laundry & uniform specialist|male
+1444|simone|hayes|42000.00|61|25|vip suite & hospitality host|female
+1445|dylan|murray|71000.00|19|1|gate & credential scanner|male
+1446|brittany|daniels|55000.00|38|5|concessions logistics coordinator|female
+1447|ethan|foster|55000.00|51|11|av & scoreboard technician|male
+1448|darius|stevens|50000.00|19|0|weight room attendant|male
+1449|taylor|surtain|82000.00|61|2|parking & traffic controller|female
+1450|adriana|patel|69000.00|24|3|medical supply & staging clerk|female
+1451|miriam|marshall|66000.00|23|5|broadcast camera utility|female
+1452|gabriel|hall|62000.00|54|4|janitorial & sanitation lead|male
+1453|sebastian|finch|55000.00|47|14|loading dock & freight handler|male
+1454|arthur|powell|75000.00|48|9|stadium hvac & electrical tech|male
+1455|zoe|bellamy|69000.00|19|0|press box operations assistant|female
+1456|hannah|daniels|72000.00|57|2|player family liaison|female
+1457|trent|harrison|79000.00|60|6|groundskeeper & turf technician|male
+1458|rashad|bonitto|51000.00|35|9|stadium security officer|male
+1459|taylor|ellis|68000.00|46|24|equipment & locker room assistant|female
+1460|taylor|salazar|58000.00|30|0|video & replay operator|female
+1461|omar|lin|47000.00|55|14|field operations crew|male
+1462|kendra|dixon|48000.00|44|0|guest services representative|female
+1463|wesley|bane|71000.00|62|17|irrigation & field paint specialist|male
+1464|xavier|salazar|43000.00|27|1|facility maintenance technician|male
+1465|rosa|pierce|61000.00|53|16|sideline communications tech|female
+1466|quinn|kincaid|68000.00|21|2|nutrition & hydration attendant|female
+1467|nadia|nichols|60000.00|20|1|laundry & uniform specialist|female
+1468|vincent|chen|65000.00|47|20|vip suite & hospitality host|male
+1469|elise|daniels|63000.00|36|3|gate & credential scanner|female
+1470|xavier|griffin|73000.00|53|19|concessions logistics coordinator|male
+1471|carlos|thornton|73000.00|58|12|av & scoreboard technician|male
+1472|brock|hayes|61000.00|56|10|weight room attendant|male
+1473|devon|gilmore|46000.00|48|23|parking & traffic controller|male
+1474|zoe|porter|49000.00|63|23|medical supply & staging clerk|female
+1475|helena|ortiz|63000.00|50|5|broadcast camera utility|female
+1476|aaron|khoury|55000.00|33|5|janitorial & sanitation lead|male
+1477|samantha|west|79000.00|28|2|loading dock & freight handler|female
+1478|taylor|santos|74000.00|34|8|stadium hvac & electrical tech|female
+1479|kayla|kailani|60000.00|58|19|press box operations assistant|female
+1480|montez|taylor|55000.00|39|1|player family liaison|male
+1481|rosa|porter|82000.00|39|12|groundskeeper & turf technician|female
+1482|hannah|patterson|87000.00|58|20|stadium security officer|female
+1483|kenneth|stone|63000.00|48|5|equipment & locker room assistant|male
+1484|garrett|webb|86000.00|32|14|video & replay operator|male
+1485|sawyer|woods|51000.00|38|6|field operations crew|male
+1486|trent|alexander|48000.00|23|0|guest services representative|male
+1487|desmond|ortiz|45000.00|35|11|irrigation & field paint specialist|male
+1488|roquan|grant|75000.00|34|8|facility maintenance technician|male
+1489|kayla|myers|80000.00|33|6|sideline communications tech|female
+1490|pierce|thornton|86000.00|31|12|nutrition & hydration attendant|male
+1491|nicole|ferguson|66000.00|35|1|laundry & uniform specialist|female
+1492|miriam|patterson|85000.00|22|4|vip suite & hospitality host|female
+1493|malcolm|mason|49000.00|41|18|gate & credential scanner|male
+1494|trevor|robertson|69000.00|57|23|concessions logistics coordinator|male
+1495|hunter|myers|50000.00|61|9|av & scoreboard technician|male
+1496|damian|stephens|81000.00|33|4|weight room attendant|male
+1497|felicia|ortiz|85000.00|24|6|parking & traffic controller|female
+1498|malik|ellis|87000.00|57|0|medical supply & staging clerk|male
+1499|sebastian|hogan|57000.00|52|15|broadcast camera utility|male
+1500|parker|kowalski|66000.00|60|25|janitorial & sanitation lead|male
+1501|owen|pierce|51000.00|37|5|loading dock & freight handler|male
+1502|cassandra|ellis|52000.00|21|2|stadium hvac & electrical tech|female
+1503|quentin|gardner|59000.00|41|14|press box operations assistant|male
+1504|taylor|warren|56000.00|23|4|player family liaison|female
+1505|quentin|freeman|85000.00|25|1|groundskeeper & turf technician|male
+1506|iris|robertson|51000.00|35|12|stadium security officer|female
+1507|quinn|powell|45000.00|52|20|equipment & locker room assistant|female
+1508|derrick|gardner|77000.00|63|18|video & replay operator|male
+1509|walker|flores|70000.00|48|11|field operations crew|male
+1510|grace|bennett|71000.00|19|0|guest services representative|female
+1511|kofi|rose|43000.00|40|11|irrigation & field paint specialist|male
+1512|javonte|stone|54000.00|54|1|facility maintenance technician|male
+1513|trevor|patterson|82000.00|35|4|sideline communications tech|male
+1514|tyreek|salazar|53000.00|26|0|nutrition & hydration attendant|male
+1515|kendra|palmer|88000.00|48|11|laundry & uniform specialist|female
+1516|andre|gilmore|84000.00|62|5|vip suite & hospitality host|male
+1517|gabriela|alexander|87000.00|49|2|gate & credential scanner|female
+1518|kayla|kim|54000.00|48|3|concessions logistics coordinator|female
+1519|nik|kincaid|80000.00|41|15|av & scoreboard technician|male
+1520|camila|harper|88000.00|47|23|weight room attendant|female
+1521|donovan|mills|86000.00|38|6|parking & traffic controller|male
+1522|evelyn|hassan|43000.00|34|10|medical supply & staging clerk|female
+1523|roquan|payne|82000.00|41|19|broadcast camera utility|male
+1524|samantha|rice|67000.00|28|8|janitorial & sanitation lead|female
+1525|samantha|morales|70000.00|43|24|loading dock & freight handler|female
+1526|camila|tucker|63000.00|35|3|stadium hvac & electrical tech|female
+1527|trevon|henderson|42000.00|21|3|press box operations assistant|male
+1528|ethan|surtain|63000.00|59|13|player family liaison|male
+1529|cameron|thornton|52000.00|28|1|groundskeeper & turf technician|male
+1530|gabriel|mason|80000.00|22|0|stadium security officer|male
+1531|titus|gordon|69000.00|49|10|equipment & locker room assistant|male
+1532|felicia|bane|63000.00|37|0|video & replay operator|female
+1533|claire|santos|73000.00|21|3|field operations crew|female
+1534|julian|rostova|64000.00|36|3|guest services representative|male
+1535|lucas|kennedy|64000.00|30|10|irrigation & field paint specialist|male
+1536|malik|kim|65000.00|58|17|facility maintenance technician|male
+1537|terrence|sieler|66000.00|46|15|sideline communications tech|male
+1538|malik|foster|45000.00|29|4|nutrition & hydration attendant|male
+1539|isaac|mendez|51000.00|41|20|laundry & uniform specialist|male
+1540|kayla|dixon|76000.00|62|15|vip suite & hospitality host|female
+1541|stetson|alexander|64000.00|63|9|gate & credential scanner|male
+1542|gabriela|powell|86000.00|47|10|concessions logistics coordinator|female
+1543|jaden|kowalski|45000.00|36|9|av & scoreboard technician|male
+1544|gabriela|hassan|72000.00|49|5|weight room attendant|female
+1545|khalil|webb|72000.00|35|5|parking & traffic controller|male
+1546|gage|ramos|47000.00|33|3|medical supply & staging clerk|male
+1547|rachel|mills|75000.00|46|15|broadcast camera utility|female
+1548|gabriela|delgado|49000.00|30|10|janitorial & sanitation lead|female
+1549|dylan|stevens|52000.00|21|0|loading dock & freight handler|male
+1550|gabriela|hayes|60000.00|32|14|stadium hvac & electrical tech|female
+1551|garrett|hayes|87000.00|61|19|press box operations assistant|male
+1552|kendra|wallace|73000.00|25|1|player family liaison|female
+1553|tariq|coleman|53000.00|27|2|groundskeeper & turf technician|male
+1554|elliot|caldwell|51000.00|40|16|stadium security officer|male
+1555|parker|harper|48000.00|54|12|equipment & locker room assistant|male
+1556|logan|hawkins|56000.00|54|9|video & replay operator|male
+1557|jerome|delgado|85000.00|51|6|field operations crew|male
+1558|russell|kerr|51000.00|24|2|guest services representative|male
+1559|ulysses|tucker|45000.00|27|5|irrigation & field paint specialist|male
+1560|kendra|morales|71000.00|38|18|facility maintenance technician|female
+1561|omar|mensah|47000.00|43|5|sideline communications tech|male
+1562|elise|harper|77000.00|32|9|nutrition & hydration attendant|female
+1563|hannah|vaughn|77000.00|41|3|laundry & uniform specialist|female
+1564|kayla|khoury|63000.00|33|10|vip suite & hospitality host|female
+1565|trent|bryant|72000.00|22|0|gate & credential scanner|male
+1566|tristan|knight|50000.00|47|17|concessions logistics coordinator|male
+1567|imani|graham|56000.00|56|7|av & scoreboard technician|female
+1568|sebastian|freeman|87000.00|60|10|weight room attendant|male
+1569|joanna|caldwell|52000.00|58|18|parking & traffic controller|female
+1570|terrence|gomez|68000.00|42|17|medical supply & staging clerk|male
+1571|tanya|diaz|58000.00|49|6|broadcast camera utility|female
+1572|lachlan|ruiz|87000.00|31|8|janitorial & sanitation lead|male
+1573|bryce|porter|67000.00|23|4|loading dock & freight handler|male
+1574|colton|rostova|54000.00|23|3|stadium hvac & electrical tech|male
+1575|brock|mcdonald|73000.00|38|17|press box operations assistant|male
+1576|isaiah|dunn|80000.00|50|16|player family liaison|male
+1577|elena|ford|52000.00|39|16|groundskeeper & turf technician|female
+1578|stetson|wells|88000.00|32|8|stadium security officer|male
+1579|zoe|fisher|42000.00|31|6|equipment & locker room assistant|female
+1580|brianna|harrison|50000.00|28|9|video & replay operator|female
+1581|devon|gilmore|87000.00|34|13|field operations crew|male
+1582|stefon|graham|54000.00|19|1|guest services representative|male
+1583|nadia|pendelton|56000.00|60|1|irrigation & field paint specialist|female
+1584|lauren|kerr|53000.00|32|2|facility maintenance technician|female
+1585|maddox|shaw|76000.00|35|11|sideline communications tech|male
+1586|landon|spencer|49000.00|39|21|nutrition & hydration attendant|male
+1587|claire|dixon|68000.00|32|14|laundry & uniform specialist|female
+1588|sauce|marshall|85000.00|37|7|vip suite & hospitality host|male
+1589|aaron|bellamy|53000.00|29|9|gate & credential scanner|male
+1590|bennett|hudson|85000.00|43|15|concessions logistics coordinator|male
+1591|paige|vaughn|64000.00|44|0|av & scoreboard technician|female
+1592|julian|hunt|83000.00|33|3|weight room attendant|male
+1593|derrick|long|43000.00|30|7|parking & traffic controller|male
+1594|sawyer|coleman|53000.00|24|4|medical supply & staging clerk|male
+1595|cedric|berry|54000.00|61|10|broadcast camera utility|male
+1596|rashad|alexander|81000.00|34|9|janitorial & sanitation lead|male
+1597|victoria|dawson|50000.00|41|1|loading dock & freight handler|female
+1598|reid|bennett|54000.00|34|10|stadium hvac & electrical tech|male
+1599|pierce|stephens|42000.00|47|20|press box operations assistant|male
+1600|clara|freeman|75000.00|49|4|player family liaison|female
+1601|harlan|ruiz|46000.00|45|3|groundskeeper & turf technician|male
+1602|lydia|murray|88000.00|48|11|stadium security officer|female
+1603|daniela|dawson|81000.00|62|0|equipment & locker room assistant|female
+1604|priya|bell|73000.00|59|22|video & replay operator|female
+1605|priya|cho|49000.00|54|10|field operations crew|female
+1606|austin|stevens|70000.00|46|19|guest services representative|male
+1607|bianca|surtain|83000.00|36|12|irrigation & field paint specialist|female
+1608|rosa|palmer|50000.00|56|3|facility maintenance technician|female
+1609|fiona|rice|65000.00|41|18|sideline communications tech|female
+1610|joshua|ruiz|75000.00|41|21|nutrition & hydration attendant|male
+1611|clara|gomez|55000.00|62|17|laundry & uniform specialist|female
+1612|cade|ortiz|50000.00|28|3|vip suite & hospitality host|male
+1613|kenneth|kowalski|81000.00|41|12|gate & credential scanner|male
+1614|rachel|hanson|70000.00|24|5|concessions logistics coordinator|female
+1615|brianna|patel|49000.00|22|3|av & scoreboard technician|female
+1616|adriana|jordan|66000.00|37|7|weight room attendant|female
+1617|elena|walker|75000.00|20|0|parking & traffic controller|female
+1618|daniela|cole|50000.00|47|13|medical supply & staging clerk|female
+1619|tessa|coleman|87000.00|56|18|broadcast camera utility|female
+1620|miriam|murray|87000.00|24|1|janitorial & sanitation lead|female
+1621|emmett|knight|59000.00|20|0|loading dock & freight handler|male
+1622|paige|porter|62000.00|28|1|stadium hvac & electrical tech|female
+1623|joshua|wallace|88000.00|62|17|press box operations assistant|male
+1624|kendrick|bell|58000.00|43|1|player family liaison|male
+1625|kevin|vega|45000.00|27|7|groundskeeper & turf technician|male
+1626|ulysses|ruiz|75000.00|34|10|stadium security officer|male
+1627|monica|perkins|84000.00|56|21|equipment & locker room assistant|female
+1628|rashad|henderson|73000.00|41|13|video & replay operator|male
+1629|jerome|hassan|85000.00|43|3|field operations crew|male
+1630|elena|taylor|57000.00|37|18|guest services representative|female
+1631|dalton|stephens|58000.00|52|8|irrigation & field paint specialist|male
+1632|vanessa|wagner|54000.00|24|2|facility maintenance technician|female
+1633|claire|hunter|81000.00|44|24|sideline communications tech|female
+1634|sawyer|williams|51000.00|61|14|nutrition & hydration attendant|male
+1635|vanessa|henry|74000.00|35|6|laundry & uniform specialist|female
+1636|felicia|ramsey|65000.00|20|2|vip suite & hospitality host|female
+1637|quinn|vance|88000.00|62|9|gate & credential scanner|female
+1638|donovan|harrison|52000.00|53|22|concessions logistics coordinator|male
+1639|yasmin|khoury|44000.00|25|6|av & scoreboard technician|female
+1640|elena|briggs|48000.00|38|1|weight room attendant|female
+1641|jerome|freeman|78000.00|50|25|parking & traffic controller|male
+1642|kayla|caldwell|77000.00|24|0|medical supply & staging clerk|female
+1643|rebecca|okafor|55000.00|23|4|broadcast camera utility|female
+1644|tanya|henderson|43000.00|48|0|janitorial & sanitation lead|female
+1645|tyler|keller|75000.00|26|7|loading dock & freight handler|male
+1646|isaac|taylor|50000.00|61|21|stadium hvac & electrical tech|male
+1647|adriana|sterling|66000.00|36|15|press box operations assistant|female
+1648|grant|bennett|73000.00|31|7|player family liaison|male
+1649|omar|patel|62000.00|57|6|groundskeeper & turf technician|male
+1650|austin|grant|58000.00|43|15|stadium security officer|male
+1651|jasmine|rose|48000.00|31|2|equipment & locker room assistant|female
+1652|rebecca|abbott|57000.00|25|2|video & replay operator|female
+1653|kendrick|butler|55000.00|52|19|field operations crew|male
+1654|khalil|gomez|88000.00|52|16|guest services representative|male
+1655|calvin|kerr|78000.00|20|0|irrigation & field paint specialist|male
+1656|grace|bauer|59000.00|27|7|facility maintenance technician|female
+1657|andre|silva|84000.00|35|6|sideline communications tech|male
+1658|hunter|gordon|60000.00|44|13|nutrition & hydration attendant|male
+1659|grace|booker|46000.00|36|16|laundry & uniform specialist|female
+1660|simone|henry|47000.00|19|0|vip suite & hospitality host|female
+1661|spencer|kincaid|62000.00|41|3|gate & credential scanner|male
+1662|desmond|bauer|77000.00|25|3|concessions logistics coordinator|male
+1663|ulysses|simpson|55000.00|57|11|av & scoreboard technician|male
+1664|ursula|thornton|63000.00|29|11|weight room attendant|female
+1665|brianna|calloway|57000.00|55|9|parking & traffic controller|female
+1666|joanna|rose|76000.00|39|2|medical supply & staging clerk|female
+1667|hailey|dunn|67000.00|57|16|broadcast camera utility|female
+1668|brock|shaw|71000.00|37|2|janitorial & sanitation lead|male
+1669|joshua|dunn|51000.00|63|0|loading dock & freight handler|male
+1670|mason|mendez|63000.00|19|0|stadium hvac & electrical tech|male
+1671|victoria|sterling|56000.00|50|12|press box operations assistant|female
+1672|priya|woods|50000.00|23|4|player family liaison|female
+1673|victoria|thornton|83000.00|55|1|groundskeeper & turf technician|female
+1674|dorian|fisher|74000.00|43|23|stadium security officer|male
+1675|kenneth|simmons|72000.00|40|6|equipment & locker room assistant|male
+1676|carlos|walker|69000.00|55|15|video & replay operator|male
+1677|landon|rice|62000.00|20|1|field operations crew|male
+1678|alicia|woods|76000.00|20|0|guest services representative|female
+1679|jalen|okafor|68000.00|49|18|irrigation & field paint specialist|male
+1680|jerome|hunter|57000.00|62|10|facility maintenance technician|male
+1681|evan|dawson|59000.00|26|1|sideline communications tech|male
+1682|daniela|bryant|52000.00|45|24|nutrition & hydration attendant|female
+1683|joanna|reed|71000.00|50|22|laundry & uniform specialist|female
+1684|ethan|hogan|73000.00|34|14|vip suite & hospitality host|male
+1685|daniela|walker|59000.00|23|3|gate & credential scanner|female
+1686|katherine|rostova|78000.00|24|5|concessions logistics coordinator|female
+1687|tariq|hassan|74000.00|52|4|av & scoreboard technician|male
+1688|samantha|marshall|47000.00|44|9|weight room attendant|female
+1689|walker|rostova|61000.00|50|16|parking & traffic controller|male
+1690|kayla|warren|82000.00|36|18|medical supply & staging clerk|female
+1691|stefon|dixon|48000.00|46|7|broadcast camera utility|male
+1692|malcolm|vance|62000.00|60|25|janitorial & sanitation lead|male
+1693|samuel|ruiz|82000.00|20|0|loading dock & freight handler|male
+1694|samuel|butler|84000.00|44|5|stadium hvac & electrical tech|male
+1695|kendra|mills|48000.00|36|3|press box operations assistant|female
+1696|rebecca|chen|81000.00|49|11|player family liaison|female
+1697|ryan|dawson|72000.00|30|3|groundskeeper & turf technician|male
+1698|joshua|long|43000.00|46|20|stadium security officer|male
+1699|maddox|jordan|57000.00|51|15|equipment & locker room assistant|male
+1700|sebastian|bane|83000.00|45|25|video & replay operator|male
+1701|montez|pendelton|47000.00|20|0|field operations crew|male
+1702|olivia|ramos|58000.00|37|18|guest services representative|female
+1703|stefon|williams|63000.00|19|1|irrigation & field paint specialist|male
+1704|iris|gilmore|75000.00|27|5|facility maintenance technician|female
+1705|brittany|stone|68000.00|60|12|sideline communications tech|female
+1706|daniela|sloan|45000.00|46|17|nutrition & hydration attendant|female
+1707|kevin|ramos|88000.00|50|13|laundry & uniform specialist|male
+1708|ursula|berry|87000.00|58|22|vip suite & hospitality host|female
+1709|paige|hale|78000.00|40|2|gate & credential scanner|female
+1710|victoria|perkins|82000.00|43|14|concessions logistics coordinator|female
+1711|breece|flores|73000.00|40|8|av & scoreboard technician|male
+1712|melissa|mills|44000.00|54|23|weight room attendant|female
+1713|stetson|cole|73000.00|34|13|parking & traffic controller|male
+1714|samuel|wells|56000.00|40|16|medical supply & staging clerk|male
+1715|adriana|boone|42000.00|43|9|broadcast camera utility|female
+1716|cassandra|foster|58000.00|51|6|janitorial & sanitation lead|female
+1717|isaac|graham|50000.00|33|13|loading dock & freight handler|male
+1718|fiona|bauer|61000.00|59|23|stadium hvac & electrical tech|female
+1719|zach|cho|79000.00|60|11|press box operations assistant|male
+1720|bianca|okafor|74000.00|63|19|player family liaison|female
+1721|daniela|ramsey|44000.00|30|12|groundskeeper & turf technician|female
+1722|isaac|marshall|46000.00|20|0|stadium security officer|male
+1723|quinn|chen|70000.00|56|4|equipment & locker room assistant|female
+1724|ursula|cross|87000.00|51|1|video & replay operator|female
+1725|justin|abbott|74000.00|28|8|field operations crew|male
+1726|mason|mensah|82000.00|57|2|guest services representative|male
+1727|bianca|calloway|48000.00|25|3|irrigation & field paint specialist|female
+1728|samantha|bauer|66000.00|32|4|facility maintenance technician|female
+1729|christian|hawkins|61000.00|55|20|sideline communications tech|male
+1730|helena|patel|52000.00|43|24|nutrition & hydration attendant|female
+1731|tanya|chen|85000.00|56|1|laundry & uniform specialist|female
+1732|ximena|sparks|56000.00|22|4|vip suite & hospitality host|female
+1733|maddox|hamilton|56000.00|58|11|gate & credential scanner|male
+1734|nicole|stephens|53000.00|23|2|concessions logistics coordinator|female
+1735|samantha|hudson|57000.00|40|9|av & scoreboard technician|female
+1736|nadia|west|50000.00|51|25|weight room attendant|female
+1737|mason|ford|72000.00|40|7|parking & traffic controller|male
+1738|jasmine|hunt|82000.00|30|5|medical supply & staging clerk|female
+1739|daniela|palmer|67000.00|50|17|broadcast camera utility|female
+1740|rebecca|wallace|70000.00|57|7|janitorial & sanitation lead|female
+1741|joshua|hassan|67000.00|57|4|loading dock & freight handler|male
+1742|jasper|williams|55000.00|26|3|stadium hvac & electrical tech|male
+1743|imani|wagner|53000.00|56|24|press box operations assistant|female
+1744|paige|briggs|81000.00|51|13|player family liaison|female
+1745|iris|morales|78000.00|27|6|groundskeeper & turf technician|female
+1746|roquan|surtain|72000.00|41|22|stadium security officer|male
+1747|mason|sullivan|55000.00|42|15|equipment & locker room assistant|male
+1748|russell|berry|81000.00|20|1|video & replay operator|male
+1749|lucas|hale|52000.00|24|0|field operations crew|male
+1750|katherine|flores|76000.00|39|12|guest services representative|female
+1751|zoe|bryant|43000.00|57|6|irrigation & field paint specialist|female
+1752|evan|lin|67000.00|47|1|facility maintenance technician|male
+1753|ximena|butler|67000.00|63|2|sideline communications tech|female
+1754|elena|lin|64000.00|32|8|nutrition & hydration attendant|female
+1755|katherine|patterson|69000.00|28|2|laundry & uniform specialist|female
+1756|marcus|bell|69000.00|43|15|vip suite & hospitality host|male
+1757|whitney|caldwell|86000.00|37|10|gate & credential scanner|female
+1758|tanya|reynolds|70000.00|37|16|concessions logistics coordinator|female
+1759|rachel|surtain|84000.00|24|6|av & scoreboard technician|female
+1760|brianna|diaz|59000.00|22|2|weight room attendant|female
+1761|hector|hogan|77000.00|55|14|parking & traffic controller|male
+1762|brianna|hall|52000.00|60|13|medical supply & staging clerk|female
+1763|vanessa|kerr|70000.00|35|9|broadcast camera utility|female
+1764|melissa|sloan|69000.00|59|4|janitorial & sanitation lead|female
+1765|tessa|vance|70000.00|29|10|loading dock & freight handler|female
+1766|imani|boyd|44000.00|23|5|stadium hvac & electrical tech|female
+1767|gage|freeman|51000.00|43|4|press box operations assistant|male
+1768|quinn|vega|79000.00|50|14|player family liaison|female
+1769|yasmin|cho|88000.00|29|7|groundskeeper & turf technician|female
+1770|madison|ramos|60000.00|35|12|stadium security officer|female
+1771|brianna|graham|84000.00|36|2|equipment & locker room assistant|female
+1772|imani|west|44000.00|44|13|video & replay operator|female
+1773|sebastian|spencer|43000.00|56|10|field operations crew|male
+1774|kenneth|kim|58000.00|51|15|guest services representative|male
+1775|victoria|myers|83000.00|21|0|irrigation & field paint specialist|female
+1776|griffin|holt|70000.00|19|1|facility maintenance technician|male
+1777|tariq|matthews|44000.00|21|3|sideline communications tech|male
+1778|wesley|sterling|76000.00|43|16|nutrition & hydration attendant|male
+1779|rosa|mendez|65000.00|28|10|laundry & uniform specialist|female
+1780|cade|bellamy|70000.00|42|2|vip suite & hospitality host|male
+1781|helena|patterson|42000.00|24|0|gate & credential scanner|female
+1782|ulysses|webb|47000.00|34|9|concessions logistics coordinator|male
+1783|hannah|salazar|46000.00|42|3|av & scoreboard technician|female
+1784|orion|webb|71000.00|30|2|weight room attendant|male
+1785|gregory|brooks|83000.00|28|0|parking & traffic controller|male
+1786|damian|murray|67000.00|61|5|medical supply & staging clerk|male
+1787|rebecca|booker|70000.00|45|10|broadcast camera utility|female
+1788|elliot|cho|73000.00|51|18|janitorial & sanitation lead|male
+1789|lydia|payne|49000.00|27|0|loading dock & freight handler|female
+1790|destiny|silva|51000.00|29|11|stadium hvac & electrical tech|female
+1791|rachel|reid|83000.00|25|1|press box operations assistant|female
+1792|donovan|hawkins|84000.00|48|7|player family liaison|male
+1793|rebecca|hall|71000.00|55|13|groundskeeper & turf technician|female
+1794|kofi|rice|47000.00|34|8|stadium security officer|male
+1795|kayla|kerr|60000.00|56|0|equipment & locker room assistant|female
+1796|arthur|taylor|49000.00|31|12|video & replay operator|male
+1797|evan|sieler|79000.00|32|4|field operations crew|male
+1798|orion|perry|71000.00|44|23|guest services representative|male
+1799|adriana|reynolds|73000.00|30|2|irrigation & field paint specialist|female
+1800|nicole|reid|82000.00|45|6|facility maintenance technician|female
+1801|claire|matthews|86000.00|42|18|sideline communications tech|female
+1802|jasmine|coleman|69000.00|54|4|nutrition & hydration attendant|female
+1803|taylor|reyes|60000.00|28|0|laundry & uniform specialist|female
+1804|yasmin|simpson|44000.00|52|7|vip suite & hospitality host|female
+1805|rachel|palmer|76000.00|38|5|gate & credential scanner|female
+1806|olivia|mills|79000.00|32|2|concessions logistics coordinator|female
+1807|liam|sparks|88000.00|47|8|av & scoreboard technician|male
+1808|darius|reynolds|58000.00|62|12|weight room attendant|male
+1809|brianna|mills|69000.00|50|22|parking & traffic controller|female
+1810|samuel|webb|44000.00|42|4|medical supply & staging clerk|male
+1811|jaden|hanson|86000.00|60|21|broadcast camera utility|male
+1812|yasmin|hughes|85000.00|36|18|janitorial & sanitation lead|female
+1813|austin|pendelton|50000.00|37|16|loading dock & freight handler|male
+1814|dylan|rostova|45000.00|56|10|stadium hvac & electrical tech|male
+1815|daniela|sieler|46000.00|48|17|press box operations assistant|female
+1816|joanna|owens|83000.00|55|17|player family liaison|female
+1817|katherine|russell|50000.00|46|13|groundskeeper & turf technician|female
+1818|orion|mcdonald|52000.00|31|11|stadium security officer|male
+1819|elise|okafor|72000.00|46|16|equipment & locker room assistant|female
+1820|helena|salazar|58000.00|35|17|video & replay operator|female
+1821|bennett|morales|59000.00|61|16|field operations crew|male
+1822|claire|robertson|76000.00|31|8|guest services representative|female
+1823|yasmin|bellamy|77000.00|42|24|irrigation & field paint specialist|female
+1824|bennett|sterling|85000.00|28|8|facility maintenance technician|male
+1825|greg|mills|76000.00|62|20|sideline communications tech|male
+1826|destiny|shaw|83000.00|40|9|nutrition & hydration attendant|female
+1827|imani|arnold|47000.00|31|8|laundry & uniform specialist|female
+1828|jaden|coleman|54000.00|57|14|vip suite & hospitality host|male
+1829|titus|rose|48000.00|54|23|gate & credential scanner|male
+1830|kofi|woods|77000.00|22|3|concessions logistics coordinator|male
+1831|russell|reynolds|48000.00|33|14|av & scoreboard technician|male
+1832|adriana|sieler|58000.00|24|6|weight room attendant|female
+1833|tyreek|flores|69000.00|32|5|parking & traffic controller|male
+1834|monica|kim|81000.00|62|15|medical supply & staging clerk|female
+1835|bianca|ortiz|87000.00|24|1|broadcast camera utility|female
+1836|claire|chen|52000.00|19|1|janitorial & sanitation lead|female
+1837|gregory|spencer|64000.00|36|18|loading dock & freight handler|male
+1838|miriam|booker|88000.00|62|14|stadium hvac & electrical tech|female
+1839|katherine|okafor|87000.00|36|13|press box operations assistant|female
+1840|whitney|vaughn|72000.00|39|21|player family liaison|female
+1841|iris|calloway|53000.00|39|12|groundskeeper & turf technician|female
+1842|valerie|coleman|68000.00|48|7|stadium security officer|female
+1843|breece|reynolds|86000.00|22|1|equipment & locker room assistant|male
+1844|rachel|reyes|80000.00|45|3|video & replay operator|female
+1845|tanya|marshall|67000.00|19|0|field operations crew|female
+1846|monica|kim|59000.00|40|13|guest services representative|female
+1847|brock|morales|47000.00|57|10|irrigation & field paint specialist|male
+1848|roquan|hughes|48000.00|30|6|facility maintenance technician|male
+1849|zander|silva|72000.00|34|0|sideline communications tech|male
+1850|priya|ortiz|57000.00|51|21|nutrition & hydration attendant|female
+1851|yasmin|dunn|43000.00|53|15|laundry & uniform specialist|female
+1852|deandre|mcdonald|56000.00|62|20|vip suite & hospitality host|male
+1853|destiny|black|82000.00|35|5|gate & credential scanner|female
+1854|cole|patterson|72000.00|43|12|concessions logistics coordinator|male
+1855|samantha|hicks|58000.00|38|19|av & scoreboard technician|female
+1856|gabriel|hughes|53000.00|26|2|weight room attendant|male
+1857|tessa|gomez|79000.00|19|0|parking & traffic controller|female
+1858|ryan|hogan|88000.00|47|21|medical supply & staging clerk|male
+1859|marlon|gordon|76000.00|30|6|broadcast camera utility|male
+1860|garrett|butler|73000.00|47|10|janitorial & sanitation lead|male
+1861|tanner|coleman|59000.00|32|2|loading dock & freight handler|male
+1862|whitney|cross|54000.00|37|4|stadium hvac & electrical tech|female
+1863|gregory|bell|65000.00|46|9|press box operations assistant|male
+1864|helena|warren|75000.00|38|17|player family liaison|female
+1865|simone|kowalski|83000.00|56|16|groundskeeper & turf technician|female
+1866|kayla|mcallister|73000.00|40|16|stadium security officer|female
+1867|carlos|nichols|53000.00|41|22|equipment & locker room assistant|male
+1868|rosa|hale|57000.00|24|3|video & replay operator|female
+1869|helena|booker|69000.00|53|4|field operations crew|female
+1870|destiny|reynolds|78000.00|59|18|guest services representative|female
+1871|brock|spencer|83000.00|21|0|irrigation & field paint specialist|male
+1872|dylan|lin|43000.00|42|14|facility maintenance technician|male
+1873|marlon|arnold|50000.00|56|18|sideline communications tech|male
+1874|camila|okafor|67000.00|60|6|nutrition & hydration attendant|female
+1875|colton|woods|50000.00|36|7|laundry & uniform specialist|male
+1876|brittany|hale|48000.00|57|14|vip suite & hospitality host|female
+1877|bennett|kowalski|56000.00|29|6|gate & credential scanner|male
+1878|raymond|salazar|67000.00|39|5|concessions logistics coordinator|male
+1879|omar|gomez|79000.00|37|5|av & scoreboard technician|male
+1880|kendrick|burns|43000.00|49|3|weight room attendant|male
+1881|trevor|hall|56000.00|60|20|parking & traffic controller|male
+1882|tanner|myers|48000.00|34|11|medical supply & staging clerk|male
+1883|desmond|gibson|80000.00|44|19|broadcast camera utility|male
+1884|elena|coleman|58000.00|33|8|janitorial & sanitation lead|female
+1885|simone|ruiz|53000.00|63|1|loading dock & freight handler|female
+1886|brenda|hassan|73000.00|59|10|stadium hvac & electrical tech|female
+1887|gregory|henderson|64000.00|40|3|press box operations assistant|male
+1888|devon|delgado|48000.00|54|12|player family liaison|male
+1889|vanessa|calloway|52000.00|37|6|groundskeeper & turf technician|female
+1890|pierce|russell|70000.00|40|14|stadium security officer|male
+1891|kayla|porter|52000.00|39|0|equipment & locker room assistant|female
+1892|arthur|powell|81000.00|30|11|video & replay operator|male
+1893|dorian|williams|52000.00|44|22|field operations crew|male
+1894|victoria|sparks|87000.00|28|4|guest services representative|female
+1895|vanessa|bellamy|68000.00|57|4|irrigation & field paint specialist|female
+1896|jordan|ramos|76000.00|57|22|facility maintenance technician|male
+1897|victoria|mason|46000.00|46|1|sideline communications tech|female
+1898|colton|warren|55000.00|57|14|nutrition & hydration attendant|male
+1899|carlos|mason|80000.00|45|21|laundry & uniform specialist|male
+1900|sonia|bennett|77000.00|33|1|vip suite & hospitality host|female
