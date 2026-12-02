@@ -24,8 +24,13 @@ Populate the database tables by importing the SQL script on port 1126:
 
 cs166_psql -p 1326 nfl_team < Create_Table_project.sql
 
+4. Implement the indexes
 
-4. Compile and Run the Application
+Run the following line to get the indexes to run:
+
+cs166_psql -p 1326 nfl_team < partE_indexes.SQL
+
+5. Compile and Run the Application
 
 Compile the Java source files and launch the interactive terminal interface:
 
@@ -34,7 +39,7 @@ source ./compile.sh
 
 (Once compiled, the application should run and display the main menu.)
 
-5. Stop the Database Server
+6. Stop the Database Server
 
 When you are done using the application, make sure to shut down the PostgreSQL server before logging out:
 
